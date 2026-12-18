@@ -1,0 +1,13 @@
+{
+  "audio": "input/ep3_cu_cai.m4a",
+  "subtitles": "input/ep3_cu_cai.srt",
+  "sfx": "episodes/ep3/sfx_cue.json",
+  "previews": [
+    {"name": "01-vuon-tuyet", "time": 34.85},
+    {"name": "02-tho-om-cu-cai", "time": 57.25},
+    {"name": "03-truoc-nha-de", "time": 63.98},
+    {"name": "04-de-sang-nha-huou", "time": 99.75},
+    {"name": "05-huou-dat-cu-cai", "time": 142.22},
+    {"name": "06-bua-toi-am-ap", "time": 168.65}
+  ]
+}

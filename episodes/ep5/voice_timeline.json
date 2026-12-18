@@ -1,0 +1,425 @@
+{
+  "duration": 273.334875,
+  "sample_rate": 48000,
+  "voices": [
+    {
+      "file": "input/ep5_voices/cho_01.wav",
+      "cue_file": "episodes/ep5/lip_cues/cho_01.json",
+      "speaker": "dog",
+      "actors": [
+        "dog_spotted"
+      ],
+      "lines": [
+        13,
+        13
+      ],
+      "start": 55.345,
+      "end": 56.755625,
+      "start_sample": 2656560,
+      "end_sample": 2724270,
+      "mix_end": 56.755625,
+      "source_start": 55.28,
+      "source_end": 57.38
+    },
+    {
+      "file": "input/ep5_voices/tho_01.wav",
+      "cue_file": "episodes/ep5/lip_cues/tho_01.json",
+      "speaker": "rabbit",
+      "actors": [
+        "rabbit"
+      ],
+      "lines": [
+        14,
+        17
+      ],
+      "start": 57.590625,
+      "end": 72.5065625,
+      "start_sample": 2764350,
+      "end_sample": 3480315,
+      "mix_end": 72.5065625,
+      "source_start": 58.06,
+      "source_end": 75.96
+    },
+    {
+      "file": "input/ep5_voices/cho_02.wav",
+      "cue_file": "episodes/ep5/lip_cues/cho_02.json",
+      "speaker": "dog",
+      "actors": [
+        "dog_golden"
+      ],
+      "lines": [
+        19,
+        19
+      ],
+      "start": 76.4615625,
+      "end": 79.779125,
+      "start_sample": 3670155,
+      "end_sample": 3829398,
+      "mix_end": 79.779125,
+      "source_start": 79.76,
+      "source_end": 85.32
+    },
+    {
+      "file": "input/ep5_voices/cho_03.wav",
+      "cue_file": "episodes/ep5/lip_cues/cho_03.json",
+      "speaker": "dog",
+      "actors": [
+        "dog_spotted",
+        "dog_golden"
+      ],
+      "lines": [
+        21,
+        21
+      ],
+      "start": 86.354125,
+      "end": 88.86189583333334,
+      "start_sample": 4144998,
+      "end_sample": 4265371,
+      "mix_end": 88.94189583333333,
+      "source_start": 91.74,
+      "source_end": 95.06
+    },
+    {
+      "file": "input/ep5_voices/cao_01.wav",
+      "cue_file": "episodes/ep5/lip_cues/cao_01.json",
+      "speaker": "fox",
+      "actors": [
+        "fox"
+      ],
+      "lines": [
+        23,
+        23
+      ],
+      "start": 95.79689583333334,
+      "end": 98.722625,
+      "start_sample": 4598251,
+      "end_sample": 4738686,
+      "mix_end": 98.722625,
+      "source_start": 101.76,
+      "source_end": 104.22
+    },
+    {
+      "file": "input/ep5_voices/gau_01.wav",
+      "cue_file": "episodes/ep5/lip_cues/gau_01.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        27,
+        27
+      ],
+      "start": 110.277625,
+      "end": 111.58325,
+      "start_sample": 5293326,
+      "end_sample": 5355996,
+      "mix_end": 111.58325,
+      "source_start": 115.62,
+      "source_end": 117.46
+    },
+    {
+      "file": "input/ep5_voices/tho_02.wav",
+      "cue_file": "episodes/ep5/lip_cues/tho_02.json",
+      "speaker": "rabbit",
+      "actors": [
+        "rabbit"
+      ],
+      "lines": [
+        28,
+        28
+      ],
+      "start": 113.05825,
+      "end": 118.204375,
+      "start_sample": 5426796,
+      "end_sample": 5673810,
+      "mix_end": 118.204375,
+      "source_start": 118.78,
+      "source_end": 125.45
+    },
+    {
+      "file": "input/ep5_voices/gau_02.wav",
+      "cue_file": "episodes/ep5/lip_cues/gau_02.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        30,
+        30
+      ],
+      "start": 123.569375,
+      "end": 126.73408333333333,
+      "start_sample": 5931330,
+      "end_sample": 6083236,
+      "mix_end": 126.73408333333333,
+      "source_start": 130.66,
+      "source_end": 135.16
+    },
+    {
+      "file": "input/ep5_voices/tho_03.wav",
+      "cue_file": "episodes/ep5/lip_cues/tho_03.json",
+      "speaker": "rabbit",
+      "actors": [
+        "rabbit"
+      ],
+      "lines": [
+        31,
+        32
+      ],
+      "start": 126.88908333333333,
+      "end": 133.73316666666668,
+      "start_sample": 6090676,
+      "end_sample": 6419192,
+      "mix_end": 133.73316666666668,
+      "source_start": 135.16,
+      "source_end": 142.34
+    },
+    {
+      "file": "input/ep5_voices/gau_03.wav",
+      "cue_file": "episodes/ep5/lip_cues/gau_03.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        33,
+        33
+      ],
+      "start": 134.08816666666667,
+      "end": 135.088625,
+      "start_sample": 6436232,
+      "end_sample": 6484254,
+      "mix_end": 135.088625,
+      "source_start": 142.54,
+      "source_end": 143.51
+    },
+    {
+      "file": "input/ep5_voices/gau_04.wav",
+      "cue_file": "episodes/ep5/lip_cues/gau_04.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        36,
+        36
+      ],
+      "start": 142.373625,
+      "end": 144.5738125,
+      "start_sample": 6833934,
+      "end_sample": 6939543,
+      "mix_end": 144.5738125,
+      "source_start": 150.64,
+      "source_end": 153.12
+    },
+    {
+      "file": "input/ep5_voices/cao_02.wav",
+      "cue_file": "episodes/ep5/lip_cues/cao_02.json",
+      "speaker": "fox",
+      "actors": [
+        "fox"
+      ],
+      "lines": [
+        38,
+        38
+      ],
+      "start": 148.7688125,
+      "end": 151.69454166666668,
+      "start_sample": 7140903,
+      "end_sample": 7281338,
+      "mix_end": 151.69454166666668,
+      "source_start": 157.16,
+      "source_end": 160.74
+    },
+    {
+      "file": "input/ep5_voices/ga_01.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_01.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        44,
+        44
+      ],
+      "start": 172.08954166666666,
+      "end": 173.3173125,
+      "start_sample": 8260298,
+      "end_sample": 8319231,
+      "mix_end": 173.3173125,
+      "source_start": 180.98,
+      "source_end": 182.64
+    },
+    {
+      "file": "input/ep5_voices/tho_04.wav",
+      "cue_file": "episodes/ep5/lip_cues/tho_04.json",
+      "speaker": "rabbit",
+      "actors": [
+        "rabbit"
+      ],
+      "lines": [
+        45,
+        45
+      ],
+      "start": 174.1923125,
+      "end": 179.3384375,
+      "start_sample": 8361231,
+      "end_sample": 8608245,
+      "mix_end": 179.3384375,
+      "source_start": 183.36,
+      "source_end": 190.47
+    },
+    {
+      "file": "input/ep5_voices/ga_02.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_02.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        48,
+        48
+      ],
+      "start": 185.5834375,
+      "end": 188.3524375,
+      "start_sample": 8908005,
+      "end_sample": 9040917,
+      "mix_end": 188.3524375,
+      "source_start": 196.56,
+      "source_end": 201.66
+    },
+    {
+      "file": "input/ep5_voices/tho_05.wav",
+      "cue_file": "episodes/ep5/lip_cues/tho_05.json",
+      "speaker": "rabbit",
+      "actors": [
+        "rabbit"
+      ],
+      "lines": [
+        49,
+        52
+      ],
+      "start": 188.7874375,
+      "end": 197.53845833333332,
+      "start_sample": 9061797,
+      "end_sample": 9481846,
+      "mix_end": 197.53845833333332,
+      "source_start": 201.94,
+      "source_end": 214.06
+    },
+    {
+      "file": "input/ep5_voices/ga_03.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_03.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        53,
+        54
+      ],
+      "start": 198.57345833333332,
+      "end": 201.00285416666668,
+      "start_sample": 9531526,
+      "end_sample": 9648137,
+      "mix_end": 201.00285416666668,
+      "source_start": 214.94,
+      "source_end": 218.22
+    },
+    {
+      "file": "input/ep5_voices/ga_04.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_04.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        57,
+        59
+      ],
+      "start": 210.19785416666667,
+      "end": 216.72847916666666,
+      "start_sample": 10089497,
+      "end_sample": 10402967,
+      "mix_end": 216.72847916666666,
+      "source_start": 227.26,
+      "source_end": 236.08
+    },
+    {
+      "file": "input/ep5_voices/cao_03.wav",
+      "cue_file": "episodes/ep5/lip_cues/cao_03.json",
+      "speaker": "fox",
+      "actors": [
+        "fox"
+      ],
+      "lines": [
+        61,
+        61
+      ],
+      "start": 219.24347916666667,
+      "end": 222.16920833333333,
+      "start_sample": 10523687,
+      "end_sample": 10664122,
+      "mix_end": 222.16920833333333,
+      "source_start": 238.44,
+      "source_end": 240.82
+    },
+    {
+      "file": "input/ep5_voices/ga_05.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_05.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        63,
+        65
+      ],
+      "start": 224.98420833333333,
+      "end": 231.82829166666667,
+      "start_sample": 10799242,
+      "end_sample": 11127758,
+      "mix_end": 231.82829166666667,
+      "source_start": 243.48,
+      "source_end": 254.3
+    },
+    {
+      "file": "input/ep5_voices/cao_04.wav",
+      "cue_file": "episodes/ep5/lip_cues/cao_04.json",
+      "speaker": "fox",
+      "actors": [
+        "fox"
+      ],
+      "lines": [
+        67,
+        67
+      ],
+      "start": 234.76329166666667,
+      "end": 237.45391666666666,
+      "start_sample": 11268638,
+      "end_sample": 11397788,
+      "mix_end": 237.45391666666666,
+      "source_start": 257.08,
+      "source_end": 261.16
+    },
+    {
+      "file": "input/ep5_voices/ga_06.wav",
+      "cue_file": "episodes/ep5/lip_cues/ga_06.json",
+      "speaker": "rooster",
+      "actors": [
+        "rooster"
+      ],
+      "lines": [
+        69,
+        71
+      ],
+      "start": 240.58891666666668,
+      "end": 247.11954166666666,
+      "start_sample": 11548268,
+      "end_sample": 11861738,
+      "mix_end": 247.11954166666666,
+      "source_start": 264.14,
+      "source_end": 273.8
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "rabbit_full": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      124,
+      90,
+      479,
+      863
+    ],
+    "width": 355,
+    "height": 773
+  },
+  "rabbit_head_crying": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      501,
+      324,
+      955,
+      688
+    ],
+    "width": 454,
+    "height": 364
+  },
+  "rabbit_head_happy": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      983,
+      170,
+      1353,
+      700
+    ],
+    "width": 370,
+    "height": 530
+  },
+  "fox_full": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      1436,
+      92,
+      1921,
+      867
+    ],
+    "width": 485,
+    "height": 775
+  },
+  "fox_head_scared": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      1843,
+      322,
+      2254,
+      670
+    ],
+    "width": 411,
+    "height": 348
+  },
+  "rooster_with_scythe": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      79,
+      887,
+      735,
+      1694
+    ],
+    "width": 656,
+    "height": 807
+  },
+  "bear_full": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      777,
+      863,
+      1235,
+      1686
+    ],
+    "width": 458,
+    "height": 823
+  },
+  "dog_spotted_full": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      1350,
+      987,
+      1744,
+      1682
+    ],
+    "width": 394,
+    "height": 695
+  },
+  "dog_golden_full": {
+    "group": "character",
+    "sheet": "ep5_sheet.png",
+    "source_box": [
+      1820,
+      966,
+      2259,
+      1684
+    ],
+    "width": 439,
+    "height": 718
+  },
+  "ice_house": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      81,
+      1494,
+      589,
+      1896
+    ],
+    "width": 508,
+    "height": 402
+  },
+  "wood_house": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      625,
+      1501,
+      1135,
+      1894
+    ],
+    "width": 510,
+    "height": 393
+  },
+  "fireplace_lit": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1194,
+      1520,
+      1664,
+      1869
+    ],
+    "width": 470,
+    "height": 349
+  },
+  "scythe": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      134,
+      1922,
+      581,
+      2261
+    ],
+    "width": 447,
+    "height": 339
+  },
+  "winter_coat": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      667,
+      1920,
+      1084,
+      2273
+    ],
+    "width": 417,
+    "height": 353
+  },
+  "meltwater_ice": {
+    "group": "prop",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1160,
+      2015,
+      1652,
+      2226
+    ],
+    "width": 492,
+    "height": 211
+  },
+  "rabbit_mouth_closed": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      112,
+      115,
+      437,
+      294
+    ],
+    "width": 325,
+    "height": 179,
+    "speaker": "rabbit",
+    "pose": "closed",
+    "rhubarb": [
+      "A",
+      "X"
+    ]
+  },
+  "rabbit_mouth_mid": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      511,
+      101,
+      839,
+      296
+    ],
+    "width": 328,
+    "height": 195,
+    "speaker": "rabbit",
+    "pose": "mid",
+    "rhubarb": [
+      "B",
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  "rabbit_mouth_wide": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      908,
+      94,
+      1241,
+      302
+    ],
+    "width": 333,
+    "height": 208,
+    "speaker": "rabbit",
+    "pose": "wide",
+    "rhubarb": [
+      "D"
+    ]
+  },
+  "rabbit_mouth_round": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1311,
+      92,
+      1640,
+      304
+    ],
+    "width": 329,
+    "height": 212,
+    "speaker": "rabbit",
+    "pose": "round",
+    "rhubarb": [
+      "E",
+      "F"
+    ]
+  },
+  "fox_mouth_closed": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      92,
+      366,
+      458,
+      548
+    ],
+    "width": 366,
+    "height": 182,
+    "speaker": "fox",
+    "pose": "closed",
+    "rhubarb": [
+      "A",
+      "X"
+    ]
+  },
+  "fox_mouth_mid": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      492,
+      359,
+      866,
+      573
+    ],
+    "width": 374,
+    "height": 214,
+    "speaker": "fox",
+    "pose": "mid",
+    "rhubarb": [
+      "B",
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  "fox_mouth_wide": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      889,
+      352,
+      1269,
+      589
+    ],
+    "width": 380,
+    "height": 237,
+    "speaker": "fox",
+    "pose": "wide",
+    "rhubarb": [
+      "D"
+    ]
+  },
+  "fox_mouth_round": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1291,
+      352,
+      1656,
+      579
+    ],
+    "width": 365,
+    "height": 227,
+    "speaker": "fox",
+    "pose": "round",
+    "rhubarb": [
+      "E",
+      "F"
+    ]
+  },
+  "rooster_mouth_closed": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      173,
+      643,
+      380,
+      839
+    ],
+    "width": 207,
+    "height": 196,
+    "speaker": "rooster",
+    "pose": "closed",
+    "rhubarb": [
+      "A",
+      "X"
+    ]
+  },
+  "rooster_mouth_mid": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      568,
+      636,
+      789,
+      846
+    ],
+    "width": 221,
+    "height": 210,
+    "speaker": "rooster",
+    "pose": "mid",
+    "rhubarb": [
+      "B",
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  "rooster_mouth_wide": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      972,
+      625,
+      1192,
+      866
+    ],
+    "width": 220,
+    "height": 241,
+    "speaker": "rooster",
+    "pose": "wide",
+    "rhubarb": [
+      "D"
+    ]
+  },
+  "rooster_mouth_round": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1404,
+      626,
+      1561,
+      859
+    ],
+    "width": 157,
+    "height": 233,
+    "speaker": "rooster",
+    "pose": "round",
+    "rhubarb": [
+      "E",
+      "F"
+    ]
+  },
+  "bear_mouth_closed": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      262,
+      897,
+      617,
+      1142
+    ],
+    "width": 355,
+    "height": 245,
+    "speaker": "bear",
+    "pose": "closed",
+    "rhubarb": [
+      "A",
+      "X"
+    ]
+  },
+  "bear_mouth_mid": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      690,
+      890,
+      1054,
+      1141
+    ],
+    "width": 364,
+    "height": 251,
+    "speaker": "bear",
+    "pose": "mid",
+    "rhubarb": [
+      "B",
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  "bear_mouth_wide": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1121,
+      885,
+      1487,
+      1146
+    ],
+    "width": 366,
+    "height": 261,
+    "speaker": "bear",
+    "pose": "wide",
+    "rhubarb": [
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "dog_mouth_closed": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      298,
+      1173,
+      617,
+      1410
+    ],
+    "width": 319,
+    "height": 237,
+    "speaker": "dog",
+    "pose": "closed",
+    "rhubarb": [
+      "A",
+      "X"
+    ]
+  },
+  "dog_mouth_mid": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      707,
+      1176,
+      1033,
+      1428
+    ],
+    "width": 326,
+    "height": 252,
+    "speaker": "dog",
+    "pose": "mid",
+    "rhubarb": [
+      "B",
+      "C",
+      "G",
+      "H"
+    ]
+  },
+  "dog_mouth_wide": {
+    "group": "mouth",
+    "sheet": "ep5_extras.png",
+    "source_box": [
+      1130,
+      1175,
+      1454,
+      1440
+    ],
+    "width": 324,
+    "height": 265,
+    "speaker": "dog",
+    "pose": "wide",
+    "rhubarb": [
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "fox_coat_stand": {
+    "group": "character",
+    "sheet": "ep5_fox_coat.png",
+    "source_box": [
+      205,
+      247,
+      1032,
+      1520
+    ],
+    "width": 827,
+    "height": 1273
+  },
+  "fox_coat_run": {
+    "group": "character",
+    "sheet": "ep5_fox_coat.png",
+    "source_box": [
+      1055,
+      262,
+      2241,
+      1430
+    ],
+    "width": 1186,
+    "height": 1168
+  }
+}

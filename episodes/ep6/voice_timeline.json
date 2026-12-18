@@ -1,0 +1,147 @@
+{
+  "duration": 152.714313,
+  "sample_rate": 48000,
+  "target_lufs": -18.0,
+  "voices": [
+    {
+      "id": "sonduong_01",
+      "file": "input/ep6_voices/sonduong_01.wav",
+      "cue_file": "input/ep6_voices/sonduong_01.json",
+      "speaker": "teacher",
+      "actors": [
+        "teacher"
+      ],
+      "lines": [
+        17,
+        19
+      ],
+      "start": 57.225,
+      "end": 61.744188,
+      "start_sample": 2746800,
+      "end_sample": 2963721,
+      "mix_end": 61.744188,
+      "source_start": 57.16,
+      "source_end": 63.62
+    },
+    {
+      "id": "gaucon_01",
+      "file": "input/ep6_voices/gaucon_01.wav",
+      "cue_file": "input/ep6_voices/gaucon_01.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        22,
+        22
+      ],
+      "start": 67.179187,
+      "end": 69.948188,
+      "start_sample": 3224601,
+      "end_sample": 3357513,
+      "mix_end": 69.948188,
+      "source_start": 68.9,
+      "source_end": 71.9
+    },
+    {
+      "id": "bacsi_01",
+      "file": "input/ep6_voices/bacsi_01.wav",
+      "cue_file": "input/ep6_voices/bacsi_01.json",
+      "speaker": "doctor",
+      "actors": [
+        "doctor"
+      ],
+      "lines": [
+        25,
+        25
+      ],
+      "start": 77.663188,
+      "end": 80.014208,
+      "start_sample": 3727833,
+      "end_sample": 3840682,
+      "mix_end": 80.014208,
+      "source_start": 79.46,
+      "source_end": 81.88
+    },
+    {
+      "id": "gaucon_02",
+      "file": "input/ep6_voices/gaucon_02.wav",
+      "cue_file": "input/ep6_voices/gaucon_02.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        27,
+        28
+      ],
+      "start": 83.329208,
+      "end": 87.299833,
+      "start_sample": 3999802,
+      "end_sample": 4190392,
+      "mix_end": 87.299833,
+      "source_start": 85.04,
+      "source_end": 91.24
+    },
+    {
+      "id": "bacsi_02",
+      "file": "input/ep6_voices/bacsi_02.wav",
+      "cue_file": "input/ep6_voices/bacsi_02.json",
+      "speaker": "doctor",
+      "actors": [
+        "doctor"
+      ],
+      "lines": [
+        30,
+        37
+      ],
+      "start": 92.114833,
+      "end": 107.918917,
+      "start_sample": 4421512,
+      "end_sample": 5180108,
+      "mix_end": 107.918917,
+      "source_start": 95.9,
+      "source_end": 123.64
+    },
+    {
+      "id": "bacsi_03",
+      "file": "input/ep6_voices/bacsi_03.wav",
+      "cue_file": "input/ep6_voices/bacsi_03.json",
+      "speaker": "doctor",
+      "actors": [
+        "doctor"
+      ],
+      "lines": [
+        40,
+        45
+      ],
+      "start": 116.383917,
+      "end": 126.989646,
+      "start_sample": 5586428,
+      "end_sample": 6095503,
+      "mix_end": 126.989646,
+      "source_start": 131.95,
+      "source_end": 152.2
+    },
+    {
+      "id": "gaucon_03",
+      "file": "input/ep6_voices/gaucon_03.wav",
+      "cue_file": "input/ep6_voices/gaucon_03.json",
+      "speaker": "bear",
+      "actors": [
+        "bear"
+      ],
+      "lines": [
+        47,
+        47
+      ],
+      "start": 131.304646,
+      "end": 134.073646,
+      "start_sample": 6302623,
+      "end_sample": 6435535,
+      "mix_end": 134.073646,
+      "source_start": 156.36,
+      "source_end": 160.5
+    }
+  ]
+}

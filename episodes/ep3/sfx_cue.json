@@ -1,0 +1,22 @@
+[
+  { "time": 0.45, "file": "assets_library/sfx/01_paper_craft/book_open_1.mp3", "volume_db": -20 },
+  { "time": 0.90, "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3", "volume_db": -21, "fade_out": 0.6 },
+  { "time": 21.45, "file": "assets_library/sfx/02_cartoon_motion/whoosh_soft_1.mp3", "volume_db": -22, "fade_out": 0.25 },
+  { "time": 23.00, "file": "assets_library/sfx/03_emotions_reactions/shiver_cold_1.mp3", "volume_db": -20, "fade_out": 0.4 },
+  { "time": 29.00, "file": "assets_library/sfx/06_nature_weather/snow_footsteps_1.mp3", "volume_db": -20, "fade_out": 0.3 },
+  { "time": 38.30, "file": "assets_library/sfx/02_cartoon_motion/sparkle_magic_1.mp3", "volume_db": -19, "fade_out": 0.3 },
+  { "time": 44.30, "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3", "volume_db": -18 },
+  { "time": 45.30, "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_3.mp3", "volume_db": -18 },
+  { "time": 54.50, "file": "assets_library/sfx/06_nature_weather/snow_footsteps_2.mp3", "volume_db": -21, "fade_out": 0.3 },
+  { "time": 61.20, "file": "assets_library/sfx/05_home_daily/door_creak_1.mp3", "volume_db": -20, "fade_out": 0.35 },
+  { "time": 74.00, "file": "assets_library/sfx/05_home_daily/crunch_carrot_1.mp3", "volume_db": -17, "fade_out": 0.2 },
+  { "time": 79.40, "file": "assets_library/sfx/05_home_daily/door_creak_2.mp3", "volume_db": -20, "fade_out": 0.35 },
+  { "time": 86.30, "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3", "volume_db": -18 },
+  { "time": 98.50, "file": "assets_library/sfx/06_nature_weather/snow_footsteps_1.mp3", "volume_db": -21, "fade_out": 0.3 },
+  { "time": 115.00, "file": "assets_library/sfx/06_nature_weather/snow_footsteps_2.mp3", "volume_db": -21, "fade_out": 0.3 },
+  { "time": 129.00, "file": "assets_library/sfx/01_paper_craft/page_flip_fast_1.mp3", "volume_db": -22 },
+  { "time": 142.30, "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_1.mp3", "volume_db": -20 },
+  { "time": 154.30, "file": "assets_library/sfx/07_storybook_stingers/bedtime_bell_3.mp3", "volume_db": -21, "fade_out": 0.6 },
+  { "time": 166.50, "file": "assets_library/sfx/05_home_daily/crunch_carrot_2.mp3", "volume_db": -18 },
+  { "time": 170.60, "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3", "volume_db": -22, "fade_out": 1.6 }
+]

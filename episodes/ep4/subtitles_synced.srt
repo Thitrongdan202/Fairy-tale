@@ -1,0 +1,299 @@
+1
+00:00:00,030 --> 00:00:01,900
+Hello Mì!
+
+2
+00:00:02,010 --> 00:00:07,165
+Hôm nay sẽ kể cho Mì nghe một câu chuyện về chú dê con,
+
+3
+00:00:07,165 --> 00:00:11,945
+câu chuyện có tên là Dê Con Nhanh Trí.
+
+4
+00:00:11,945 --> 00:00:16,565
+Trong một ngôi nhà kia có dê mẹ và một chú dê con.
+
+5
+00:00:16,565 --> 00:00:21,096
+Một hôm, trước khi ra đồng ăn cỏ, dê mẹ dặn dê con:
+
+6
+00:00:21,096 --> 00:00:22,931
+"Con ở nhà chơi ngoan nhé.
+
+7
+00:00:23,021 --> 00:00:27,436
+Mẹ đi ra đồng ăn cỏ tươi để có thật nhiều sữa ngọt cho con bú.
+
+8
+00:00:27,436 --> 00:00:29,511
+Con nhớ đóng cửa cẩn thận.
+
+9
+00:00:29,561 --> 00:00:33,604
+Ai gọi cũng đừng mở cửa nhé, nếu không chó sói vào ăn thịt đấy."
+
+10
+00:00:33,707 --> 00:00:36,697
+Dê con vâng lời mẹ và hỏi thêm:
+
+11
+00:00:36,784 --> 00:00:40,754
+"Thế khi mẹ về, làm thế nào mà con biết để mở cửa ạ?"
+
+12
+00:00:41,313 --> 00:00:45,823
+Dê mẹ liền khen con thông minh và dặn dê con:
+
+13
+00:00:46,153 --> 00:00:49,479
+"Lúc nào về mẹ gọi cửa, mẹ sẽ nói:
+
+14
+00:00:49,479 --> 00:00:52,474
+Dê con ngoan ngoãn, mau mở cửa ra,
+
+15
+00:00:52,624 --> 00:00:55,038
+mẹ đã về nhà, cho các con bú.
+
+16
+00:00:55,365 --> 00:00:58,915
+Thế là con mở cửa cho mẹ."
+
+17
+00:00:58,945 --> 00:01:03,355
+Nhưng có một con sói hung ác nấp gần đó,
+
+18
+00:01:03,505 --> 00:01:07,235
+nó đã nghe tiếng dê mẹ dặn dê con như thế rồi.
+
+19
+00:01:07,905 --> 00:01:13,195
+Dê mẹ vừa đi khuất, sói liền chạy đến gọi cửa và giả giọng dê mẹ:
+
+20
+00:01:13,642 --> 00:01:16,602
+"Dê con ngoan ngoãn, mau mở cửa ra,
+
+21
+00:01:16,852 --> 00:01:19,312
+mẹ đã về nhà, cho các con bú."
+
+22
+00:01:19,869 --> 00:01:24,059
+Dê con trong nhà nghe thấy tiếng gọi cửa vội vàng chạy ra.
+
+23
+00:01:25,069 --> 00:01:28,444
+Nghe đúng câu mẹ dặn, dê con định mở cửa,
+
+24
+00:01:28,444 --> 00:01:31,879
+nhưng thấy giọng ồm ồm, không phải giọng của mẹ.
+
+25
+00:01:32,069 --> 00:01:34,139
+Dê con suy nghĩ một lát rồi hỏi:
+
+26
+00:01:34,440 --> 00:01:38,411
+"Mẹ đấy ư? Sao hôm nay giọng của mẹ lại ồm ồm thế ạ?"
+
+27
+00:01:39,048 --> 00:01:42,933
+Sói sợ bị lộ nhưng vẫn khôn ngoan trả lời:
+
+28
+00:01:42,933 --> 00:01:47,321
+"Mẹ đi ra đồng cảm gió nên khàn tiếng đấy con ạ."
+
+29
+00:01:47,618 --> 00:01:49,977
+Dê con vẫn e ngại:
+
+30
+00:01:49,977 --> 00:01:53,378
+"Mọi lần mẹ về thì mẹ thò chân qua khe cửa cơ mà.
+
+31
+00:01:53,378 --> 00:01:56,738
+Chân của mẹ thon thon, con nhìn thấy là biết ngay."
+
+32
+00:01:57,294 --> 00:01:59,384
+Sói lại tìm cách chống chế:
+
+33
+00:01:59,446 --> 00:02:02,986
+"Mẹ dẫm phải gai, chân sưng vù hết lên,
+
+34
+00:02:03,136 --> 00:02:07,106
+thò vào khe cửa không vừa nữa, con mở cửa cho mẹ nhé."
+
+35
+00:02:09,149 --> 00:02:12,684
+Dê con cúi sát xuống đất và nhìn qua khe cửa,
+
+36
+00:02:12,684 --> 00:02:15,744
+dê con thấy cái chân lem luốc đen xì.
+
+37
+00:02:15,744 --> 00:02:20,015
+Dê con liền nói: "Thôi anh Sói ơi, chính là anh đây rồi!
+
+38
+00:02:20,015 --> 00:02:23,995
+Anh mau cút đi, kẻo mẹ tôi về húc cho anh vỡ bụng ra đấy.
+
+39
+00:02:23,995 --> 00:02:27,283
+Chân anh đen xì thế kia kìa, ai còn lạ gì nữa!"
+
+40
+00:02:27,616 --> 00:02:30,426
+Bị lộ, Sói vội vàng bỏ đi,
+
+41
+00:02:30,456 --> 00:02:35,346
+nhưng nó vẫn tìm cách để lừa dê con và không chịu bỏ cuộc.
+
+42
+00:02:36,336 --> 00:02:39,606
+Nó chạy ngay đến cửa hàng làm bánh.
+
+43
+00:02:40,316 --> 00:02:44,071
+Chờ lúc người làm bánh đi vắng, Sói vội cho chân vào thùng bột,
+
+44
+00:02:44,071 --> 00:02:48,106
+bột dính đến đầu gối trắng toát.
+
+45
+00:02:48,236 --> 00:02:53,586
+Xong xuôi, Sói chạy về gọi dê con bằng giọng nhẹ nhàng:
+
+46
+00:02:54,173 --> 00:02:56,993
+"Dê con ngoan ngoãn, mau mở cửa ra,
+
+47
+00:02:57,243 --> 00:02:59,589
+mẹ đã về nhà, cho các con bú."
+
+48
+00:03:00,202 --> 00:03:03,507
+Dê con chạy vội ra ngó qua khe cửa,
+
+49
+00:03:03,507 --> 00:03:07,492
+lần này nó thấy rõ ràng bốn chân màu trắng.
+
+50
+00:03:08,302 --> 00:03:10,652
+Thôi, đích thị là mẹ đã về rồi!
+
+51
+00:03:10,722 --> 00:03:15,312
+Nhưng cái mũi thính của dê con lại ngửi thấy cái mùi gì đó hôi hôi,
+
+52
+00:03:15,342 --> 00:03:18,452
+chứ không phải thơm như mùi sữa của mẹ.
+
+53
+00:03:19,702 --> 00:03:23,092
+Dê con ngần ngại, khe khẽ bắc ghế,
+
+54
+00:03:23,242 --> 00:03:26,057
+nghếch cổ nhìn qua khe tường ra ngoài,
+
+55
+00:03:26,057 --> 00:03:30,072
+nó thấy hai tai lem luốc và nhọn hoắt.
+
+56
+00:03:30,502 --> 00:03:36,087
+Thôi, đúng là tai anh Sói rồi! Dê con gọi Sói và bảo:
+
+57
+00:03:36,087 --> 00:03:39,188
+"Tai anh đen và nhọn chẳng giống mẹ tôi tí nào,
+
+58
+00:03:39,188 --> 00:03:41,708
+anh Sói hung ác ơi, anh cút ngay đi!
+
+59
+00:03:41,708 --> 00:03:45,487
+Mẹ tôi về húc cho anh vỡ bụng đấy, sừng của mẹ tôi nhọn lắm!"
+
+60
+00:03:45,694 --> 00:03:48,609
+Sói bị lộ, vội vàng bỏ chạy,
+
+61
+00:03:48,609 --> 00:03:53,844
+nó cố hết sức tìm cách giấu đôi tai lem luốc và nhọn hoắt mà không được.
+
+62
+00:03:54,154 --> 00:03:59,564
+Nó chưa dám quay trở lại thì dê mẹ đã về và gọi cửa:
+
+63
+00:03:59,725 --> 00:04:02,725
+"Dê con ngoan ngoãn mở cửa ra,
+
+64
+00:04:02,875 --> 00:04:05,289
+mẹ đã về nhà, cho các con bú."
+
+65
+00:04:06,030 --> 00:04:08,685
+Dê con nghe đúng tiếng mẹ,
+
+66
+00:04:08,685 --> 00:04:12,565
+nó cúi nhìn qua khe cửa, đúng là chân mẹ,
+
+67
+00:04:12,565 --> 00:04:16,945
+nó trèo lên nhìn qua khe tường, đúng là tai của mẹ.
+
+68
+00:04:16,945 --> 00:04:18,925
+Nó mở cửa ngay cho mẹ vào,
+
+69
+00:04:18,925 --> 00:04:24,085
+nó kể chuyện sói đến lừa nó cho dê mẹ nghe.
+
+70
+00:04:24,085 --> 00:04:29,325
+Dê mẹ ôm con vào lòng, khen con nhanh trí và can đảm.
+
+71
+00:04:29,325 --> 00:04:32,845
+Dê con được bú một bữa sữa
+
+72
+00:04:32,845 --> 00:04:35,305
+thật thơm ngon và ngọt ngào.
+
+73
+00:04:35,305 --> 00:04:37,540
+Câu hỏi cho Mì nè:
+
+74
+00:04:37,650 --> 00:04:44,560
+Trước khi ra đồng ăn cỏ, dê mẹ dặn dê con ở nhà phải thế nào?
+
+75
+00:04:45,170 --> 00:04:46,420
+Chúc Mì ngủ ngon nha!

@@ -1,0 +1,374 @@
+{
+  "bear_idle": {
+    "group": "character",
+    "sheet": "ep6_gau_con_main.png",
+    "source_box": [
+      180,
+      229,
+      930,
+      1358
+    ],
+    "width": 774,
+    "height": 1153
+  },
+  "bear_eat_sweets": {
+    "group": "character",
+    "sheet": "ep6_gau_con_main.png",
+    "source_box": [
+      1047,
+      238,
+      1709,
+      1356
+    ],
+    "width": 686,
+    "height": 1142
+  },
+  "bear_toothache_cry": {
+    "group": "character",
+    "sheet": "ep6_gau_con_main.png",
+    "source_box": [
+      1918,
+      244,
+      2548,
+      1360
+    ],
+    "width": 654,
+    "height": 1140
+  },
+  "bear_surprised": {
+    "group": "character",
+    "sheet": "ep6_gau_con_emotions.png",
+    "source_box": [
+      180,
+      229,
+      797,
+      1358
+    ],
+    "width": 641,
+    "height": 1153
+  },
+  "bear_shy_sorry": {
+    "group": "character",
+    "sheet": "ep6_gau_con_emotions.png",
+    "source_box": [
+      1090,
+      261,
+      1644,
+      1355
+    ],
+    "width": 578,
+    "height": 1118
+  },
+  "bear_brush_teeth": {
+    "group": "character",
+    "sheet": "ep6_gau_con_emotions.png",
+    "source_box": [
+      1831,
+      242,
+      2548,
+      1360
+    ],
+    "width": 741,
+    "height": 1142
+  },
+  "bear_bed_candy": {
+    "group": "character",
+    "sheet": "ep6_gau_con_bed.png",
+    "source_box": [
+      368,
+      237,
+      1964,
+      1660
+    ],
+    "width": 1620,
+    "height": 1447
+  },
+  "teacher_point": {
+    "group": "character",
+    "sheet": "ep6_co_giao_son_duong.png",
+    "source_box": [
+      259,
+      149,
+      1126,
+      1644
+    ],
+    "width": 891,
+    "height": 1519
+  },
+  "teacher_smile": {
+    "group": "character",
+    "sheet": "ep6_co_giao_son_duong.png",
+    "source_box": [
+      1481,
+      151,
+      2060,
+      1645
+    ],
+    "width": 603,
+    "height": 1518
+  },
+  "doctor_examine": {
+    "group": "character",
+    "sheet": "ep6_bac_si_voi.png",
+    "source_box": [
+      108,
+      261,
+      936,
+      1361
+    ],
+    "width": 852,
+    "height": 1124
+  },
+  "doctor_explain": {
+    "group": "character",
+    "sheet": "ep6_bac_si_voi.png",
+    "source_box": [
+      984,
+      247,
+      1743,
+      1361
+    ],
+    "width": 783,
+    "height": 1138
+  },
+  "doctor_advise": {
+    "group": "character",
+    "sheet": "ep6_bac_si_voi.png",
+    "source_box": [
+      1842,
+      254,
+      2590,
+      1363
+    ],
+    "width": 772,
+    "height": 1133
+  },
+  "mama_worry_lead": {
+    "group": "character",
+    "sheet": "ep6_gau_me.png",
+    "source_box": [
+      242,
+      193,
+      1119,
+      1629
+    ],
+    "width": 901,
+    "height": 1460
+  },
+  "mama_smile_warm": {
+    "group": "character",
+    "sheet": "ep6_gau_me.png",
+    "source_box": [
+      1396,
+      161,
+      2060,
+      1632
+    ],
+    "width": 688,
+    "height": 1495
+  },
+  "cavity_bug_happy": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      191,
+      210,
+      658,
+      699
+    ],
+    "width": 491,
+    "height": 513
+  },
+  "cavity_bug_flee": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      755,
+      208,
+      1352,
+      689
+    ],
+    "width": 621,
+    "height": 505
+  },
+  "tooth_clean": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      1486,
+      202,
+      1973,
+      694
+    ],
+    "width": 511,
+    "height": 516
+  },
+  "tooth_decay": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      2142,
+      271,
+      2514,
+      695
+    ],
+    "width": 396,
+    "height": 448
+  },
+  "prop_honey_sweets": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      180,
+      914,
+      974,
+      1414
+    ],
+    "width": 818,
+    "height": 524
+  },
+  "prop_dental_chair": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      1156,
+      812,
+      1714,
+      1408
+    ],
+    "width": 582,
+    "height": 620
+  },
+  "prop_chalkboard": {
+    "group": "prop",
+    "sheet": "ep6_props_clinic.png",
+    "source_box": [
+      1941,
+      848,
+      2536,
+      1402
+    ],
+    "width": 619,
+    "height": 578
+  },
+  "bear_walk_skip": {
+    "group": "character",
+    "sheet": "ep6_gau_con_actions.png",
+    "source_box": [
+      115,
+      229,
+      915,
+      1335
+    ],
+    "width": 824,
+    "height": 1130
+  },
+  "bear_pout_refuse": {
+    "group": "character",
+    "sheet": "ep6_gau_con_actions.png",
+    "source_box": [
+      1051,
+      249,
+      1673,
+      1357
+    ],
+    "width": 646,
+    "height": 1132
+  },
+  "bear_jump_joy": {
+    "group": "character",
+    "sheet": "ep6_gau_con_actions.png",
+    "source_box": [
+      1798,
+      208,
+      2622,
+      1261
+    ],
+    "width": 848,
+    "height": 1077
+  },
+  "mama_walk_lead": {
+    "group": "character",
+    "sheet": "ep6_gau_me_actions.png",
+    "source_box": [
+      207,
+      193,
+      1118,
+      1599
+    ],
+    "width": 935,
+    "height": 1430
+  },
+  "mama_kneel_hug": {
+    "group": "character",
+    "sheet": "ep6_gau_me_actions.png",
+    "source_box": [
+      1172,
+      333,
+      2224,
+      1584
+    ],
+    "width": 1076,
+    "height": 1275
+  },
+  "teacher_demo_brush": {
+    "group": "character",
+    "sheet": "ep6_co_giao_son_duong_actions.png",
+    "source_box": [
+      258,
+      149,
+      1085,
+      1638
+    ],
+    "width": 851,
+    "height": 1513
+  },
+  "teacher_wave_encourage": {
+    "group": "character",
+    "sheet": "ep6_co_giao_son_duong_actions.png",
+    "source_box": [
+      1297,
+      174,
+      2069,
+      1645
+    ],
+    "width": 796,
+    "height": 1495
+  },
+  "doctor_treat_lean": {
+    "group": "character",
+    "sheet": "Gemini_Generated_Image_sfja1xsfja1xsfja.png",
+    "source_box": [
+      98,
+      299,
+      960,
+      1362
+    ],
+    "width": 886,
+    "height": 1087
+  },
+  "doctor_laugh_step": {
+    "group": "character",
+    "sheet": "Gemini_Generated_Image_sfja1xsfja1xsfja.png",
+    "source_box": [
+      995,
+      247,
+      1760,
+      1359
+    ],
+    "width": 789,
+    "height": 1136
+  },
+  "doctor_wave_goodbye": {
+    "group": "character",
+    "sheet": "Gemini_Generated_Image_sfja1xsfja1xsfja.png",
+    "source_box": [
+      1817,
+      254,
+      2600,
+      1363
+    ],
+    "width": 807,
+    "height": 1133
+  }
+}

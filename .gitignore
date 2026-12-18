@@ -1,0 +1,59 @@
+# Thư mục tạm và kết quả render
+work/
+work_*/
+episodes/*/work*/
+episodes/*/output/
+episodes/*/preview/
+episodes/*/test_clips/
+episodes/*/frames/
+temp/
+tmp/
+
+# Video, audio và file nén dung lượng lớn
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Công cụ nhị phân và model ngoài
+tools/rhubarb/
+tools/rife/
+*.exe
+*.dll
+*.bin
+*.onnx
+*.param
+
+# Cache Python / Node
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# IDE và hệ điều hành
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Biến môi trường và khóa bảo mật
+.env
+.env.*
+*.key
+*.pem

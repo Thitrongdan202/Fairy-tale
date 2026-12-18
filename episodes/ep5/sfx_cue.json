@@ -1,0 +1,202 @@
+[
+  {
+    "time": 1.0702,
+    "file": "assets_library/sfx/06_nature_weather/rain_gentle_1.mp3",
+    "volume_db": -29,
+    "fade_out": 1.9,
+    "line": 1,
+    "note": "opening rain"
+  },
+  {
+    "time": 31.1164,
+    "file": "assets_library/sfx/06_nature_weather/ice_crack_3.mp3",
+    "volume_db": -23,
+    "fade_out": 0.24,
+    "line": 6,
+    "note": "ice cracking"
+  },
+  {
+    "time": 32.3022,
+    "file": "assets_library/sfx/06_nature_weather/water_drip_1.mp3",
+    "volume_db": -27,
+    "fade_out": 2.4,
+    "line": 6,
+    "note": "meltwater drips"
+  },
+  {
+    "time": 39.8433,
+    "file": "assets_library/sfx/05_home_daily/door_knock_2.mp3",
+    "volume_db": -20,
+    "fade_out": 0.22,
+    "line": 8,
+    "note": "fox knocks"
+  },
+  {
+    "time": 48.1463,
+    "file": "assets_library/sfx/05_home_daily/door_close_3.mp3",
+    "volume_db": -17,
+    "fade_out": 0.23,
+    "line": 10,
+    "note": "door slams"
+  },
+  {
+    "time": 54.352,
+    "file": "assets_library/sfx/04_animals/dog_bark_small_3.mp3",
+    "volume_db": -23,
+    "fade_out": 0.09,
+    "line": 12,
+    "note": "dogs arrive"
+  },
+  {
+    "time": 82.7714,
+    "file": "assets_library/sfx/05_home_daily/door_knock_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.25,
+    "line": 20,
+    "note": "dogs knock"
+  },
+  {
+    "time": 86.6647,
+    "file": "assets_library/sfx/04_animals/dog_bark_small_2.mp3",
+    "volume_db": -27,
+    "fade_out": 0.73,
+    "line": 21,
+    "note": "barks behind dialogue"
+  },
+  {
+    "time": 100.942,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 24,
+    "note": "dogs flee"
+  },
+  {
+    "time": 108.0252,
+    "file": "assets_library/sfx/08_impacts_transitions/heavy_footstep_2.mp3",
+    "volume_db": -23,
+    "fade_out": 0.1,
+    "line": 26,
+    "note": "bear arrives"
+  },
+  {
+    "time": 139.8242,
+    "file": "assets_library/sfx/05_home_daily/door_knock_2.mp3",
+    "volume_db": -21,
+    "fade_out": 0.24,
+    "line": 35,
+    "note": "bear knocks"
+  },
+  {
+    "time": 141.4468,
+    "file": "assets_library/sfx/04_animals/bear_growl_1.mp3",
+    "volume_db": -22,
+    "fade_out": 0.22,
+    "line": 35,
+    "note": "bear growls"
+  },
+  {
+    "time": 154.1187,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.27,
+    "line": 39,
+    "note": "bear flees"
+  },
+  {
+    "time": 156.6361,
+    "file": "assets_library/sfx/02_cartoon_motion/whoosh_soft_1.mp3",
+    "volume_db": -24,
+    "fade_out": 0.22,
+    "line": 40,
+    "note": "next scene"
+  },
+  {
+    "time": 162.8351,
+    "file": "assets_library/sfx/04_animals/wings_flutter_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.12,
+    "line": 41,
+    "note": "rooster arrives"
+  },
+  {
+    "time": 181.0272,
+    "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3",
+    "volume_db": -23,
+    "fade_out": 0.08,
+    "line": 46,
+    "note": "thought bubble"
+  },
+  {
+    "time": 203.1537,
+    "file": "assets_library/sfx/05_home_daily/footsteps_grass_2.mp3",
+    "volume_db": -24,
+    "fade_out": 0.3,
+    "line": 55,
+    "note": "walk home"
+  },
+  {
+    "time": 209.5099,
+    "file": "assets_library/sfx/04_animals/rooster_crow_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.9,
+    "line": 56,
+    "note": "rooster crow"
+  },
+  {
+    "time": 224.3275,
+    "file": "assets_library/sfx/04_animals/wings_flutter_1.mp3",
+    "volume_db": -22,
+    "fade_out": 0.12,
+    "line": 62,
+    "note": "rooster flaps"
+  },
+  {
+    "time": 239.8584,
+    "file": "assets_library/sfx/04_animals/wings_flutter_3.mp3",
+    "volume_db": -22,
+    "fade_out": 0.55,
+    "line": 68,
+    "note": "rooster flaps again"
+  },
+  {
+    "time": 251.8926,
+    "file": "assets_library/sfx/05_home_daily/door_close_3.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 72,
+    "note": "fox bolts through door"
+  },
+  {
+    "time": 254.2847,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -17,
+    "fade_out": 0.47,
+    "line": 73,
+    "note": "fox runs into forest"
+  },
+  {
+    "time": 254.6461,
+    "file": "assets_library/sfx/06_nature_weather/leaves_rustle_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.24,
+    "line": 73,
+    "note": "forest leaves"
+  },
+  {
+    "time": 263.9681,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -24,
+    "fade_out": 0.25,
+    "line": 76,
+    "note": "question card"
+  },
+  {
+    "time": 270.5007,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -24,
+    "fade_out": 1.7,
+    "line": 78,
+    "note": "goodnight music box"
+  }
+]

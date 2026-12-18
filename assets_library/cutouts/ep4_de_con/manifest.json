@@ -1,0 +1,346 @@
+{
+  "mother_standing": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      130,
+      104
+    ],
+    "size": [
+      346,
+      889
+    ]
+  },
+  "kid_full": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1063,
+      407
+    ],
+    "size": [
+      314,
+      583
+    ]
+  },
+  "kid_face_worried": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1686,
+      504
+    ],
+    "size": [
+      288,
+      232
+    ]
+  },
+  "kid_face_happy": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1683,
+      754
+    ],
+    "size": [
+      292,
+      234
+    ]
+  },
+  "wolf_low": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      50,
+      1061
+    ],
+    "size": [
+      596,
+      916
+    ]
+  },
+  "wolf_rising": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      643,
+      1050
+    ],
+    "size": [
+      743,
+      929
+    ]
+  },
+  "wolf_muzzle_1": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1031,
+      1072
+    ],
+    "size": [
+      171,
+      116
+    ]
+  },
+  "wolf_muzzle_2": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1054,
+      1181
+    ],
+    "size": [
+      135,
+      99
+    ]
+  },
+  "latched_door": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      535,
+      1546
+    ],
+    "size": [
+      289,
+      427
+    ]
+  },
+  "vegetable_basket": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1208,
+      1292
+    ],
+    "size": [
+      239,
+      245
+    ]
+  },
+  "flour_sack": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1226,
+      1760
+    ],
+    "size": [
+      234,
+      224
+    ]
+  },
+  "wolf_legs_flour": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1459,
+      1648
+    ],
+    "size": [
+      460,
+      323
+    ]
+  },
+  "mother_extras": {
+    "source": "ep4_extras.png",
+    "origin": [
+      163,
+      104
+    ],
+    "size": [
+      501,
+      1282
+    ]
+  },
+  "mother_mouth_1": {
+    "source": "ep4_extras.png",
+    "origin": [
+      776,
+      286
+    ],
+    "size": [
+      262,
+      307
+    ]
+  },
+  "mother_mouth_2": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1070,
+      281
+    ],
+    "size": [
+      259,
+      321
+    ]
+  },
+  "mother_mouth_3": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1365,
+      279
+    ],
+    "size": [
+      257,
+      326
+    ]
+  },
+  "mother_mouth_4": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1654,
+      276
+    ],
+    "size": [
+      251,
+      328
+    ]
+  },
+  "kid_mouth_1": {
+    "source": "ep4_extras.png",
+    "origin": [
+      778,
+      655
+    ],
+    "size": [
+      245,
+      182
+    ]
+  },
+  "kid_mouth_2": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1070,
+      651
+    ],
+    "size": [
+      242,
+      194
+    ]
+  },
+  "kid_mouth_3": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1363,
+      645
+    ],
+    "size": [
+      239,
+      212
+    ]
+  },
+  "kid_mouth_4": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1656,
+      646
+    ],
+    "size": [
+      238,
+      212
+    ]
+  },
+  "wolf_muzzle_3": {
+    "source": "ep4_extras.png",
+    "origin": [
+      960,
+      954
+    ],
+    "size": [
+      374,
+      277
+    ]
+  },
+  "wolf_muzzle_4": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1363,
+      950
+    ],
+    "size": [
+      329,
+      305
+    ]
+  },
+  "wood_stool": {
+    "source": "ep4_extras.png",
+    "origin": [
+      139,
+      1511
+    ],
+    "size": [
+      398,
+      443
+    ]
+  },
+  "goat_legs_white": {
+    "source": "ep4_extras.png",
+    "origin": [
+      633,
+      1419
+    ],
+    "size": [
+      342,
+      534
+    ]
+  },
+  "wolf_legs_muddy": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1046,
+      1430
+    ],
+    "size": [
+      563,
+      514
+    ]
+  },
+  "mother_horns": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1585,
+      1299
+    ],
+    "size": [
+      386,
+      205
+    ]
+  },
+  "milk_bottle": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1690,
+      1560
+    ],
+    "size": [
+      193,
+      390
+    ]
+  },
+  "kid_head": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1063,
+      407
+    ],
+    "size": [
+      314,
+      583
+    ],
+    "variant_of": "kid_full"
+  },
+  "kid_body": {
+    "source": "ep4_sheet.png",
+    "origin": [
+      1063,
+      407
+    ],
+    "size": [
+      314,
+      583
+    ],
+    "variant_of": "kid_full"
+  },
+  "wolf_legs_black": {
+    "source": "ep4_extras.png",
+    "origin": [
+      1046,
+      1430
+    ],
+    "size": [
+      563,
+      514
+    ],
+    "variant_of": "wolf_legs_muddy"
+  }
+}

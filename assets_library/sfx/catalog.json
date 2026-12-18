@@ -1,0 +1,1802 @@
+{
+  "assets_library/sfx/01_paper_craft/page_flip_fast_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "page_flip_fast",
+    "query": "book pages flipping fast",
+    "freesound_id": 484908,
+    "name": "Fast Page Turn - 2",
+    "duration": 0.806916,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/page_flip_fast_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "page_flip_fast",
+    "query": "book pages flipping fast",
+    "freesound_id": 484909,
+    "name": "Fast Page Turn - 3",
+    "duration": 1.18422,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/book_open_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "book_open",
+    "query": "hardcover book open",
+    "freesound_id": 862316,
+    "name": "Close Book 2",
+    "duration": 0.257229,
+    "rating": 4.2
+  },
+  "assets_library/sfx/01_paper_craft/book_open_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "book_open",
+    "query": "hardcover book open",
+    "freesound_id": 862315,
+    "name": "Close Book 1",
+    "duration": 0.30575,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_fold_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_fold",
+    "query": "paper folding crease",
+    "freesound_id": 118606,
+    "name": "creasing paper.WAV",
+    "duration": 7.64333,
+    "rating": 4.5
+  },
+  "assets_library/sfx/01_paper_craft/paper_fold_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_fold",
+    "query": "paper folding crease",
+    "freesound_id": 541254,
+    "name": "Opening Folded Creased Paper/Map",
+    "duration": 3.47138,
+    "rating": 4.333333333333333
+  },
+  "assets_library/sfx/01_paper_craft/paper_rustle_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_rustle",
+    "query": "soft paper rustle",
+    "freesound_id": 642770,
+    "name": "Paper shuffling.mp3",
+    "duration": 2.90249,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_rustle_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_rustle",
+    "query": "soft paper rustle",
+    "freesound_id": 461694,
+    "name": "Paper crumpling and wadding into a ball softly 2",
+    "duration": 2.44351,
+    "rating": 4.888888888888889
+  },
+  "assets_library/sfx/01_paper_craft/paper_crumple_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_crumple",
+    "query": "paper crumple short",
+    "freesound_id": 82372,
+    "name": "paper crush short 1.wav",
+    "duration": 0.562517,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_crumple_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_crumple",
+    "query": "paper crumple short",
+    "freesound_id": 82374,
+    "name": "paper crush short 3.wav",
+    "duration": 0.625011,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_tear_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_tear",
+    "query": "paper rip tear",
+    "freesound_id": 792939,
+    "name": "Paper Rip 1",
+    "duration": 1.21542,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_tear_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_tear",
+    "query": "paper rip tear",
+    "freesound_id": 710162,
+    "name": "Paper Rip 3",
+    "duration": 0.801088,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/scissor_snip_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "scissor_snip",
+    "query": "scissors cutting paper",
+    "freesound_id": 240474,
+    "name": "Scissors2.wav",
+    "duration": 0.583917,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/scissor_snip_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "scissor_snip",
+    "query": "scissors cutting paper",
+    "freesound_id": 216094,
+    "name": "Scissors Cutting Denim",
+    "duration": 1.02249,
+    "rating": 4.857142857142857
+  },
+  "assets_library/sfx/01_paper_craft/pencil_sketch_1.mp3": {
+    "category": "01_paper_craft",
+    "key": "pencil_sketch",
+    "query": "pencil drawing paper short",
+    "freesound_id": 335514,
+    "name": "writing-short-5",
+    "duration": 1.75,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/pencil_sketch_2.mp3": {
+    "category": "01_paper_craft",
+    "key": "pencil_sketch",
+    "query": "pencil drawing paper short",
+    "freesound_id": 335511,
+    "name": "writing-short-2.wav",
+    "duration": 0.916667,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_mouth_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_mouth",
+    "query": "cartoon pop mouth",
+    "freesound_id": 744144,
+    "name": "bubble pop 6",
+    "duration": 0.127271,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_mouth_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_mouth",
+    "query": "cartoon pop mouth",
+    "freesound_id": 744140,
+    "name": "bubble pop 2",
+    "duration": 0.226271,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_bubble_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_bubble",
+    "query": "cartoon bubble pop",
+    "freesound_id": 744144,
+    "name": "bubble pop 6",
+    "duration": 0.127271,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_bubble",
+    "query": "cartoon bubble pop",
+    "freesound_id": 744140,
+    "name": "bubble pop 2",
+    "duration": 0.226271,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/boing_spring_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "boing_spring",
+    "query": "cartoon boing spring",
+    "freesound_id": 221629,
+    "name": "Boing.wav",
+    "duration": 2.0,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/boing_spring_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "boing_spring",
+    "query": "cartoon boing spring",
+    "freesound_id": 334033,
+    "name": "Boing Spring Mouth harp 04-20-13 3.wav",
+    "duration": 0.812698,
+    "rating": 4.888888888888889
+  },
+  "assets_library/sfx/02_cartoon_motion/jump_hop_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "jump_hop",
+    "query": "cartoon jump hop",
+    "freesound_id": 458641,
+    "name": "Retro Jump 02.wav",
+    "duration": 0.158889,
+    "rating": 4.682539682539683
+  },
+  "assets_library/sfx/02_cartoon_motion/jump_hop_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "jump_hop",
+    "query": "cartoon jump hop",
+    "freesound_id": 458884,
+    "name": "Retro Jump 03.wav",
+    "duration": 0.257143,
+    "rating": 4.5
+  },
+  "assets_library/sfx/02_cartoon_motion/whoosh_soft_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "whoosh_soft",
+    "query": "soft whoosh transition",
+    "freesound_id": 802465,
+    "name": "Stick - Whoosh 7 (Soft)",
+    "duration": 0.663573,
+    "rating": 4.8
+  },
+  "assets_library/sfx/02_cartoon_motion/whoosh_soft_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "whoosh_soft",
+    "query": "soft whoosh transition",
+    "freesound_id": 848208,
+    "name": "Magical Airy Transition-Riser",
+    "duration": 1.72726,
+    "rating": 4.7
+  },
+  "assets_library/sfx/02_cartoon_motion/whoosh_fast_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "whoosh_fast",
+    "query": "fast swoosh cartoon",
+    "freesound_id": 615434,
+    "name": "Shlup.m4a",
+    "duration": 1.3932,
+    "rating": 4.5
+  },
+  "assets_library/sfx/02_cartoon_motion/whoosh_fast_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "whoosh_fast",
+    "query": "fast swoosh cartoon",
+    "freesound_id": 367219,
+    "name": "wind swish swoosh 2",
+    "duration": 1.5,
+    "rating": 3.230769230769231
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_up_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_up",
+    "query": "slide whistle up",
+    "freesound_id": 497092,
+    "name": "FX swanee whistle up.wav",
+    "duration": 1.2,
+    "rating": 4.805555555555555
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_up_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_up",
+    "query": "slide whistle up",
+    "freesound_id": 805086,
+    "name": "TOONImpt-CU_Slip And Fall 02_Nicholas Judy_TDC",
+    "duration": 0.86644,
+    "rating": 4.777777777777778
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_down_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_down",
+    "query": "slide whistle down",
+    "freesound_id": 497093,
+    "name": "FX swanee whistle down.wav",
+    "duration": 1.17408,
+    "rating": 4.866666666666666
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_down_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_down",
+    "query": "slide whistle down",
+    "freesound_id": 79672,
+    "name": "slide_whistle_down_fast_01.wav",
+    "duration": 0.591247,
+    "rating": 4.815789473684211
+  },
+  "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "blink_pop",
+    "query": "cartoon blink wink pop",
+    "freesound_id": 882267,
+    "name": "Cartoon Eye Blink",
+    "duration": 0.697313,
+    "rating": 0.0
+  },
+  "assets_library/sfx/02_cartoon_motion/zip_zoom_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "zip_zoom",
+    "query": "cartoon zip zoom away",
+    "freesound_id": 882287,
+    "name": "Cartoon Zip Run Away",
+    "duration": 0.772083,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/spin_twirl_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "spin_twirl",
+    "query": "cartoon spin twirl",
+    "freesound_id": 882288,
+    "name": "Cartoon Spin Whirl",
+    "duration": 2.41694,
+    "rating": 4.0
+  },
+  "assets_library/sfx/02_cartoon_motion/wobble_shake_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "wobble_shake",
+    "query": "cartoon wobble shake",
+    "freesound_id": 578402,
+    "name": "Rattle 1",
+    "duration": 1.89494,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/wobble_shake_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "wobble_shake",
+    "query": "cartoon wobble shake",
+    "freesound_id": 578404,
+    "name": "Rattle 2",
+    "duration": 1.89494,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/squish_plop_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "squish_plop",
+    "query": "cartoon squish plop",
+    "freesound_id": 237926,
+    "name": "Messy Splat 2",
+    "duration": 0.782948,
+    "rating": 4.733333333333333
+  },
+  "assets_library/sfx/02_cartoon_motion/squish_plop_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "squish_plop",
+    "query": "cartoon squish plop",
+    "freesound_id": 237924,
+    "name": "Splat and Crunch",
+    "duration": 0.666621,
+    "rating": 4.574468085106383
+  },
+  "assets_library/sfx/02_cartoon_motion/bonk_wood_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "bonk_wood",
+    "query": "cartoon wood bonk",
+    "freesound_id": 882289,
+    "name": "Cartoon Bonk Head Hit",
+    "duration": 0.634625,
+    "rating": 0.0
+  },
+  "assets_library/sfx/02_cartoon_motion/ding_idea_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "ding_idea",
+    "query": "bright bell ding idea",
+    "freesound_id": 791474,
+    "name": "Bell 01 OS",
+    "duration": 3.43219,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/ding_idea_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "ding_idea",
+    "query": "bright bell ding idea",
+    "freesound_id": 791475,
+    "name": "Bell 02 OS",
+    "duration": 3.85316,
+    "rating": 4.8
+  },
+  "assets_library/sfx/02_cartoon_motion/sparkle_magic_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "sparkle_magic",
+    "query": "magic sparkle chime short",
+    "freesound_id": 880770,
+    "name": "Cartoon Wink Sparkle",
+    "duration": 1.20729,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/sparkle_magic_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "sparkle_magic",
+    "query": "magic sparkle chime short",
+    "freesound_id": 880768,
+    "name": "Twinkle Star Sparkle",
+    "duration": 1.84731,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/fail_trombone_1.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "fail_trombone",
+    "query": "sad trombone fail cartoon",
+    "freesound_id": 181353,
+    "name": "Fail Jingle (layer 2)",
+    "duration": 6.56,
+    "rating": 4.233333333333333
+  },
+  "assets_library/sfx/02_cartoon_motion/fail_trombone_2.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "fail_trombone",
+    "query": "sad trombone fail cartoon",
+    "freesound_id": 181352,
+    "name": "Fail Jingle (layer 3)",
+    "duration": 6.56,
+    "rating": 2.810810810810811
+  },
+  "assets_library/sfx/03_emotions_reactions/shiver_cold_1.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "shiver_cold",
+    "query": "shivering teeth chatter cold",
+    "freesound_id": 517676,
+    "name": "Chattering Teeth",
+    "duration": 2.21751,
+    "rating": 4.090909090909091
+  },
+  "assets_library/sfx/03_emotions_reactions/gulp_swallow_1.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "gulp_swallow",
+    "query": "cartoon gulp swallow",
+    "freesound_id": 712050,
+    "name": "My Gulp Recording #4",
+    "duration": 1.0449,
+    "rating": 4.666666666666667
+  },
+  "assets_library/sfx/03_emotions_reactions/gulp_swallow_2.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "gulp_swallow",
+    "query": "cartoon gulp swallow",
+    "freesound_id": 450624,
+    "name": "Cartoon - Gulp!",
+    "duration": 1.11134,
+    "rating": 4.589285714285714
+  },
+  "assets_library/sfx/03_emotions_reactions/hiccup_cute_1.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "hiccup_cute",
+    "query": "cartoon hiccup",
+    "freesound_id": 735182,
+    "name": "Hiccuping man sound effect",
+    "duration": 1.119,
+    "rating": 4.0
+  },
+  "assets_library/sfx/03_emotions_reactions/hiccup_cute_2.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "hiccup_cute",
+    "query": "cartoon hiccup",
+    "freesound_id": 202800,
+    "name": "comedy  hiccup.wav",
+    "duration": 0.526062,
+    "rating": 3.3076923076923075
+  },
+  "assets_library/sfx/04_animals/rooster_crow_1.mp3": {
+    "category": "04_animals",
+    "key": "rooster_crow",
+    "query": "rooster crowing",
+    "freesound_id": 294464,
+    "name": "Kukeleku",
+    "duration": 2.67212,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/rooster_crow_2.mp3": {
+    "category": "04_animals",
+    "key": "rooster_crow",
+    "query": "rooster crowing",
+    "freesound_id": 165467,
+    "name": "Quiquiriquí",
+    "duration": 3.36246,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/chicken_cluck_1.mp3": {
+    "category": "04_animals",
+    "key": "chicken_cluck",
+    "query": "chicken clucking",
+    "freesound_id": 607245,
+    "name": "Chicken",
+    "duration": 1.92,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/chicken_cluck_2.mp3": {
+    "category": "04_animals",
+    "key": "chicken_cluck",
+    "query": "chicken clucking",
+    "freesound_id": 120582,
+    "name": "20110503_clucking.00.wav",
+    "duration": 2.04029,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/duck_quack_1.mp3": {
+    "category": "04_animals",
+    "key": "duck_quack",
+    "query": "duck quack",
+    "freesound_id": 581151,
+    "name": "Goose And Duck.aiff",
+    "duration": 2.00444,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/duck_quack_2.mp3": {
+    "category": "04_animals",
+    "key": "duck_quack",
+    "query": "duck quack",
+    "freesound_id": 719113,
+    "name": "Duck Quacking Quietly Twice",
+    "duration": 0.454708,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/pig_oink_1.mp3": {
+    "category": "04_animals",
+    "key": "pig_oink",
+    "query": "pig oink grunt",
+    "freesound_id": 233177,
+    "name": "Pig - Grunt and Squeal 4 - 96kHz.wav",
+    "duration": 1.1833,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/pig_oink_2.mp3": {
+    "category": "04_animals",
+    "key": "pig_oink",
+    "query": "pig oink grunt",
+    "freesound_id": 842313,
+    "name": "Swine - Pig; Dinosaur-like Grunt",
+    "duration": 1.6651,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_bark_small_1.mp3": {
+    "category": "04_animals",
+    "key": "dog_bark_small",
+    "query": "small dog bark",
+    "freesound_id": 850661,
+    "name": "Zebras - Grant's Zebra Braying",
+    "duration": 3.37969,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_bark_small_2.mp3": {
+    "category": "04_animals",
+    "key": "dog_bark_small",
+    "query": "small dog bark",
+    "freesound_id": 99185,
+    "name": "barks with reverb.wav",
+    "duration": 2.92147,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_sniff_1.mp3": {
+    "category": "04_animals",
+    "key": "dog_sniff",
+    "query": "dog sniffing",
+    "freesound_id": 528939,
+    "name": "Dog sniff 2",
+    "duration": 1.63408,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_sniff_2.mp3": {
+    "category": "04_animals",
+    "key": "dog_sniff",
+    "query": "dog sniffing",
+    "freesound_id": 427169,
+    "name": "12-PerritoOlfateando.wav",
+    "duration": 2.14023,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_pant_1.mp3": {
+    "category": "04_animals",
+    "key": "dog_pant",
+    "query": "dog panting happy",
+    "freesound_id": 532968,
+    "name": "Excited Dog.wav",
+    "duration": 5.0,
+    "rating": 2.3333333333333335
+  },
+  "assets_library/sfx/04_animals/cat_meow_1.mp3": {
+    "category": "04_animals",
+    "key": "cat_meow",
+    "query": "cute cat meow",
+    "freesound_id": 625317,
+    "name": "\"Nya!\" Cute Anime Neko (Cat Girl) Voice Sound Effect [Voiced By DarkNightPrincess]",
+    "duration": 0.981043,
+    "rating": 4.85
+  },
+  "assets_library/sfx/04_animals/cat_meow_2.mp3": {
+    "category": "04_animals",
+    "key": "cat_meow",
+    "query": "cute cat meow",
+    "freesound_id": 448084,
+    "name": "Cute Kitten Meow",
+    "duration": 0.604376,
+    "rating": 4.818181818181818
+  },
+  "assets_library/sfx/04_animals/cat_purr_1.mp3": {
+    "category": "04_animals",
+    "key": "cat_purr",
+    "query": "cat purring soft",
+    "freesound_id": 305,
+    "name": "cat_sneeze_pur_soft_freule.wav",
+    "duration": 4.5674,
+    "rating": 3.4393939393939394
+  },
+  "assets_library/sfx/04_animals/cat_purr_2.mp3": {
+    "category": "04_animals",
+    "key": "cat_purr",
+    "query": "cat purring soft",
+    "freesound_id": 668825,
+    "name": "Cat trill 4",
+    "duration": 0.859938,
+    "rating": 3.3333333333333335
+  },
+  "assets_library/sfx/04_animals/goat_bleat_1.mp3": {
+    "category": "04_animals",
+    "key": "goat_bleat",
+    "query": "goat bleat",
+    "freesound_id": 365408,
+    "name": "sheep bleats 03 160830_0957.wav",
+    "duration": 1.04339,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/goat_bleat_2.mp3": {
+    "category": "04_animals",
+    "key": "goat_bleat",
+    "query": "goat bleat",
+    "freesound_id": 691476,
+    "name": "goat2.mp3",
+    "duration": 0.783175,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/sheep_baa_1.mp3": {
+    "category": "04_animals",
+    "key": "sheep_baa",
+    "query": "sheep baa",
+    "freesound_id": 710297,
+    "name": "Sheep baaing 2 - Norwegian sheep expressing itself concisely to her lamb",
+    "duration": 3.00142,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/sheep_baa_2.mp3": {
+    "category": "04_animals",
+    "key": "sheep_baa",
+    "query": "sheep baa",
+    "freesound_id": 365408,
+    "name": "sheep bleats 03 160830_0957.wav",
+    "duration": 1.04339,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/wolf_growl_1.mp3": {
+    "category": "04_animals",
+    "key": "wolf_growl",
+    "query": "wolf growl low",
+    "freesound_id": 711224,
+    "name": "Mars- Processed Low Grrr",
+    "duration": 3.9801,
+    "rating": 3.75
+  },
+  "assets_library/sfx/04_animals/wolf_howl_1.mp3": {
+    "category": "04_animals",
+    "key": "wolf_howl",
+    "query": "wolf howl distant",
+    "freesound_id": 810171,
+    "name": "Lone wolf howling",
+    "duration": 7.04107,
+    "rating": 3.6206896551724137
+  },
+  "assets_library/sfx/04_animals/bear_growl_1.mp3": {
+    "category": "04_animals",
+    "key": "bear_growl",
+    "query": "bear growl",
+    "freesound_id": 445983,
+    "name": "Zombie gargles",
+    "duration": 0.866871,
+    "rating": 4.931818181818182
+  },
+  "assets_library/sfx/04_animals/bear_growl_2.mp3": {
+    "category": "04_animals",
+    "key": "bear_growl",
+    "query": "bear growl",
+    "freesound_id": 707685,
+    "name": "monster_idle",
+    "duration": 2.60025,
+    "rating": 4.857142857142857
+  },
+  "assets_library/sfx/04_animals/frog_croak_1.mp3": {
+    "category": "04_animals",
+    "key": "frog_croak",
+    "query": "frog croak ribbit",
+    "freesound_id": 536759,
+    "name": "Frog.ogg",
+    "duration": 0.573979,
+    "rating": 4.825
+  },
+  "assets_library/sfx/04_animals/frog_croak_2.mp3": {
+    "category": "04_animals",
+    "key": "frog_croak",
+    "query": "frog croak ribbit",
+    "freesound_id": 443960,
+    "name": "wooden-frog.wav",
+    "duration": 1.99692,
+    "rating": 4.666666666666667
+  },
+  "assets_library/sfx/04_animals/cow_buffalo_moo_1.mp3": {
+    "category": "04_animals",
+    "key": "cow_buffalo_moo",
+    "query": "cow moo low",
+    "freesound_id": 58277,
+    "name": "Cow.wav",
+    "duration": 3.54356,
+    "rating": 4.256676557863502
+  },
+  "assets_library/sfx/04_animals/cow_buffalo_moo_2.mp3": {
+    "category": "04_animals",
+    "key": "cow_buffalo_moo",
+    "query": "cow moo low",
+    "freesound_id": 57791,
+    "name": "1192_cow_close.wav",
+    "duration": 4.33444,
+    "rating": 4.173913043478261
+  },
+  "assets_library/sfx/04_animals/owl_hoot_1.mp3": {
+    "category": "04_animals",
+    "key": "owl_hoot",
+    "query": "owl hoot night soft",
+    "freesound_id": 871237,
+    "name": "Owl-1",
+    "duration": 3.99524,
+    "rating": 0.0
+  },
+  "assets_library/sfx/04_animals/owl_hoot_2.mp3": {
+    "category": "04_animals",
+    "key": "owl_hoot",
+    "query": "owl hoot night soft",
+    "freesound_id": 871238,
+    "name": "Owl-2",
+    "duration": 2.88399,
+    "rating": 0.0
+  },
+  "assets_library/sfx/04_animals/bee_buzz_1.mp3": {
+    "category": "04_animals",
+    "key": "bee_buzz",
+    "query": "bee buzzing",
+    "freesound_id": 846433,
+    "name": "Insects - Bee; Honeybee, Buzz, Close Perspective",
+    "duration": 3.80798,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/bee_buzz_2.mp3": {
+    "category": "04_animals",
+    "key": "bee_buzz",
+    "query": "bee buzzing",
+    "freesound_id": 582939,
+    "name": "Machine Buzzing",
+    "duration": 1.81904,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/wings_flutter_1.mp3": {
+    "category": "04_animals",
+    "key": "wings_flutter",
+    "query": "bird wings flutter",
+    "freesound_id": 244978,
+    "name": "Wing Flap (Flag Flapping) 2a",
+    "duration": 0.437506,
+    "rating": 4.837837837837838
+  },
+  "assets_library/sfx/04_animals/wings_flutter_2.mp3": {
+    "category": "04_animals",
+    "key": "wings_flutter",
+    "query": "bird wings flutter",
+    "freesound_id": 246223,
+    "name": "BirdFlap3_Deeper.wav",
+    "duration": 2.54553,
+    "rating": 4.833333333333333
+  },
+  "assets_library/sfx/04_animals/mouse_squeak_1.mp3": {
+    "category": "04_animals",
+    "key": "mouse_squeak",
+    "query": "mouse squeak",
+    "freesound_id": 800274,
+    "name": "Mouse Rodent Squeak Whistle",
+    "duration": 0.25,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/mouse_squeak_2.mp3": {
+    "category": "04_animals",
+    "key": "mouse_squeak",
+    "query": "mouse squeak",
+    "freesound_id": 445958,
+    "name": "Cartoon - Bat / Mouse Squeak",
+    "duration": 0.41551,
+    "rating": 4.773809523809524
+  },
+  "assets_library/sfx/05_home_daily/door_knock_1.mp3": {
+    "category": "05_home_daily",
+    "key": "door_knock",
+    "query": "wooden door knock",
+    "freesound_id": 553297,
+    "name": "Knock on Door/Wood | Knocking 3 Times on Wood.mp3",
+    "duration": 1.6076,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_knock_2.mp3": {
+    "category": "05_home_daily",
+    "key": "door_knock",
+    "query": "wooden door knock",
+    "freesound_id": 485160,
+    "name": "Knock On Door 1_1",
+    "duration": 1.83877,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_creak_1.mp3": {
+    "category": "05_home_daily",
+    "key": "door_creak",
+    "query": "wooden door creak open",
+    "freesound_id": 588509,
+    "name": "WoodDoorSqueak.wav",
+    "duration": 1.8676,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_creak_2.mp3": {
+    "category": "05_home_daily",
+    "key": "door_creak",
+    "query": "wooden door creak open",
+    "freesound_id": 390123,
+    "name": "Door Creak 02",
+    "duration": 2.64707,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_close_1.mp3": {
+    "category": "05_home_daily",
+    "key": "door_close",
+    "query": "wooden door close",
+    "freesound_id": 588509,
+    "name": "WoodDoorSqueak.wav",
+    "duration": 1.8676,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_close_2.mp3": {
+    "category": "05_home_daily",
+    "key": "door_close",
+    "query": "wooden door close",
+    "freesound_id": 390123,
+    "name": "Door Creak 02",
+    "duration": 2.64707,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/footsteps_wood_1.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_wood",
+    "query": "footsteps wooden floor soft",
+    "freesound_id": 504020,
+    "name": "Wood Floor Classic Shoe Footstep 1_10",
+    "duration": 1.22056,
+    "rating": 4.833333333333333
+  },
+  "assets_library/sfx/05_home_daily/footsteps_wood_2.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_wood",
+    "query": "footsteps wooden floor soft",
+    "freesound_id": 702399,
+    "name": "Generic Footsteps",
+    "duration": 3.74873,
+    "rating": 4.714285714285714
+  },
+  "assets_library/sfx/05_home_daily/footsteps_grass_1.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_grass",
+    "query": "footsteps walking grass",
+    "freesound_id": 384895,
+    "name": "Knight Right Footstep Forest/Grass 6 (With Chainmail)",
+    "duration": 1.0,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/footsteps_grass_2.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_grass",
+    "query": "footsteps walking grass",
+    "freesound_id": 384866,
+    "name": "Right Grass/Grassy Footstep 3",
+    "duration": 1.0,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/running_light_1.mp3": {
+    "category": "05_home_daily",
+    "key": "running_light",
+    "query": "light footsteps running",
+    "freesound_id": 866956,
+    "name": "FEETMis Squicy Footsteps",
+    "duration": 1.77306,
+    "rating": 4.0
+  },
+  "assets_library/sfx/05_home_daily/egg_crack_1.mp3": {
+    "category": "05_home_daily",
+    "key": "egg_crack",
+    "query": "egg shell crack",
+    "freesound_id": 244490,
+    "name": "HuechCrunch.wav",
+    "duration": 0.394708,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/egg_crack_2.mp3": {
+    "category": "05_home_daily",
+    "key": "egg_crack",
+    "query": "egg shell crack",
+    "freesound_id": 336621,
+    "name": "egg - shell crunch - wide - dried 06.wav",
+    "duration": 1.48305,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/crunch_apple_1.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_apple",
+    "query": "apple bite crunch",
+    "freesound_id": 718593,
+    "name": "Crispy bite",
+    "duration": 1.219,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/crunch_apple_2.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_apple",
+    "query": "apple bite crunch",
+    "freesound_id": 700417,
+    "name": "Biting Food",
+    "duration": 1.664,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/crunch_carrot_1.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_carrot",
+    "query": "carrot bite crunch",
+    "freesound_id": 718593,
+    "name": "Crispy bite",
+    "duration": 1.219,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/crunch_carrot_2.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_carrot",
+    "query": "carrot bite crunch",
+    "freesound_id": 106392,
+    "name": "carrotnom.wav",
+    "duration": 0.57619,
+    "rating": 4.854166666666667
+  },
+  "assets_library/sfx/05_home_daily/candy_wrapper_1.mp3": {
+    "category": "05_home_daily",
+    "key": "candy_wrapper",
+    "query": "candy wrapper crinkle",
+    "freesound_id": 365093,
+    "name": "sweet wrapper",
+    "duration": 3.3,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/candy_wrapper_2.mp3": {
+    "category": "05_home_daily",
+    "key": "candy_wrapper",
+    "query": "candy wrapper crinkle",
+    "freesound_id": 37167,
+    "name": "candy wrapper crinkle B.wav",
+    "duration": 1.46265,
+    "rating": 4.833333333333333
+  },
+  "assets_library/sfx/05_home_daily/toothbrush_1.mp3": {
+    "category": "05_home_daily",
+    "key": "toothbrush",
+    "query": "brushing teeth",
+    "freesound_id": 521099,
+    "name": "Toothbrush, Picking Up",
+    "duration": 1.5,
+    "rating": 4.8
+  },
+  "assets_library/sfx/05_home_daily/toothbrush_2.mp3": {
+    "category": "05_home_daily",
+    "key": "toothbrush",
+    "query": "brushing teeth",
+    "freesound_id": 371820,
+    "name": "H7_brushing-teeth.mp3",
+    "duration": 4.36458,
+    "rating": 4.714285714285714
+  },
+  "assets_library/sfx/05_home_daily/water_pour_1.mp3": {
+    "category": "05_home_daily",
+    "key": "water_pour",
+    "query": "water pouring cup",
+    "freesound_id": 522143,
+    "name": "Pouring the water/coffee",
+    "duration": 2.83535,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/water_pour_2.mp3": {
+    "category": "05_home_daily",
+    "key": "water_pour",
+    "query": "water pouring cup",
+    "freesound_id": 502458,
+    "name": "Pouring liquid Mastered_mixdown.mp3",
+    "duration": 2.29298,
+    "rating": 4.8
+  },
+  "assets_library/sfx/05_home_daily/bath_splash_1.mp3": {
+    "category": "05_home_daily",
+    "key": "bath_splash",
+    "query": "water splash bath",
+    "freesound_id": 274052,
+    "name": "water-splash-04.wav",
+    "duration": 1.45117,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/bath_splash_2.mp3": {
+    "category": "05_home_daily",
+    "key": "bath_splash",
+    "query": "water splash bath",
+    "freesound_id": 274059,
+    "name": "water-splash-12-2.wav",
+    "duration": 1.2,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/soap_bubbles_1.mp3": {
+    "category": "05_home_daily",
+    "key": "soap_bubbles",
+    "query": "soap bubbles popping",
+    "freesound_id": 431592,
+    "name": "pop.aiff",
+    "duration": 0.336689,
+    "rating": 4.785714285714286
+  },
+  "assets_library/sfx/05_home_daily/soap_bubbles_2.mp3": {
+    "category": "05_home_daily",
+    "key": "soap_bubbles",
+    "query": "soap bubbles popping",
+    "freesound_id": 507006,
+    "name": "Soap bubbles pop",
+    "duration": 1.57838,
+    "rating": 4.739130434782608
+  },
+  "assets_library/sfx/05_home_daily/fireplace_warm_1.mp3": {
+    "category": "05_home_daily",
+    "key": "fireplace_warm",
+    "query": "cozy fireplace crackle soft",
+    "freesound_id": 714566,
+    "name": "Fire Crackling - Cozy Campfire & Fireplace SFX",
+    "duration": 5.0,
+    "rating": 4.928571428571429
+  },
+  "assets_library/sfx/06_nature_weather/rain_gentle_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "rain_gentle",
+    "query": "gentle rain soft",
+    "freesound_id": 788373,
+    "name": "bubbles pop sounds",
+    "duration": 8.57143,
+    "rating": 4.857142857142857
+  },
+  "assets_library/sfx/06_nature_weather/thunder_soft_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "thunder_soft",
+    "query": "distant thunder soft",
+    "freesound_id": 879260,
+    "name": "Distant Boom",
+    "duration": 8.98144,
+    "rating": 4.0
+  },
+  "assets_library/sfx/06_nature_weather/water_drip_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "water_drip",
+    "query": "water drop dripping echo",
+    "freesound_id": 260619,
+    "name": "Drips Underwater.wav",
+    "duration": 7.03,
+    "rating": 4.25
+  },
+  "assets_library/sfx/06_nature_weather/water_drip_2.mp3": {
+    "category": "06_nature_weather",
+    "key": "water_drip",
+    "query": "water drop dripping echo",
+    "freesound_id": 807590,
+    "name": "WATR_DRIPPING FAUCET",
+    "duration": 7.40328,
+    "rating": 5.0
+  },
+  "assets_library/sfx/06_nature_weather/ice_crack_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "ice_crack",
+    "query": "ice cracking melt",
+    "freesound_id": 262633,
+    "name": "Ice Crack 3",
+    "duration": 2.4168,
+    "rating": 4.642857142857143
+  },
+  "assets_library/sfx/06_nature_weather/ice_crack_2.mp3": {
+    "category": "06_nature_weather",
+    "key": "ice_crack",
+    "query": "ice cracking melt",
+    "freesound_id": 177214,
+    "name": "Ice Crack 8.wav",
+    "duration": 2.42871,
+    "rating": 4.363636363636363
+  },
+  "assets_library/sfx/06_nature_weather/stream_brook_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "stream_brook",
+    "query": "small brook stream gentle",
+    "freesound_id": 699755,
+    "name": "Water Gently Flowing Down A Small Brook.wav",
+    "duration": 6.28125,
+    "rating": 5.0
+  },
+  "assets_library/sfx/06_nature_weather/snow_footsteps_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "snow_footsteps",
+    "query": "footsteps crunching snow",
+    "freesound_id": 405631,
+    "name": "footsteps - ice 04.wav",
+    "duration": 2.07848,
+    "rating": 4.833333333333333
+  },
+  "assets_library/sfx/06_nature_weather/snow_footsteps_2.mp3": {
+    "category": "06_nature_weather",
+    "key": "snow_footsteps",
+    "query": "footsteps crunching snow",
+    "freesound_id": 405632,
+    "name": "footsteps - ice 03.wav",
+    "duration": 1.95869,
+    "rating": 4.666666666666667
+  },
+  "assets_library/sfx/06_nature_weather/leaves_rustle_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "leaves_rustle",
+    "query": "leaves rustling bush",
+    "freesound_id": 178615,
+    "name": "The Rustle of a Bush",
+    "duration": 1.11458,
+    "rating": 4.828571428571428
+  },
+  "assets_library/sfx/06_nature_weather/leaves_rustle_2.mp3": {
+    "category": "06_nature_weather",
+    "key": "leaves_rustle",
+    "query": "leaves rustling bush",
+    "freesound_id": 833454,
+    "name": "Bush sound effect",
+    "duration": 0.902676,
+    "rating": 4.8
+  },
+  "assets_library/sfx/06_nature_weather/forest_morning_1.mp3": {
+    "category": "06_nature_weather",
+    "key": "forest_morning",
+    "query": "forest morning birds gentle",
+    "freesound_id": 792879,
+    "name": "Great Spotted Woodpecker 001 park forest Haanwijk 1128 AM 250306_1056",
+    "duration": 2.60314,
+    "rating": 4.4
+  },
+  "assets_library/sfx/06_nature_weather/forest_morning_2.mp3": {
+    "category": "06_nature_weather",
+    "key": "forest_morning",
+    "query": "forest morning birds gentle",
+    "freesound_id": 793499,
+    "name": "Great Spotted Woodpecker 005 park forest Haanwijk 1131 AM 250306_1056",
+    "duration": 2.72535,
+    "rating": 5.0
+  },
+  "assets_library/sfx/07_storybook_stingers/harp_gliss_1.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "harp_gliss",
+    "query": "harp glissando fairy tale",
+    "freesound_id": 476712,
+    "name": "Harp Glissando Ascending Short",
+    "duration": 2.62408,
+    "rating": 4.777777777777778
+  },
+  "assets_library/sfx/07_storybook_stingers/harp_gliss_2.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "harp_gliss",
+    "query": "harp glissando fairy tale",
+    "freesound_id": 476710,
+    "name": "Harp Glissando Descending Short",
+    "duration": 3.25268,
+    "rating": 4.684210526315789
+  },
+  "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "music_box_note",
+    "query": "music box gentle chime",
+    "freesound_id": 879799,
+    "name": "Music Box Chime",
+    "duration": 2.91227,
+    "rating": 0.0
+  },
+  "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "wind_chime",
+    "query": "soft wind chimes",
+    "freesound_id": 594701,
+    "name": "1 Wind chime, slow soft winds, Recorded Outdoors, Close up, (ZOOM H5) Stereo.wav",
+    "duration": 7.36,
+    "rating": 0.0
+  },
+  "assets_library/sfx/07_storybook_stingers/wind_chime_2.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "wind_chime",
+    "query": "soft wind chimes",
+    "freesound_id": 418965,
+    "name": "Tinkling of Bells or Keys.mp3",
+    "duration": 7.49927,
+    "rating": 4.857142857142857
+  },
+  "assets_library/sfx/07_storybook_stingers/bedtime_bell_1.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "bedtime_bell",
+    "query": "soft bell chime warm",
+    "freesound_id": 883406,
+    "name": "UI_Click_Warm_32",
+    "duration": 1.06848,
+    "rating": 0.0
+  },
+  "assets_library/sfx/07_storybook_stingers/bedtime_bell_2.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "bedtime_bell",
+    "query": "soft bell chime warm",
+    "freesound_id": 882970,
+    "name": "UI_Childrens_Game_Warm_05",
+    "duration": 0.52,
+    "rating": 0.0
+  },
+  "assets_library/sfx/08_impacts_transitions/heavy_footstep_1.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "heavy_footstep",
+    "query": "heavy footsteps thud",
+    "freesound_id": 813053,
+    "name": "Big robot footstep 002",
+    "duration": 1.63332,
+    "rating": 5.0
+  },
+  "assets_library/sfx/08_impacts_transitions/heavy_footstep_2.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "heavy_footstep",
+    "query": "heavy footsteps thud",
+    "freesound_id": 336489,
+    "name": "FloorBang_03.wav",
+    "duration": 0.724195,
+    "rating": 5.0
+  },
+  "assets_library/sfx/08_impacts_transitions/tree_shake_1.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "tree_shake",
+    "query": "shaking tree branches leaves",
+    "freesound_id": 672572,
+    "name": "Tree Branch.wav",
+    "duration": 1.3859,
+    "rating": 4.8
+  },
+  "assets_library/sfx/08_impacts_transitions/tree_shake_2.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "tree_shake",
+    "query": "shaking tree branches leaves",
+    "freesound_id": 840568,
+    "name": "shaking a tree with a stick",
+    "duration": 2.872,
+    "rating": 5.0
+  },
+  "assets_library/sfx/08_impacts_transitions/branch_snap_1.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "branch_snap",
+    "query": "twig branch snap",
+    "freesound_id": 683793,
+    "name": "Twigs Breaking",
+    "duration": 1.77198,
+    "rating": 5.0
+  },
+  "assets_library/sfx/08_impacts_transitions/branch_snap_2.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "branch_snap",
+    "query": "twig branch snap",
+    "freesound_id": 663304,
+    "name": "Branch breaks.wav",
+    "duration": 1.12125,
+    "rating": 5.0
+  },
+  "assets_library/sfx/08_impacts_transitions/curtain_swoosh_1.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "curtain_swoosh",
+    "query": "fabric cloth swoosh",
+    "freesound_id": 161415,
+    "name": "cape-swoosh",
+    "duration": 2.77633,
+    "rating": 4.522935779816514
+  },
+  "assets_library/sfx/08_impacts_transitions/curtain_swoosh_2.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "curtain_swoosh",
+    "query": "fabric cloth swoosh",
+    "freesound_id": 400351,
+    "name": "Fabric Swish",
+    "duration": 2.51106,
+    "rating": 4.3076923076923075
+  },
+  "assets_library/sfx/01_paper_craft/page_flip_fast_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "page_flip_fast",
+    "query": "book pages flipping fast",
+    "freesound_id": 484912,
+    "name": "Fast Page Turn - 6",
+    "duration": 1.78009,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/paper_rustle_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_rustle",
+    "query": "soft paper rustle",
+    "freesound_id": 561733,
+    "name": "Crumpling Piece of Paper Softly.wav",
+    "duration": 0.881677,
+    "rating": 4.6
+  },
+  "assets_library/sfx/01_paper_craft/paper_crumple_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_crumple",
+    "query": "paper crumple short",
+    "freesound_id": 676456,
+    "name": "Flapping 4",
+    "duration": 1.0,
+    "rating": 4.9375
+  },
+  "assets_library/sfx/01_paper_craft/paper_tear_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "paper_tear",
+    "query": "paper rip tear",
+    "freesound_id": 676626,
+    "name": "Rip 9 - Long",
+    "duration": 0.84375,
+    "rating": 5.0
+  },
+  "assets_library/sfx/01_paper_craft/scissor_snip_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "scissor_snip",
+    "query": "scissors cutting paper",
+    "freesound_id": 397608,
+    "name": "Scissors cutting paper 1",
+    "duration": 0.393991,
+    "rating": 4.8
+  },
+  "assets_library/sfx/01_paper_craft/pencil_sketch_3.mp3": {
+    "category": "01_paper_craft",
+    "key": "pencil_sketch",
+    "query": "pencil drawing paper short",
+    "freesound_id": 239542,
+    "name": "Pen click",
+    "duration": 2.30816,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_mouth_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_mouth",
+    "query": "cartoon pop mouth",
+    "freesound_id": 744142,
+    "name": "bubble pop 4",
+    "duration": 0.200937,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/pop_bubble_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "pop_bubble",
+    "query": "cartoon bubble pop",
+    "freesound_id": 744142,
+    "name": "bubble pop 4",
+    "duration": 0.200937,
+    "rating": 5.0
+  },
+  "assets_library/sfx/02_cartoon_motion/boing_spring_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "boing_spring",
+    "query": "cartoon boing spring",
+    "freesound_id": 540788,
+    "name": "Boing 1",
+    "duration": 0.723708,
+    "rating": 4.780487804878049
+  },
+  "assets_library/sfx/02_cartoon_motion/jump_hop_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "jump_hop",
+    "query": "cartoon jump hop",
+    "freesound_id": 458258,
+    "name": "Retro Jump 01.wav",
+    "duration": 0.234263,
+    "rating": 4.5
+  },
+  "assets_library/sfx/02_cartoon_motion/whoosh_soft_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "whoosh_soft",
+    "query": "soft whoosh transition",
+    "freesound_id": 742833,
+    "name": "Woosh - Metal tea strainer 4 - slowed down",
+    "duration": 1.26744,
+    "rating": 4.678571428571429
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_up_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_up",
+    "query": "slide whistle up",
+    "freesound_id": 88431,
+    "name": "Slide Whistle up 04.wav",
+    "duration": 2.48295,
+    "rating": 4.761904761904762
+  },
+  "assets_library/sfx/02_cartoon_motion/slide_down_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "slide_down",
+    "query": "slide whistle down",
+    "freesound_id": 79681,
+    "name": "slide_whistle_random_fast_01.wav",
+    "duration": 1.13095,
+    "rating": 4.625
+  },
+  "assets_library/sfx/02_cartoon_motion/wobble_shake_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "wobble_shake",
+    "query": "cartoon wobble shake",
+    "freesound_id": 578403,
+    "name": "Rattle 3",
+    "duration": 1.89494,
+    "rating": 4.5
+  },
+  "assets_library/sfx/02_cartoon_motion/squish_plop_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "squish_plop",
+    "query": "cartoon squish plop",
+    "freesound_id": 237928,
+    "name": "Messy Splat 3a",
+    "duration": 0.723673,
+    "rating": 4.423728813559322
+  },
+  "assets_library/sfx/02_cartoon_motion/sparkle_magic_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "sparkle_magic",
+    "query": "magic sparkle chime short",
+    "freesound_id": 875968,
+    "name": "Magical UI Selection Stinger - Mysterious Fantasy Game SFX",
+    "duration": 1.96243,
+    "rating": 4.615384615384615
+  },
+  "assets_library/sfx/02_cartoon_motion/fail_trombone_3.mp3": {
+    "category": "02_cartoon_motion",
+    "key": "fail_trombone",
+    "query": "sad trombone fail cartoon",
+    "freesound_id": 181351,
+    "name": "Fail Jingle (stereo mix)",
+    "duration": 7.07185,
+    "rating": 4.545454545454546
+  },
+  "assets_library/sfx/03_emotions_reactions/gulp_swallow_3.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "gulp_swallow",
+    "query": "cartoon gulp swallow",
+    "freesound_id": 449868,
+    "name": "gulpCartoony.mp3",
+    "duration": 0.277415,
+    "rating": 4.5
+  },
+  "assets_library/sfx/03_emotions_reactions/hiccup_cute_3.mp3": {
+    "category": "03_emotions_reactions",
+    "key": "hiccup_cute",
+    "query": "cartoon hiccup",
+    "freesound_id": 508900,
+    "name": "Cartoon Hiccup",
+    "duration": 1.32503,
+    "rating": 2.8666666666666667
+  },
+  "assets_library/sfx/04_animals/rooster_crow_3.mp3": {
+    "category": "04_animals",
+    "key": "rooster_crow",
+    "query": "rooster crowing",
+    "freesound_id": 165128,
+    "name": "Kuk-kurri-kuuu",
+    "duration": 2.31304,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/chicken_cluck_3.mp3": {
+    "category": "04_animals",
+    "key": "chicken_cluck",
+    "query": "chicken clucking",
+    "freesound_id": 572955,
+    "name": "Chicken Cluck Soft",
+    "duration": 3.75098,
+    "rating": 4.8125
+  },
+  "assets_library/sfx/04_animals/duck_quack_3.mp3": {
+    "category": "04_animals",
+    "key": "duck_quack",
+    "query": "duck quack",
+    "freesound_id": 517792,
+    "name": "FEMALE DUCK - 1",
+    "duration": 2.56335,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/pig_oink_3.mp3": {
+    "category": "04_animals",
+    "key": "pig_oink",
+    "query": "pig oink grunt",
+    "freesound_id": 233183,
+    "name": "Pig - Multiple Snorts 2 (2 pigs) - 96kHz.wav",
+    "duration": 1.71965,
+    "rating": 4.88
+  },
+  "assets_library/sfx/04_animals/dog_bark_small_3.mp3": {
+    "category": "04_animals",
+    "key": "dog_bark_small",
+    "query": "small dog bark",
+    "freesound_id": 800278,
+    "name": "Small Dog Bark",
+    "duration": 0.375,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/dog_sniff_3.mp3": {
+    "category": "04_animals",
+    "key": "dog_sniff",
+    "query": "dog sniffing",
+    "freesound_id": 390850,
+    "name": "DogSniff01.wav",
+    "duration": 1.12133,
+    "rating": 4.333333333333333
+  },
+  "assets_library/sfx/04_animals/cat_meow_3.mp3": {
+    "category": "04_animals",
+    "key": "cat_meow",
+    "query": "cute cat meow",
+    "freesound_id": 262314,
+    "name": "Cat Meow3.wav",
+    "duration": 0.947914,
+    "rating": 4.714285714285714
+  },
+  "assets_library/sfx/04_animals/cat_purr_3.mp3": {
+    "category": "04_animals",
+    "key": "cat_purr",
+    "query": "cat purring soft",
+    "freesound_id": 668822,
+    "name": "Cat trill 1",
+    "duration": 1.22058,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/goat_bleat_3.mp3": {
+    "category": "04_animals",
+    "key": "goat_bleat",
+    "query": "goat bleat",
+    "freesound_id": 683259,
+    "name": "goat.mp3",
+    "duration": 2.459,
+    "rating": 4.945945945945946
+  },
+  "assets_library/sfx/04_animals/sheep_baa_3.mp3": {
+    "category": "04_animals",
+    "key": "sheep_baa",
+    "query": "sheep baa",
+    "freesound_id": 515879,
+    "name": "sheep bleats 006.wav",
+    "duration": 2.33548,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/bear_growl_3.mp3": {
+    "category": "04_animals",
+    "key": "bear_growl",
+    "query": "bear growl",
+    "freesound_id": 771873,
+    "name": "Growl",
+    "duration": 3.68295,
+    "rating": 4.666666666666667
+  },
+  "assets_library/sfx/04_animals/frog_croak_3.mp3": {
+    "category": "04_animals",
+    "key": "frog_croak",
+    "query": "frog croak ribbit",
+    "freesound_id": 527528,
+    "name": "Frog Ribbit",
+    "duration": 0.265578,
+    "rating": 4.222222222222222
+  },
+  "assets_library/sfx/04_animals/bee_buzz_3.mp3": {
+    "category": "04_animals",
+    "key": "bee_buzz",
+    "query": "bee buzzing",
+    "freesound_id": 127114,
+    "name": "Sparrows and Bees.wav",
+    "duration": 3.0,
+    "rating": 5.0
+  },
+  "assets_library/sfx/04_animals/wings_flutter_3.mp3": {
+    "category": "04_animals",
+    "key": "wings_flutter",
+    "query": "bird wings flutter",
+    "freesound_id": 330966,
+    "name": "Bird Flap B 01.wav",
+    "duration": 1.46913,
+    "rating": 4.761904761904762
+  },
+  "assets_library/sfx/04_animals/mouse_squeak_3.mp3": {
+    "category": "04_animals",
+    "key": "mouse_squeak",
+    "query": "mouse squeak",
+    "freesound_id": 428114,
+    "name": "squeakFinal.wav",
+    "duration": 0.237483,
+    "rating": 4.714285714285714
+  },
+  "assets_library/sfx/05_home_daily/door_knock_3.mp3": {
+    "category": "05_home_daily",
+    "key": "door_knock",
+    "query": "wooden door knock",
+    "freesound_id": 586974,
+    "name": "4 Door Knocks",
+    "duration": 3.01859,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_creak_3.mp3": {
+    "category": "05_home_daily",
+    "key": "door_creak",
+    "query": "wooden door creak open",
+    "freesound_id": 277165,
+    "name": "Shed Door Close",
+    "duration": 2.37331,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/door_close_3.mp3": {
+    "category": "05_home_daily",
+    "key": "door_close",
+    "query": "wooden door close",
+    "freesound_id": 537737,
+    "name": "Closet Door Close 01.wav",
+    "duration": 1.74515,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/footsteps_wood_3.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_wood",
+    "query": "footsteps wooden floor soft",
+    "freesound_id": 732813,
+    "name": "Generic Soft Wood/Floor Hits",
+    "duration": 2.96433,
+    "rating": 4.7
+  },
+  "assets_library/sfx/05_home_daily/footsteps_grass_3.mp3": {
+    "category": "05_home_daily",
+    "key": "footsteps_grass",
+    "query": "footsteps walking grass",
+    "freesound_id": 384859,
+    "name": "Left Grass/Grassy Footstep 3",
+    "duration": 1.0,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/egg_crack_3.mp3": {
+    "category": "05_home_daily",
+    "key": "egg_crack",
+    "query": "egg shell crack",
+    "freesound_id": 627927,
+    "name": "Smashed Egg",
+    "duration": 0.825583,
+    "rating": 4.923076923076923
+  },
+  "assets_library/sfx/05_home_daily/crunch_apple_3.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_apple",
+    "query": "apple bite crunch",
+    "freesound_id": 822335,
+    "name": "apple crunch eat sound",
+    "duration": 1.23066,
+    "rating": 4.857142857142857
+  },
+  "assets_library/sfx/05_home_daily/crunch_carrot_3.mp3": {
+    "category": "05_home_daily",
+    "key": "crunch_carrot",
+    "query": "carrot bite crunch",
+    "freesound_id": 412068,
+    "name": "Chewing, Carrot, A.wav",
+    "duration": 1.32322,
+    "rating": 4.597402597402597
+  },
+  "assets_library/sfx/05_home_daily/candy_wrapper_3.mp3": {
+    "category": "05_home_daily",
+    "key": "candy_wrapper",
+    "query": "candy wrapper crinkle",
+    "freesound_id": 37166,
+    "name": "candy wrapper crinkle A.wav",
+    "duration": 0.976848,
+    "rating": 4.75
+  },
+  "assets_library/sfx/05_home_daily/toothbrush_3.mp3": {
+    "category": "05_home_daily",
+    "key": "toothbrush",
+    "query": "brushing teeth",
+    "freesound_id": 562295,
+    "name": "Brushing Teeth",
+    "duration": 0.755986,
+    "rating": 4.6
+  },
+  "assets_library/sfx/05_home_daily/water_pour_3.mp3": {
+    "category": "05_home_daily",
+    "key": "water_pour",
+    "query": "water pouring cup",
+    "freesound_id": 614803,
+    "name": "filling_a_glass_with_water.flac",
+    "duration": 4.25501,
+    "rating": 4.777777777777778
+  },
+  "assets_library/sfx/05_home_daily/bath_splash_3.mp3": {
+    "category": "05_home_daily",
+    "key": "bath_splash",
+    "query": "water splash bath",
+    "freesound_id": 274050,
+    "name": "water-splash-05.wav",
+    "duration": 1.44427,
+    "rating": 5.0
+  },
+  "assets_library/sfx/05_home_daily/soap_bubbles_3.mp3": {
+    "category": "05_home_daily",
+    "key": "soap_bubbles",
+    "query": "soap bubbles popping",
+    "freesound_id": 882269,
+    "name": "Cartoon Bubble Pop",
+    "duration": 0.562292,
+    "rating": 5.0
+  },
+  "assets_library/sfx/06_nature_weather/ice_crack_3.mp3": {
+    "category": "06_nature_weather",
+    "key": "ice_crack",
+    "query": "ice cracking melt",
+    "freesound_id": 262635,
+    "name": "Ice Crack 1",
+    "duration": 1.09798,
+    "rating": 4.363636363636363
+  },
+  "assets_library/sfx/06_nature_weather/snow_footsteps_3.mp3": {
+    "category": "06_nature_weather",
+    "key": "snow_footsteps",
+    "query": "footsteps crunching snow",
+    "freesound_id": 234783,
+    "name": "Crunch",
+    "duration": 0.464399,
+    "rating": 4.388888888888889
+  },
+  "assets_library/sfx/06_nature_weather/leaves_rustle_3.mp3": {
+    "category": "06_nature_weather",
+    "key": "leaves_rustle",
+    "query": "leaves rustling bush",
+    "freesound_id": 489913,
+    "name": "CrushingLeaves02",
+    "duration": 2.18268,
+    "rating": 4.75
+  },
+  "assets_library/sfx/06_nature_weather/forest_morning_3.mp3": {
+    "category": "06_nature_weather",
+    "key": "forest_morning",
+    "query": "forest morning birds gentle",
+    "freesound_id": 792848,
+    "name": "Great Spotted Woodpecker 001 park forest Haanwijk 1127 AM 250306_1056",
+    "duration": 1.60868,
+    "rating": 4.5
+  },
+  "assets_library/sfx/07_storybook_stingers/bedtime_bell_3.mp3": {
+    "category": "07_storybook_stingers",
+    "key": "bedtime_bell",
+    "query": "soft bell chime warm",
+    "freesound_id": 878435,
+    "name": "Elegant Double Chime",
+    "duration": 2.97215,
+    "rating": 0.0
+  },
+  "assets_library/sfx/08_impacts_transitions/heavy_footstep_3.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "heavy_footstep",
+    "query": "heavy footsteps thud",
+    "freesound_id": 813054,
+    "name": "Big robot footstep 003",
+    "duration": 1.81867,
+    "rating": 4.909090909090909
+  },
+  "assets_library/sfx/08_impacts_transitions/tree_shake_3.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "tree_shake",
+    "query": "shaking tree branches leaves",
+    "freesound_id": 846048,
+    "name": "WOODMisc_Shake-Branch-Pine-Needles-Rattle_Dakenber_H1e-32b",
+    "duration": 2.67738,
+    "rating": 0.0
+  },
+  "assets_library/sfx/08_impacts_transitions/branch_snap_3.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "branch_snap",
+    "query": "twig branch snap",
+    "freesound_id": 164472,
+    "name": "Crack of branch 3.wav",
+    "duration": 0.632042,
+    "rating": 4.725274725274725
+  },
+  "assets_library/sfx/08_impacts_transitions/curtain_swoosh_3.mp3": {
+    "category": "08_impacts_transitions",
+    "key": "curtain_swoosh",
+    "query": "fabric cloth swoosh",
+    "freesound_id": 742905,
+    "name": "Woosh - Plastic perforated steak spatula 6",
+    "duration": 1.05914,
+    "rating": 4.0
+  }
+}

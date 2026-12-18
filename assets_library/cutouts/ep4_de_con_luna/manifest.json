@@ -1,0 +1,463 @@
+{
+  "source_sheets": [
+    "D:\\MiStorybook\\assets_library\\sheets\\ep4_sheet.png",
+    "D:\\MiStorybook\\assets_library\\sheets\\ep4_extras.png"
+  ],
+  "cutouts": [
+    {
+      "name": "mother_standing",
+      "file": "mother_standing.png",
+      "size": [
+        342,
+        885
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        105,
+        90,
+        485,
+        1015
+      ]
+    },
+    {
+      "name": "kid_full",
+      "file": "kid_full.png",
+      "size": [
+        310,
+        580
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1060,
+        405,
+        1380,
+        995
+      ]
+    },
+    {
+      "name": "kid_face_calm",
+      "file": "kid_face_calm.png",
+      "size": [
+        284,
+        228
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1685,
+        500,
+        1978,
+        738
+      ]
+    },
+    {
+      "name": "kid_face_worried",
+      "file": "kid_face_worried.png",
+      "size": [
+        288,
+        229
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1685,
+        748,
+        1978,
+        990
+      ]
+    },
+    {
+      "name": "wolf_pose_low",
+      "file": "wolf_pose_low.png",
+      "size": [
+        594,
+        911
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        48,
+        1058,
+        650,
+        1980
+      ]
+    },
+    {
+      "name": "wolf_pose_rising",
+      "file": "wolf_pose_rising.png",
+      "size": [
+        739,
+        923
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        640,
+        1048,
+        1390,
+        1980
+      ]
+    },
+    {
+      "name": "wolf_head_ears",
+      "file": "wolf_head_ears.png",
+      "size": [
+        385,
+        396
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        235,
+        1060,
+        620,
+        1460
+      ]
+    },
+    {
+      "name": "wolf_muzzle_closed",
+      "file": "wolf_muzzle_closed.png",
+      "size": [
+        166,
+        116
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1028,
+        1068,
+        1205,
+        1198
+      ]
+    },
+    {
+      "name": "wolf_muzzle_open",
+      "file": "wolf_muzzle_open.png",
+      "size": [
+        131,
+        94
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1045,
+        1180,
+        1200,
+        1280
+      ]
+    },
+    {
+      "name": "vegetable_basket",
+      "file": "vegetable_basket.png",
+      "size": [
+        222,
+        241
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1222,
+        1288,
+        1450,
+        1540
+      ]
+    },
+    {
+      "name": "latched_wood_door",
+      "file": "latched_wood_door.png",
+      "size": [
+        284,
+        431
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        535,
+        1545,
+        822,
+        1985
+      ]
+    },
+    {
+      "name": "flour_sack",
+      "file": "flour_sack.png",
+      "size": [
+        228,
+        219
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1225,
+        1755,
+        1460,
+        1985
+      ]
+    },
+    {
+      "name": "wolf_legs_flour_left",
+      "file": "wolf_legs_flour_left.png",
+      "size": [
+        250,
+        275
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1440,
+        1638,
+        1720,
+        1940
+      ]
+    },
+    {
+      "name": "wolf_legs_flour_right",
+      "file": "wolf_legs_flour_right.png",
+      "size": [
+        255,
+        293
+      ],
+      "source": "ep4_sheet.png",
+      "crop": [
+        1648,
+        1658,
+        1930,
+        1980
+      ]
+    },
+    {
+      "name": "mother_standing_extras",
+      "file": "mother_standing_extras.png",
+      "size": [
+        497,
+        1278
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        105,
+        80,
+        690,
+        1495
+      ]
+    },
+    {
+      "name": "mother_mouth_1",
+      "file": "mother_mouth_1.png",
+      "size": [
+        258,
+        303
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        775,
+        278,
+        1040,
+        600
+      ]
+    },
+    {
+      "name": "mother_mouth_2",
+      "file": "mother_mouth_2.png",
+      "size": [
+        254,
+        316
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1070,
+        276,
+        1330,
+        605
+      ]
+    },
+    {
+      "name": "mother_mouth_3",
+      "file": "mother_mouth_3.png",
+      "size": [
+        254,
+        322
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1365,
+        273,
+        1625,
+        607
+      ]
+    },
+    {
+      "name": "mother_mouth_4",
+      "file": "mother_mouth_4.png",
+      "size": [
+        247,
+        324
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1655,
+        270,
+        1910,
+        606
+      ]
+    },
+    {
+      "name": "kid_mouth_1",
+      "file": "kid_mouth_1.png",
+      "size": [
+        241,
+        178
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        775,
+        645,
+        1028,
+        845
+      ]
+    },
+    {
+      "name": "kid_mouth_2",
+      "file": "kid_mouth_2.png",
+      "size": [
+        238,
+        191
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1065,
+        640,
+        1318,
+        852
+      ]
+    },
+    {
+      "name": "kid_mouth_3",
+      "file": "kid_mouth_3.png",
+      "size": [
+        236,
+        208
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1358,
+        636,
+        1608,
+        864
+      ]
+    },
+    {
+      "name": "kid_mouth_4",
+      "file": "kid_mouth_4.png",
+      "size": [
+        235,
+        209
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1652,
+        638,
+        1902,
+        866
+      ]
+    },
+    {
+      "name": "wolf_muzzle_extra_closed",
+      "file": "wolf_muzzle_extra_closed.png",
+      "size": [
+        347,
+        272
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        958,
+        950,
+        1340,
+        1235
+      ]
+    },
+    {
+      "name": "wolf_muzzle_extra_open",
+      "file": "wolf_muzzle_extra_open.png",
+      "size": [
+        312,
+        301
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1348,
+        946,
+        1695,
+        1260
+      ]
+    },
+    {
+      "name": "wood_stool",
+      "file": "wood_stool.png",
+      "size": [
+        394,
+        439
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        135,
+        1505,
+        540,
+        1960
+      ]
+    },
+    {
+      "name": "goat_legs_white",
+      "file": "goat_legs_white.png",
+      "size": [
+        338,
+        530
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        625,
+        1415,
+        985,
+        1960
+      ]
+    },
+    {
+      "name": "wolf_legs_muddy",
+      "file": "wolf_legs_muddy.png",
+      "size": [
+        559,
+        510
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1038,
+        1425,
+        1610,
+        1955
+      ]
+    },
+    {
+      "name": "mother_horns",
+      "file": "mother_horns.png",
+      "size": [
+        382,
+        201
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1578,
+        1290,
+        1980,
+        1510
+      ]
+    },
+    {
+      "name": "milk_bottle",
+      "file": "milk_bottle.png",
+      "size": [
+        189,
+        386
+      ],
+      "source": "ep4_extras.png",
+      "crop": [
+        1680,
+        1550,
+        1890,
+        1960
+      ]
+    }
+  ],
+  "background_method": "Remove near-white connected to crop edge; preserve enclosed paper highlights.",
+  "omitted": [
+    "ep4_sheet: four-legged mother-goat pose in upper middle",
+    "ep4_sheet: both printed speech balloons"
+  ]
+}

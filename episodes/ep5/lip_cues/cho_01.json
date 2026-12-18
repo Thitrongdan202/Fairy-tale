@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "D:\\MiStorybook\\input\\ep5_voices\\cho_01.wav",
+    "duration": 1.41
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.09, "value": "B" },
+    { "start": 0.09, "end": 0.13, "value": "C" },
+    { "start": 0.13, "end": 0.27, "value": "B" },
+    { "start": 0.27, "end": 0.41, "value": "C" },
+    { "start": 0.41, "end": 0.48, "value": "E" },
+    { "start": 0.48, "end": 0.56, "value": "A" },
+    { "start": 0.56, "end": 0.76, "value": "E" },
+    { "start": 0.76, "end": 0.97, "value": "F" },
+    { "start": 0.97, "end": 1.04, "value": "B" },
+    { "start": 1.04, "end": 1.41, "value": "X" }
+  ]
+}

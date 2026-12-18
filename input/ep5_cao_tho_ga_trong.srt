@@ -1,0 +1,311 @@
+1
+00:00:00,110 --> 00:00:05,110
+Hello Mì! Hôm nay là một ngày trời mưa,
+
+2
+00:00:05,110 --> 00:00:11,110
+sẽ kể cho Mì nghe một câu chuyện rất hay
+
+3
+00:00:11,110 --> 00:00:17,110
+giữa ba nhân vật, là ba loài: Cáo, Thỏ và Gà Trống.
+
+4
+00:00:17,110 --> 00:00:24,110
+Ngày xửa ngày xưa, trong một khu rừng nọ có một con cáo và một con thỏ.
+
+5
+00:00:24,110 --> 00:00:29,110
+Cáo có một ngôi nhà bằng băng, còn Thỏ có một ngôi nhà bằng gỗ.
+
+6
+00:00:29,110 --> 00:00:33,610
+Mùa xuân đến, nắng lên, nhà Cáo tan ra thành nước,
+
+7
+00:00:33,610 --> 00:00:37,110
+còn nhà của Thỏ vẫn nguyên vẹn.
+
+8
+00:00:37,110 --> 00:00:41,610
+Cáo xin sang nhà Thỏ sưởi ấm nhờ.
+
+9
+00:00:41,610 --> 00:00:46,110
+Thấy nhà Thỏ vừa sạch sẽ lại ấm áp, nên Cáo liền cướp luôn
+
+10
+00:00:46,110 --> 00:00:50,110
+nhà của Thỏ, sau đó đuổi Thỏ ra ngoài.
+
+11
+00:00:50,110 --> 00:00:54,110
+Thỏ vừa đi vừa khóc. Một lát sau, Thỏ gặp bầy chó.
+
+12
+00:00:54,110 --> 00:00:56,110
+Bầy chó liền hỏi:
+
+13
+00:00:56,110 --> 00:00:58,610
+"Tại sao Thỏ khóc?"
+
+14
+00:00:58,610 --> 00:01:02,110
+"Làm sao mà không khóc được! Tôi có một ngôi nhà bằng gỗ,
+
+15
+00:01:02,110 --> 00:01:05,610
+còn Cáo có một ngôi nhà bằng băng.
+
+16
+00:01:05,610 --> 00:01:09,110
+Mùa xuân đến, nhà Cáo tan thành nước.
+
+17
+00:01:09,110 --> 00:01:15,110
+Cáo xin sang nhà tôi sưởi ấm nhờ rồi đuổi tôi ra khỏi nhà luôn. Hu hu hu hu!"
+
+18
+00:01:15,110 --> 00:01:19,110
+Bầy chó an ủi:
+
+19
+00:01:19,110 --> 00:01:25,610
+"Thỏ ơi, đừng khóc nữa, chúng ta sẽ đuổi được Cáo đi."
+
+20
+00:01:25,610 --> 00:01:30,610
+Bầy chó cùng Thỏ đến nhà Thỏ. Bầy chó quát to:
+
+21
+00:01:30,610 --> 00:01:35,610
+"Gâu gâu gâu gâu! Cáo cút ngay đi!"
+
+22
+00:01:35,610 --> 00:01:40,610
+Cáo nghe thấy vậy, ung dung ngồi trên bệ lò sưởi và nói vọng ra:
+
+23
+00:01:40,610 --> 00:01:44,610
+"Ta mà nhảy ra chúng mày tan xác cả!"
+
+24
+00:01:44,610 --> 00:01:48,610
+Nghe thấy vậy, bầy chó sợ quá, chạy đi mất.
+
+25
+00:01:48,610 --> 00:01:52,110
+Thỏ ngồi dưới gốc cây và khóc.
+
+26
+00:01:52,110 --> 00:01:55,110
+Một bác Gấu đi qua, thấy vậy hỏi:
+
+27
+00:01:55,110 --> 00:01:57,610
+"Tại sao Thỏ khóc?"
+
+28
+00:01:57,610 --> 00:02:04,610
+"Tôi khóc vì Cáo cướp mất ngôi nhà yêu quý của mình. Hu hu hu hu!"
+
+29
+00:02:04,610 --> 00:02:09,610
+Thỏ kể lại cho bác Gấu nghe đầu đuôi câu chuyện. Bác Gấu nói:
+
+30
+00:02:09,610 --> 00:02:14,610
+"Thỏ ơi, đừng khóc nữa, ta sẽ đuổi Cáo đi."
+
+31
+00:02:14,610 --> 00:02:18,110
+"Không, bác Gấu ơi, bác Gấu đuổi không được đâu.
+
+32
+00:02:18,110 --> 00:02:21,610
+Chó đuổi mãi còn không được, làm sao mà bác đuổi được."
+
+33
+00:02:21,610 --> 00:02:23,110
+"Đuổi được chứ!"
+
+34
+00:02:23,110 --> 00:02:25,610
+Bác Gấu nói giọng rất là cương quyết.
+
+35
+00:02:25,610 --> 00:02:29,110
+Bác Gấu và Thỏ về đến nhà Thỏ. Bác Gấu gầm lên:
+
+36
+00:02:29,110 --> 00:02:32,610
+"Con Cáo gian ác kia, cút ngay đi!"
+
+37
+00:02:32,610 --> 00:02:36,110
+Cáo ngồi trên bệ lò sưởi và nói vọng ra:
+
+38
+00:02:36,110 --> 00:02:39,610
+"Ta mà nhảy ra chúng mày tan xác cả!"
+
+39
+00:02:40,610 --> 00:02:44,610
+Nghe thấy vậy, bác Gấu sợ quá, chạy mất tiêu luôn.
+
+40
+00:02:44,610 --> 00:02:49,110
+Thế là chú Thỏ tội nghiệp lại ngồi dưới bụi cây và khóc.
+
+41
+00:02:49,110 --> 00:02:53,610
+Một anh Gà Trống có cái mào đỏ chót đi qua,
+
+42
+00:02:53,610 --> 00:02:57,610
+trên vai thì vác một cái lưỡi hái sắc nhọn.
+
+43
+00:02:57,610 --> 00:03:00,110
+Gà Trống thấy Thỏ khóc, bèn hỏi:
+
+44
+00:03:00,110 --> 00:03:02,610
+"Tại sao Thỏ khóc?"
+
+45
+00:03:02,610 --> 00:03:08,610
+"Tôi khóc vì bị Cáo cướp mất ngôi nhà yêu quý của mình. Hu hu hu hu!"
+
+46
+00:03:08,610 --> 00:03:12,110
+Thỏ lại kể đầu đuôi câu chuyện cho Gà Trống nghe.
+
+47
+00:03:12,110 --> 00:03:15,610
+Gà Trống nghe xong liền bảo:
+
+48
+00:03:15,610 --> 00:03:19,610
+"Ta về nhà Thỏ đi, tôi sẽ đuổi được Cáo đi."
+
+49
+00:03:19,610 --> 00:03:23,610
+"Không, anh không đuổi được đâu!
+
+50
+00:03:23,610 --> 00:03:27,140
+Bầy chó đuổi mãi mà chẳng được,
+
+51
+00:03:27,140 --> 00:03:32,140
+ngay cả bác Gấu to con là thế cũng không làm gì mà đuổi được
+
+52
+00:03:32,140 --> 00:03:34,640
+tên Cáo gian ác."
+
+53
+00:03:34,640 --> 00:03:37,140
+"Thế mà tôi đuổi được đấy,
+
+54
+00:03:37,140 --> 00:03:39,140
+ta đi nào!"
+
+55
+00:03:39,140 --> 00:03:44,140
+Gà Trống và Thỏ cùng đi về nhà Thỏ. Vừa về đến gần nhà Thỏ,
+
+56
+00:03:44,140 --> 00:03:46,640
+Gà Trống cất tiếng gáy to:
+
+57
+00:03:46,640 --> 00:03:49,140
+"Cúc cù cu cu!
+
+58
+00:03:49,140 --> 00:03:53,140
+Ta vác hái trên vai đi tìm con Cáo gian ác.
+
+59
+00:03:53,140 --> 00:03:55,140
+Cáo ở đâu, ra ngay! Ra ngay!"
+
+60
+00:03:55,140 --> 00:03:58,140
+Cáo nghe thấy sợ quá liền bảo:
+
+61
+00:03:58,140 --> 00:04:01,140
+"Tôi... tôi... tôi mặc quần áo đã!"
+
+62
+00:04:01,140 --> 00:04:03,140
+Gà Trống lại hát tiếp:
+
+63
+00:04:03,140 --> 00:04:06,140
+"Cúc cù cu cu!
+
+64
+00:04:06,140 --> 00:04:11,140
+Ta vác hái trên vai đi tìm tên Cáo gian ác.
+
+65
+00:04:11,140 --> 00:04:14,140
+Cáo ở đâu, ra ngay! Ra ngay!"
+
+66
+00:04:14,140 --> 00:04:17,140
+Cáo nghe vậy vội vàng nói:
+
+67
+00:04:17,140 --> 00:04:21,140
+"Đợi... đợi tôi mặc áo bông đã!"
+
+68
+00:04:21,140 --> 00:04:24,140
+Lần này thì anh Gà Trống quát lớn:
+
+69
+00:04:24,140 --> 00:04:26,140
+"Cúc cu cu cu cu!
+
+70
+00:04:26,140 --> 00:04:30,140
+Ta vác hái trên vai đi tìm con Cáo gian ác.
+
+71
+00:04:30,140 --> 00:04:33,140
+Cáo ở đâu, ra ngay! Ra ngay!"
+
+72
+00:04:33,140 --> 00:04:40,140
+Cáo khiếp sợ, vội vàng từ trong ngôi nhà gỗ nhảy vọt ra,
+
+73
+00:04:40,140 --> 00:04:42,140
+chạy biến vào rừng.
+
+74
+00:04:42,140 --> 00:04:46,140
+Từ đó, Thỏ lại được sống trong ngôi nhà của mình,
+
+75
+00:04:46,140 --> 00:04:50,140
+và Gà Trống trở thành người bạn thân thiết của Thỏ.
+
+76
+00:04:50,140 --> 00:04:52,140
+Câu hỏi cho Mì nè:
+
+77
+00:04:52,140 --> 00:04:57,140
+Ai đã cướp ngôi nhà bằng gỗ của Thỏ?
+
+78
+00:04:57,140 --> 00:04:59,140
+Chúc Mì ngủ ngon nha!

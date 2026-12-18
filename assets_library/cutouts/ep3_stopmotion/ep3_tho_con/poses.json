@@ -1,0 +1,39 @@
+{
+  "poses": [
+    "front",
+    "three_quarter",
+    "side",
+    "back"
+  ],
+  "sequences": [
+    [
+      "front.png",
+      "transitions/front--three_quarter-01.png",
+      "transitions/front--three_quarter-02.png",
+      "transitions/front--three_quarter-03.png",
+      "transitions/front--three_quarter-04.png",
+      "transitions/front--three_quarter-05.png",
+      "three_quarter.png"
+    ],
+    [
+      "three_quarter.png",
+      "transitions/three_quarter--side-01.png",
+      "transitions/three_quarter--side-02.png",
+      "transitions/three_quarter--side-03.png",
+      "transitions/three_quarter--side-04.png",
+      "transitions/three_quarter--side-05.png",
+      "side.png"
+    ],
+    [
+      "side.png",
+      "transitions/side--back-01.png",
+      "transitions/side--back-02.png",
+      "transitions/side--back-03.png",
+      "transitions/side--back-04.png",
+      "transitions/side--back-05.png",
+      "back.png"
+    ]
+  ],
+  "backend": "rife-ncnn-vulkan",
+  "model": "rife-v4.6"
+}

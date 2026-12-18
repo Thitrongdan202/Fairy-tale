@@ -1,0 +1,177 @@
+[
+  {
+    "time": 12.638,
+    "file": "assets_library/sfx/04_animals/goat_bleat_2.mp3",
+    "volume_db": -25,
+    "fade_out": 0.28,
+    "subtitle_line": 4
+  },
+  {
+    "time": 23.374,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.28,
+    "subtitle_line": 7
+  },
+  {
+    "time": 57.531,
+    "file": "assets_library/sfx/05_home_daily/door_close_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.28,
+    "subtitle_line": 16
+  },
+  {
+    "time": 61.68,
+    "file": "assets_library/sfx/04_animals/bear_growl_1.mp3",
+    "volume_db": -26,
+    "fade_out": 0.28,
+    "subtitle_line": 17
+  },
+  {
+    "time": 69.228,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -24,
+    "fade_out": 0.28,
+    "subtitle_line": 19
+  },
+  {
+    "time": 71.608,
+    "file": "assets_library/sfx/05_home_daily/door_knock_1.mp3",
+    "volume_db": -19,
+    "fade_out": 0.28,
+    "subtitle_line": 19
+  },
+  {
+    "time": 80.582,
+    "file": "assets_library/sfx/05_home_daily/freesound_community-footsteps-on-wooden-flooring-6878.mp3",
+    "volume_db": -28,
+    "fade_out": 0.28,
+    "subtitle_line": 22
+  },
+  {
+    "time": 113.445,
+    "file": "assets_library/sfx/02_cartoon_motion/boing_spring_3.mp3",
+    "volume_db": -24,
+    "fade_out": 0.28,
+    "subtitle_line": 31
+  },
+  {
+    "time": 140.095,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.28,
+    "subtitle_line": 38
+  },
+  {
+    "time": 148.066,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.28,
+    "subtitle_line": 40
+  },
+  {
+    "time": 152.021,
+    "file": "assets_library/sfx/02_cartoon_motion/boing_spring_2.mp3",
+    "volume_db": -24,
+    "fade_out": 0.28,
+    "subtitle_line": 41
+  },
+  {
+    "time": 162.719,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -27,
+    "fade_out": 0.28,
+    "subtitle_line": 43
+  },
+  {
+    "time": 170.483,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -25,
+    "fade_out": 0.28,
+    "subtitle_line": 45
+  },
+  {
+    "time": 172.195,
+    "file": "assets_library/sfx/05_home_daily/door_knock_2.mp3",
+    "volume_db": -19,
+    "fade_out": 0.28,
+    "subtitle_line": 45
+  },
+  {
+    "time": 180.599,
+    "file": "assets_library/sfx/05_home_daily/footsteps_wood_2.mp3",
+    "volume_db": -28,
+    "fade_out": 0.28,
+    "subtitle_line": 48
+  },
+  {
+    "time": 200.583,
+    "file": "assets_library/sfx/05_home_daily/freesound_community-pushing-pulling-chair-table-wooden-furntiure-across-hard-floor-pack-26311.mp3",
+    "volume_db": -29,
+    "fade_out": 0.28,
+    "subtitle_line": 53
+  },
+  {
+    "time": 203.523,
+    "file": "assets_library/sfx/05_home_daily/footsteps_wood_1.mp3",
+    "volume_db": -28,
+    "fade_out": 0.28,
+    "subtitle_line": 54
+  },
+  {
+    "time": 221.821,
+    "file": "assets_library/sfx/02_cartoon_motion/boing_spring_3.mp3",
+    "volume_db": -24,
+    "fade_out": 0.28,
+    "subtitle_line": 59
+  },
+  {
+    "time": 226.219,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -22,
+    "fade_out": 0.28,
+    "subtitle_line": 60
+  },
+  {
+    "time": 237.671,
+    "file": "assets_library/sfx/05_home_daily/door_knock_3.mp3",
+    "volume_db": -23,
+    "fade_out": 0.28,
+    "subtitle_line": 62
+  },
+  {
+    "time": 253.354,
+    "file": "assets_library/sfx/05_home_daily/footsteps_wood_3.mp3",
+    "volume_db": -30,
+    "fade_out": 0.28,
+    "subtitle_line": 67
+  },
+  {
+    "time": 257.222,
+    "file": "assets_library/sfx/05_home_daily/door_creak_2.mp3",
+    "volume_db": -22,
+    "fade_out": 0.28,
+    "subtitle_line": 68
+  },
+  {
+    "time": 259.596,
+    "file": "assets_library/sfx/05_home_daily/door_close_2.mp3",
+    "volume_db": -26,
+    "fade_out": 0.28,
+    "subtitle_line": 69
+  },
+  {
+    "time": 264.766,
+    "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3",
+    "volume_db": -31,
+    "fade_out": 0.28,
+    "subtitle_line": 70
+  },
+  {
+    "time": 285.17,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -25,
+    "fade_out": 0.28,
+    "subtitle_line": 75
+  }
+]

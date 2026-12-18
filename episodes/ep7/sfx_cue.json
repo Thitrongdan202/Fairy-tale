@@ -1,0 +1,202 @@
+[
+  {
+    "time": 2.7611,
+    "file": "assets_library/sfx/01_paper_craft/book_open_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.14,
+    "line": 1,
+    "note": "opening book"
+  },
+  {
+    "time": 4.3277,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.85,
+    "line": 1,
+    "note": "intro chime"
+  },
+  {
+    "time": 11.3796,
+    "file": "assets_library/sfx/06_nature_weather/forest_morning_1.mp3",
+    "volume_db": -22,
+    "fade_out": 0.7,
+    "line": 2,
+    "note": "forest animals wake up"
+  },
+  {
+    "time": 32.2795,
+    "file": "assets_library/sfx/04_animals/pig_oink_3.mp3",
+    "volume_db": -21,
+    "fade_out": 0.35,
+    "line": 4,
+    "note": "pig snoring happily"
+  },
+  {
+    "time": 37.3877,
+    "file": "assets_library/sfx/06_nature_weather/forest_morning_2.mp3",
+    "volume_db": -21,
+    "fade_out": 0.6,
+    "line": 5,
+    "note": "sunny morning meadow"
+  },
+  {
+    "time": 44.007,
+    "file": "assets_library/sfx/02_cartoon_motion/jump_hop_2.mp3",
+    "volume_db": -20,
+    "fade_out": 0.14,
+    "line": 6,
+    "note": "pig hops out of bed"
+  },
+  {
+    "time": 49.5558,
+    "file": "assets_library/sfx/05_home_daily/door_creak_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 7,
+    "note": "opening cottage door"
+  },
+  {
+    "time": 51.489,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -19,
+    "fade_out": 0.35,
+    "line": 7,
+    "note": "pig rushes out to play"
+  },
+  {
+    "time": 56.3327,
+    "file": "assets_library/sfx/02_cartoon_motion/zip_zoom_1.mp3",
+    "volume_db": -19,
+    "fade_out": 0.24,
+    "line": 8,
+    "note": "friends scatter from smell"
+  },
+  {
+    "time": 60.59,
+    "file": "assets_library/sfx/05_home_daily/footsteps_grass_2.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 9,
+    "note": "footsteps running away"
+  },
+  {
+    "time": 66.729,
+    "file": "assets_library/sfx/02_cartoon_motion/slide_down_2.mp3",
+    "volume_db": -22,
+    "fade_out": 0.22,
+    "line": 10,
+    "note": "lonely sad pig"
+  },
+  {
+    "time": 74.8089,
+    "file": "assets_library/sfx/04_animals/wings_flutter_3.mp3",
+    "volume_db": -20,
+    "fade_out": 0.35,
+    "line": 11,
+    "note": "lark flies down from tree"
+  },
+  {
+    "time": 77.2803,
+    "file": "assets_library/sfx/06_nature_weather/forest_morning_3.mp3",
+    "volume_db": -22,
+    "fade_out": 0.3,
+    "line": 12,
+    "note": "lark chirps gently"
+  },
+  {
+    "time": 86.584,
+    "file": "assets_library/sfx/05_home_daily/running_light_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.28,
+    "line": 13,
+    "note": "pig runs home to bathe"
+  },
+  {
+    "time": 88.479,
+    "file": "assets_library/sfx/05_home_daily/bath_splash_1.mp3",
+    "volume_db": -18,
+    "fade_out": 0.35,
+    "line": 13,
+    "note": "bath water splashing"
+  },
+  {
+    "time": 90.374,
+    "file": "assets_library/sfx/05_home_daily/soap_bubbles_2.mp3",
+    "volume_db": -19,
+    "fade_out": 0.3,
+    "line": 13,
+    "note": "soap bubbles scrub"
+  },
+  {
+    "time": 92.4585,
+    "file": "assets_library/sfx/02_cartoon_motion/sparkle_magic_2.mp3",
+    "volume_db": -20,
+    "fade_out": 0.55,
+    "line": 13,
+    "note": "moonlit night sparkle"
+  },
+  {
+    "time": 96.2543,
+    "file": "assets_library/sfx/06_nature_weather/leaves_rustle_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.3,
+    "line": 14,
+    "note": "hide and seek under tree"
+  },
+  {
+    "time": 102.5102,
+    "file": "assets_library/sfx/05_home_daily/footsteps_grass_3.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 15,
+    "note": "bear and rabbit run over"
+  },
+  {
+    "time": 112.8253,
+    "file": "assets_library/sfx/02_cartoon_motion/jump_hop_3.mp3",
+    "volume_db": -20,
+    "fade_out": 0.15,
+    "line": 16,
+    "note": "morning exercise hop"
+  },
+  {
+    "time": 118.8615,
+    "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3",
+    "volume_db": -21,
+    "fade_out": 0.1,
+    "line": 17,
+    "note": "excited cheer bubble"
+  },
+  {
+    "time": 129.638,
+    "file": "assets_library/sfx/04_animals/pig_oink_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.25,
+    "line": 18,
+    "note": "happy clean pig oink"
+  },
+  {
+    "time": 132.526,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.2,
+    "line": 19,
+    "note": "outro question card"
+  },
+  {
+    "time": 142.1007,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -21,
+    "fade_out": 1.1,
+    "line": 20,
+    "note": "goodnight music box"
+  },
+  {
+    "time": 142.6608,
+    "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3",
+    "volume_db": -24,
+    "fade_out": 1.8,
+    "line": 20,
+    "note": "soft goodnight chime"
+  }
+]

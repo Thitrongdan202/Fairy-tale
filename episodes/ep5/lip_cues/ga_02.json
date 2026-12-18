@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "soundFile": "D:\\MiStorybook\\input\\ep5_voices\\ga_02.wav",
+    "duration": 2.76
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.03, "value": "X" },
+    { "start": 0.03, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.16, "value": "C" },
+    { "start": 0.16, "end": 0.24, "value": "A" },
+    { "start": 0.24, "end": 0.30, "value": "B" },
+    { "start": 0.30, "end": 0.42, "value": "C" },
+    { "start": 0.42, "end": 0.70, "value": "E" },
+    { "start": 0.70, "end": 1.05, "value": "B" },
+    { "start": 1.05, "end": 1.18, "value": "X" },
+    { "start": 1.18, "end": 1.36, "value": "B" },
+    { "start": 1.36, "end": 1.43, "value": "E" },
+    { "start": 1.43, "end": 1.56, "value": "F" },
+    { "start": 1.56, "end": 1.70, "value": "B" },
+    { "start": 1.70, "end": 1.91, "value": "F" },
+    { "start": 1.91, "end": 1.99, "value": "A" },
+    { "start": 1.99, "end": 2.16, "value": "C" },
+    { "start": 2.16, "end": 2.23, "value": "E" },
+    { "start": 2.23, "end": 2.51, "value": "B" },
+    { "start": 2.51, "end": 2.76, "value": "X" }
+  ]
+}

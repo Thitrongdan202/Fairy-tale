@@ -1,0 +1,242 @@
+{
+  "pig_dirty_sleep": {
+    "group": "character",
+    "sheet": "ep7_lon_con_ban.png",
+    "source_box": [
+      58,
+      230,
+      696,
+      856
+    ],
+    "width": 662,
+    "height": 650
+  },
+  "pig_dirty_run": {
+    "group": "character",
+    "sheet": "ep7_lon_con_ban.png",
+    "source_box": [
+      610,
+      66,
+      1210,
+      907
+    ],
+    "width": 624,
+    "height": 865
+  },
+  "pig_dirty_sad": {
+    "group": "character",
+    "sheet": "ep7_lon_con_ban.png",
+    "source_box": [
+      1245,
+      153,
+      1700,
+      884
+    ],
+    "width": 479,
+    "height": 755
+  },
+  "pig_bath": {
+    "group": "character",
+    "sheet": "ep7_lon_con_sach.png",
+    "source_box": [
+      97,
+      215,
+      591,
+      831
+    ],
+    "width": 518,
+    "height": 640
+  },
+  "pig_clean_idle": {
+    "group": "character",
+    "sheet": "ep7_lon_con_sach.png",
+    "source_box": [
+      651,
+      151,
+      1109,
+      821
+    ],
+    "width": 482,
+    "height": 694
+  },
+  "pig_exercise": {
+    "group": "character",
+    "sheet": "ep7_lon_con_sach.png",
+    "source_box": [
+      1198,
+      127,
+      1655,
+      833
+    ],
+    "width": 481,
+    "height": 730
+  },
+  "lark_fly": {
+    "group": "character",
+    "sheet": "ep7_chi_son_ca.png",
+    "source_box": [
+      49,
+      187,
+      770,
+      907
+    ],
+    "width": 745,
+    "height": 744
+  },
+  "lark_talk": {
+    "group": "character",
+    "sheet": "ep7_chi_son_ca.png",
+    "source_box": [
+      875,
+      272,
+      1551,
+      974
+    ],
+    "width": 700,
+    "height": 726
+  },
+  "friend_bear_play": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_choi.png",
+    "source_box": [
+      55,
+      337,
+      382,
+      783
+    ],
+    "width": 351,
+    "height": 470
+  },
+  "friend_rabbit_play": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_choi.png",
+    "source_box": [
+      444,
+      265,
+      736,
+      783
+    ],
+    "width": 316,
+    "height": 542
+  },
+  "friend_monkey_play": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_choi.png",
+    "source_box": [
+      803,
+      334,
+      1115,
+      782
+    ],
+    "width": 336,
+    "height": 472
+  },
+  "friend_goat_play": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_choi.png",
+    "source_box": [
+      1177,
+      311,
+      1482,
+      781
+    ],
+    "width": 329,
+    "height": 494
+  },
+  "friend_puppy_play": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_choi.png",
+    "source_box": [
+      1559,
+      351,
+      1874,
+      756
+    ],
+    "width": 339,
+    "height": 429
+  },
+  "friend_bear_flee": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      134,
+      112,
+      450,
+      509
+    ],
+    "width": 340,
+    "height": 421
+  },
+  "friend_rabbit_flee": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      514,
+      92,
+      848,
+      516
+    ],
+    "width": 358,
+    "height": 448
+  },
+  "friend_bear_cheer": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      941,
+      92,
+      1242,
+      526
+    ],
+    "width": 325,
+    "height": 458
+  },
+  "friend_rabbit_cheer": {
+    "group": "character",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      1360,
+      51,
+      1628,
+      526
+    ],
+    "width": 292,
+    "height": 499
+  },
+  "prop_window_open": {
+    "group": "prop",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      98,
+      648,
+      572,
+      940
+    ],
+    "width": 498,
+    "height": 316
+  },
+  "prop_soap_sponge": {
+    "group": "prop",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      625,
+      655,
+      1067,
+      928
+    ],
+    "width": 466,
+    "height": 297
+  },
+  "prop_flower_bush": {
+    "group": "prop",
+    "sheet": "ep7_cac_ban_actions_props.png",
+    "source_box": [
+      1111,
+      634,
+      1684,
+      934
+    ],
+    "width": 597,
+    "height": 324
+  }
+}

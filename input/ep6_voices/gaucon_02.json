@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "soundFile": "D:\\MiStorybook\\input\\ep6_voices\\gaucon_02.wav",
+    "duration": 3.97
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "X" },
+    { "start": 0.04, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.22, "value": "C" },
+    { "start": 0.22, "end": 0.71, "value": "B" },
+    { "start": 0.71, "end": 0.79, "value": "A" },
+    { "start": 0.79, "end": 0.90, "value": "D" },
+    { "start": 0.90, "end": 0.95, "value": "C" },
+    { "start": 0.95, "end": 1.04, "value": "A" },
+    { "start": 1.04, "end": 1.26, "value": "B" },
+    { "start": 1.26, "end": 1.40, "value": "F" },
+    { "start": 1.40, "end": 1.47, "value": "B" },
+    { "start": 1.47, "end": 1.61, "value": "C" },
+    { "start": 1.61, "end": 1.82, "value": "E" },
+    { "start": 1.82, "end": 1.98, "value": "C" },
+    { "start": 1.98, "end": 2.03, "value": "B" },
+    { "start": 2.03, "end": 2.15, "value": "C" },
+    { "start": 2.15, "end": 2.22, "value": "B" },
+    { "start": 2.22, "end": 2.29, "value": "C" },
+    { "start": 2.29, "end": 2.36, "value": "E" },
+    { "start": 2.36, "end": 2.43, "value": "B" },
+    { "start": 2.43, "end": 2.50, "value": "C" },
+    { "start": 2.50, "end": 2.57, "value": "B" },
+    { "start": 2.57, "end": 2.71, "value": "C" },
+    { "start": 2.71, "end": 2.92, "value": "F" },
+    { "start": 2.92, "end": 2.99, "value": "B" },
+    { "start": 2.99, "end": 3.13, "value": "C" },
+    { "start": 3.13, "end": 3.34, "value": "B" },
+    { "start": 3.34, "end": 3.41, "value": "E" },
+    { "start": 3.41, "end": 3.55, "value": "F" },
+    { "start": 3.55, "end": 3.69, "value": "C" },
+    { "start": 3.69, "end": 3.83, "value": "E" },
+    { "start": 3.83, "end": 3.97, "value": "X" }
+  ]
+}

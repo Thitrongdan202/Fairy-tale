@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "soundFile": "D:\\MiStorybook\\input\\ep5_voices\\ga_01.wav",
+    "duration": 1.22
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.11, "value": "B" },
+    { "start": 0.11, "end": 0.17, "value": "C" },
+    { "start": 0.17, "end": 0.31, "value": "B" },
+    { "start": 0.31, "end": 0.45, "value": "E" },
+    { "start": 0.45, "end": 0.52, "value": "F" },
+    { "start": 0.52, "end": 0.73, "value": "E" },
+    { "start": 0.73, "end": 1.08, "value": "F" },
+    { "start": 1.08, "end": 1.22, "value": "X" }
+  ]
+}

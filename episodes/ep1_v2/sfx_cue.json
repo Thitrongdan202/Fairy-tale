@@ -1,0 +1,16 @@
+[
+  { "time": 0.50, "file": "assets_library/sfx/01_paper_craft/book_open_1.mp3", "volume_db": -20 },
+  { "time": 0.95, "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3", "volume_db": -21, "fade_out": 0.6 },
+  { "time": 14.90, "file": "assets_library/sfx/01_paper_craft/page_flip_fast_1.mp3", "volume_db": -22 },
+  { "time": 22.90, "file": "assets_library/sfx/04_animals/rooster_crow_1.mp3", "volume_db": -18, "fade_out": 0.4 },
+  { "time": 28.90, "file": "assets_library/sfx/01_paper_craft/paper_rustle_3.mp3", "volume_db": -22 },
+  { "time": 35.10, "file": "assets_library/sfx/04_animals/pig_oink_1.mp3", "volume_db": -17, "fade_out": 0.25 },
+  { "time": 37.95, "file": "assets_library/sfx/04_animals/dog_sniff_1.mp3", "volume_db": -18, "fade_out": 0.3 },
+  { "time": 42.10, "file": "assets_library/sfx/04_animals/dog_bark_small_3.mp3", "volume_db": -16 },
+  { "time": 48.60, "file": "assets_library/sfx/02_cartoon_motion/wobble_shake_1.mp3", "volume_db": -20, "fade_out": 0.3 },
+  { "time": 51.05, "file": "assets_library/sfx/05_home_daily/egg_crack_2.mp3", "volume_db": -16, "fade_out": 0.25 },
+  { "time": 53.05, "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3", "volume_db": -19 },
+  { "time": 54.85, "file": "assets_library/sfx/04_animals/duck_quack_2.mp3", "volume_db": -17 },
+  { "time": 58.10, "file": "assets_library/sfx/05_home_daily/footsteps_grass_2.mp3", "volume_db": -21, "fade_out": 0.25 },
+  { "time": 65.10, "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3", "volume_db": -22, "fade_out": 1.5 }
+]

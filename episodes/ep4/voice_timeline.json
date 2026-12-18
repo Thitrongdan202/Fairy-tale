@@ -1,0 +1,143 @@
+{
+  "sample_rate": 48000,
+  "duration": 287.61214583333333,
+  "voices": [
+    {
+      "file": "input/ep4_voices/deme_01.wav",
+      "cue_file": "input/ep4_voices/deme_01.json",
+      "speaker": "deme",
+      "first_line": 6,
+      "last_line": 9,
+      "start": 21.091,
+      "end": 33.60366666666667,
+      "start_sample": 1012368,
+      "end_sample": 1612976
+    },
+    {
+      "file": "input/ep4_voices/decon_01.wav",
+      "cue_file": "input/ep4_voices/decon_01.json",
+      "speaker": "decon",
+      "first_line": 11,
+      "last_line": 11,
+      "start": 36.78366666666667,
+      "end": 40.75429166666667,
+      "start_sample": 1765616,
+      "end_sample": 1956206
+    },
+    {
+      "file": "input/ep4_voices/deme_02.wav",
+      "cue_file": "input/ep4_voices/deme_02.json",
+      "speaker": "deme",
+      "first_line": 14,
+      "last_line": 15,
+      "start": 49.474291666666666,
+      "end": 55.038375,
+      "start_sample": 2374766,
+      "end_sample": 2641842
+    },
+    {
+      "file": "input/ep4_voices/soi_01.wav",
+      "cue_file": "input/ep4_voices/soi_01.json",
+      "speaker": "soi",
+      "first_line": 20,
+      "last_line": 21,
+      "start": 73.642375,
+      "end": 79.31220833333333,
+      "start_sample": 3534834,
+      "end_sample": 3806986
+    },
+    {
+      "file": "input/ep4_voices/decon_02.wav",
+      "cue_file": "input/ep4_voices/decon_02.json",
+      "speaker": "decon",
+      "first_line": 26,
+      "last_line": 26,
+      "start": 94.44020833333333,
+      "end": 98.41083333333333,
+      "start_sample": 4533130,
+      "end_sample": 4723720
+    },
+    {
+      "file": "input/ep4_voices/soi_02.wav",
+      "cue_file": "input/ep4_voices/soi_02.json",
+      "speaker": "soi",
+      "first_line": 28,
+      "last_line": 28,
+      "start": 102.92883333333333,
+      "end": 107.32077083333333,
+      "start_sample": 4940584,
+      "end_sample": 5151397
+    },
+    {
+      "file": "input/ep4_voices/decon_03.wav",
+      "cue_file": "input/ep4_voices/decon_03.json",
+      "speaker": "decon",
+      "first_line": 30,
+      "last_line": 31,
+      "start": 109.97277083333333,
+      "end": 116.7385,
+      "start_sample": 5278693,
+      "end_sample": 5603448
+    },
+    {
+      "file": "input/ep4_voices/soi_03.wav",
+      "cue_file": "input/ep4_voices/soi_03.json",
+      "speaker": "soi",
+      "first_line": 33,
+      "last_line": 34,
+      "start": 119.4465,
+      "end": 127.1063125,
+      "start_sample": 5733432,
+      "end_sample": 6101103
+    },
+    {
+      "file": "input/ep4_voices/decon_04.wav",
+      "cue_file": "input/ep4_voices/decon_04.json",
+      "speaker": "decon",
+      "first_line": 37,
+      "last_line": 39,
+      "start": 137.3303125,
+      "end": 147.28297916666668,
+      "start_sample": 6591855,
+      "end_sample": 7069583,
+      "retained_narration": {
+        "start": 135.6693125,
+        "end": 137.3303125,
+        "original_cut": 161.52
+      }
+    },
+    {
+      "file": "input/ep4_voices/soi_04.wav",
+      "cue_file": "input/ep4_voices/soi_04.json",
+      "speaker": "soi",
+      "first_line": 46,
+      "last_line": 47,
+      "start": 174.17297916666666,
+      "end": 179.58897916666666,
+      "start_sample": 8360303,
+      "end_sample": 8620271
+    },
+    {
+      "file": "input/ep4_voices/decon_05.wav",
+      "cue_file": "input/ep4_voices/decon_05.json",
+      "speaker": "decon",
+      "first_line": 57,
+      "last_line": 59,
+      "start": 216.08297916666666,
+      "end": 225.4870625,
+      "start_sample": 10371983,
+      "end_sample": 10823379
+    },
+    {
+      "file": "input/ep4_voices/deme_03.wav",
+      "cue_file": "input/ep4_voices/deme_03.json",
+      "speaker": "deme",
+      "first_line": 63,
+      "last_line": 64,
+      "start": 239.7250625,
+      "end": 245.28914583333332,
+      "start_sample": 11506803,
+      "end_sample": 11773879
+    }
+  ]
+}

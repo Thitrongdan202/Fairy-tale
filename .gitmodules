@@ -1,0 +1,3 @@
+[submodule "papercraft"]
+	path = papercraft
+	url = https://github.com/xikhar/papercraft.git

@@ -1,0 +1,178 @@
+[
+  {
+    "time": 0.2214,
+    "file": "assets_library/sfx/01_paper_craft/book_open_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.12,
+    "line": 1,
+    "note": "opening storybook"
+  },
+  {
+    "time": 1.3838,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.8,
+    "line": 1,
+    "note": "intro chime"
+  },
+  {
+    "time": 23.2974,
+    "file": "assets_library/sfx/05_home_daily/candy_wrapper_2.mp3",
+    "volume_db": -20,
+    "fade_out": 0.25,
+    "line": 6,
+    "note": "unwrapping sweets"
+  },
+  {
+    "time": 29.3305,
+    "file": "assets_library/sfx/05_home_daily/crunch_apple_2.mp3",
+    "volume_db": -19,
+    "fade_out": 0.2,
+    "line": 8,
+    "note": "chewing sweets"
+  },
+  {
+    "time": 33.5328,
+    "file": "assets_library/sfx/05_home_daily/candy_wrapper_3.mp3",
+    "volume_db": -22,
+    "fade_out": 0.25,
+    "line": 9,
+    "note": "bedtime candy wrapper"
+  },
+  {
+    "time": 39.2653,
+    "file": "assets_library/sfx/02_cartoon_motion/boing_spring_3.mp3",
+    "volume_db": -21,
+    "fade_out": 0.2,
+    "line": 10,
+    "note": "sudden toothache twinge"
+  },
+  {
+    "time": 42.2163,
+    "file": "assets_library/sfx/02_cartoon_motion/slide_down_2.mp3",
+    "volume_db": -23,
+    "fade_out": 0.22,
+    "line": 11,
+    "note": "crying in pain"
+  },
+  {
+    "time": 51.2361,
+    "file": "assets_library/sfx/02_cartoon_motion/whoosh_soft_1.mp3",
+    "volume_db": -23,
+    "fade_out": 0.22,
+    "line": 15,
+    "note": "flashback to classroom"
+  },
+  {
+    "time": 51.9527,
+    "file": "assets_library/sfx/07_storybook_stingers/bedtime_bell_2.mp3",
+    "volume_db": -22,
+    "fade_out": 0.25,
+    "line": 15,
+    "note": "classroom bell chime"
+  },
+  {
+    "time": 55.2893,
+    "file": "assets_library/sfx/01_paper_craft/pencil_sketch_2.mp3",
+    "volume_db": -22,
+    "fade_out": 0.25,
+    "line": 16,
+    "note": "chalk drawing on board"
+  },
+  {
+    "time": 64.2143,
+    "file": "assets_library/sfx/02_cartoon_motion/pop_bubble_2.mp3",
+    "volume_db": -21,
+    "fade_out": 0.08,
+    "line": 20,
+    "note": "pouting refusal"
+  },
+  {
+    "time": 71.8014,
+    "file": "assets_library/sfx/05_home_daily/footsteps_wood_2.mp3",
+    "volume_db": -21,
+    "fade_out": 0.35,
+    "line": 23,
+    "note": "mama and bear walk to clinic"
+  },
+  {
+    "time": 73.7138,
+    "file": "assets_library/sfx/05_home_daily/door_creak_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.3,
+    "line": 23,
+    "note": "entering dental clinic"
+  },
+  {
+    "time": 81.5156,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.18,
+    "line": 26,
+    "note": "bear surprised question"
+  },
+  {
+    "time": 99.4175,
+    "file": "assets_library/sfx/05_home_daily/crunch_carrot_3.mp3",
+    "volume_db": -19,
+    "fade_out": 0.25,
+    "line": 34,
+    "note": "cavity bug munching tooth"
+  },
+  {
+    "time": 113.4374,
+    "file": "assets_library/sfx/05_home_daily/toothbrush_1.mp3",
+    "volume_db": -20,
+    "fade_out": 0.3,
+    "line": 39,
+    "note": "doctor treating tooth"
+  },
+  {
+    "time": 118.4979,
+    "file": "assets_library/sfx/05_home_daily/toothbrush_3.mp3",
+    "volume_db": -19,
+    "fade_out": 0.25,
+    "line": 41,
+    "note": "brushing teeth"
+  },
+  {
+    "time": 123.1674,
+    "file": "assets_library/sfx/05_home_daily/soap_bubbles_3.mp3",
+    "volume_db": -19,
+    "fade_out": 0.18,
+    "line": 44,
+    "note": "toothpaste bubbles pop"
+  },
+  {
+    "time": 129.1618,
+    "file": "assets_library/sfx/02_cartoon_motion/sparkle_magic_2.mp3",
+    "volume_db": -19,
+    "fade_out": 0.45,
+    "line": 46,
+    "note": "toothache cured sparkle"
+  },
+  {
+    "time": 135.2734,
+    "file": "assets_library/sfx/02_cartoon_motion/blink_pop_1.mp3",
+    "volume_db": -22,
+    "fade_out": 0.2,
+    "line": 48,
+    "note": "outro question card"
+  },
+  {
+    "time": 149.4534,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -22,
+    "fade_out": 1.2,
+    "line": 51,
+    "note": "goodnight music box"
+  },
+  {
+    "time": 150.0816,
+    "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3",
+    "volume_db": -24,
+    "fade_out": 1.8,
+    "line": 51,
+    "note": "goodnight wind chime"
+  }
+]
