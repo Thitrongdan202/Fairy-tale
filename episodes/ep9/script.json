@@ -1,0 +1,336 @@
+{
+  "title": "Bảy Ngày Của Mẹ",
+  "slug": "ep9_bay_ngay_cua_me",
+  "episode": 9,
+  "setting": "Sài Gòn, 2026",
+  "fps": 30,
+  "duration": 90,
+  "cast": {
+    "Mẹ": "Thanh Ngọc",
+    "Con": "Bin",
+    "Chú": "Thanh",
+    "Người đi đường": "Khang"
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "duration": 6,
+      "title": "Ổ bánh còn nóng",
+      "action": "Từ góc inox nhìn chếch lên. Chú nghiêng sang phải cười với khách, trao ổ bánh mì thon nhọn bọc giấy trắng ngang khung hình.",
+      "camera": "Đẩy nhẹ vào mắt. 4 giây, số về 0. Cổ tay buông, ổ bánh chạm kính, chú gục khuất sau xe. Cắt theo chuyển động rơi.",
+      "sound": "Tiếng rao trên nền xe máy. Hạ tiếng phố khi bàn tay rơi.",
+      "dialogue": [
+        {
+          "at": 0.32,
+          "until": 3.1,
+          "speaker": "Chú",
+          "text": "Bánh mì nóng giòn đây, con!"
+        }
+      ],
+      "clocks": [
+        "00:000:00:00:04"
+      ],
+      "asset": "shot_01.png",
+      "clip": "shot_01.mp4"
+    },
+    {
+      "id": 2,
+      "start": 6,
+      "duration": 6,
+      "title": "Ai cũng có một con số",
+      "action": "Toàn cảnh từ thềm văn phòng. Con bước ra, khựng giữa hai luồng người. Có người cúi xuống đỡ chú, một người áp điện thoại vào tai.",
+      "camera": "Máy nghiêng nhẹ qua khung cửa. Lia từ đám đông tới mũ bảo hiểm, những dãy số vàng lần lượt hiện.",
+      "sound": "Tiếng gọi 115 cắt ngang tiếng máy. Còi cấp cứu xa, tim đập sát tai.",
+      "dialogue": [
+        {
+          "at": 0.32,
+          "until": 3.22,
+          "speaker": "Người đi đường",
+          "text": "Gọi 115 đi! Mau lên!",
+          "spoken": "Gọi một một năm đi! Mau lên!"
+        }
+      ],
+      "clocks": [
+        "24:062:08:14:49",
+        "48:291:12:20:18"
+      ],
+      "asset": "shot_02.png",
+      "clip": "shot_02.mp4"
+    },
+    {
+      "id": 3,
+      "start": 12,
+      "duration": 6,
+      "title": "Cuộc gọi",
+      "action": "Cận ba phần tư. Tay siết điện thoại, mắt dõi qua đầu người bên kia đường. Mồ hôi đọng ở hàm.",
+      "camera": "Cận lệch trục qua cửa kính. Tiến chậm rồi hụt một nhịp lúc con lấy hơi. Chớp tối trước cảnh xe.",
+      "sound": "Giọng con vấp ở tiếng mẹ. Nhịp tim chìm vào máy xe.",
+      "dialogue": [
+        {
+          "at": 0.36,
+          "until": 5.79,
+          "speaker": "Con",
+          "text": "Alô, mẹ ơi... mẹ có ở nhà không? Con chạy về liền nha."
+        }
+      ],
+      "clocks": [],
+      "asset": "shot_03.png",
+      "clip": "shot_03.mp4"
+    },
+    {
+      "id": 4,
+      "start": 18,
+      "duration": 5,
+      "title": "Tan tầm",
+      "action": "Góc bám hông ba phần tư sát bánh trước. Con một mình trên xe, quai mũ nửa đầu đã cài. Đèn nhạt lướt qua mắt.",
+      "camera": "Bám ngang tốc độ xe, hạ về tay ga rồi trở lên mắt. Cắt đèn xe sang vệt sáng đầu hẻm.",
+      "sound": "Máy xe vọt gần rồi lùi. Nhịp tim còn vương.",
+      "dialogue": [],
+      "clocks": [],
+      "asset": "shot_04.png",
+      "clip": "shot_04.mp4"
+    },
+    {
+      "id": 5,
+      "start": 23,
+      "duration": 5,
+      "title": "Về tới hẻm",
+      "action": "Từ ban công tầng hai nhìn xuống hẻm. Xe và nón ở xa, con chạy về phía máy. Giàn hoa giấy lướt qua sát ống kính.",
+      "camera": "Hạ máy theo chiều sâu hẻm, dẫn mắt vào cửa sắt xanh. Kết ở tiếng gõ, balô còn nảy.",
+      "sound": "Phố lùi lại sau lưng, bước chân gấp. Ngắt trước lời mẹ.",
+      "dialogue": [],
+      "clocks": [],
+      "asset": "shot_05.png",
+      "clip": "shot_05.mp4"
+    },
+    {
+      "id": 6,
+      "start": 28,
+      "duration": 8,
+      "title": "Bảy ngày",
+      "action": "Hai người ở ngưỡng cửa. Mẹ vén cửa sắt, vừa cười vừa trách. Con nhìn lên khoảng không trên tóc mẹ.",
+      "camera": "Giữ ánh mắt qua câu đầu. Con lao vào ôm ở giây 4, máy tiến sát vai. Mẹ hụt hơi rồi vỗ lưng con.",
+      "sound": "Một khoảng trống giữa hai câu của mẹ. Tiếng thở hòa vào phòng.",
+      "dialogue": [
+        {
+          "at": 0.36,
+          "until": 3.76,
+          "speaker": "Mẹ",
+          "text": "Làm gì mà thở hồng hộc dữ vậy con?"
+        },
+        {
+          "at": 4.95,
+          "until": 7.92,
+          "speaker": "Mẹ",
+          "text": "Á, nghẹt thở mẹ rồi con ơi!"
+        }
+      ],
+      "clocks": [
+        "00:007:11:12:38"
+      ],
+      "asset": "shot_06.png",
+      "clip": "shot_06.mp4"
+    },
+    {
+      "id": 7,
+      "start": 36,
+      "duration": 6,
+      "title": "Ngày 6 · Để sau",
+      "action": "Bàn cơm buổi sáng. Mẹ gắp cá bỏ vào chén, đôi đũa của con dừng lại. Con cười như vừa quyết định xong.",
+      "camera": "Trượt rất nhẹ từ chén cơm sang mắt. Cắt từ động tác gắp lên động tác cài trái dầu.",
+      "sound": "Piano bắt đầu thưa. Để tiếng chén khẽ lọt qua.",
+      "dialogue": [
+        {
+          "at": 0.53,
+          "until": 3.14,
+          "speaker": "Mẹ",
+          "text": "Ủa không đi làm hả con?"
+        },
+        {
+          "at": 3.34,
+          "until": 5.67,
+          "speaker": "Con",
+          "text": "Việc để sau đi mẹ."
+        }
+      ],
+      "clocks": [
+        "00:006:21:07:32"
+      ],
+      "asset": "shot_07.png",
+      "clip": "shot_07.mp4"
+    },
+    {
+      "id": 8,
+      "start": 42,
+      "duration": 8,
+      "title": "Ngày 5 · Trái dầu",
+      "action": "Ghế đá công viên. Trái dầu hai cánh xoay trong nắng. Mẹ cài một trái lên tóc con, con cúi đầu cho vừa tầm.",
+      "camera": "Lia theo tay. Con nhíu mày giả bộ khó chịu rồi bật cười. Giữ một nhịp trên khóe mắt mẹ.",
+      "sound": "Mở rộng không gian, chim xa. Mẹ nhấn chữ năm mươi.",
+      "dialogue": [
+        {
+          "at": 0.73,
+          "until": 4.05,
+          "speaker": "Con",
+          "text": "Mẹ ơi, con sắp ba mươi tuổi đầu rồi đó!"
+        },
+        {
+          "at": 4.22,
+          "until": 7.89,
+          "speaker": "Mẹ",
+          "text": "Ba mươi chứ năm mươi cũng là con của mẹ!"
+        }
+      ],
+      "clocks": [
+        "00:005:15:21:05"
+      ],
+      "asset": "shot_08.png",
+      "clip": "shot_08.mp4"
+    },
+    {
+      "id": 9,
+      "start": 50,
+      "duration": 5,
+      "title": "Ngày 4 · Kẻ trộm",
+      "action": "Bờ kè thấp, không có đường chân trời đặc trưng. Một con sẻ chộp vụn bánh ngay trong lòng bàn tay mẹ.",
+      "camera": "Nhích máy theo cánh chim rồi về hai gương mặt bật cười. Cắt miếng bánh vàng sang khoanh cà rốt.",
+      "sound": "Tiếng sẻ gần. Để tiếng cười ngân qua cuối cảnh.",
+      "dialogue": [
+        {
+          "at": 1.6,
+          "until": 3.82,
+          "speaker": "Mẹ",
+          "text": "Á, bánh mì của mẹ!"
+        }
+      ],
+      "clocks": [
+        "00:004:14:02:19"
+      ],
+      "asset": "shot_09.png",
+      "clip": "shot_09.mp4"
+    },
+    {
+      "id": 10,
+      "start": 55,
+      "duration": 7,
+      "title": "Ngày 3 · Hành cay",
+      "action": "Ánh đèn bếp vàng. Con cúi mặt xắt cà rốt. Giọt nước mắt rơi xuống thớt. Mẹ nghiêng người nhìn.",
+      "camera": "Tiến vào giọt nước. Dao dừng hẳn trước lời chữa ngượng. Mẹ chỉ xuống thớt, mỉm cười để con đỡ ngượng.",
+      "sound": "Dây trầm đi vào dưới tiếng bếp. Ngắt một nhịp trước câu cuối.",
+      "dialogue": [
+        {
+          "at": 0.51,
+          "until": 2.25,
+          "speaker": "Mẹ",
+          "text": "Ủa... con khóc hả?"
+        },
+        {
+          "at": 2.49,
+          "until": 4.69,
+          "speaker": "Con",
+          "text": "Tại hành cay quá đó mẹ."
+        },
+        {
+          "at": 4.94,
+          "until": 6.93,
+          "speaker": "Mẹ",
+          "text": "Cà rốt đó con ơi!"
+        }
+      ],
+      "clocks": [
+        "00:003:11:26:16"
+      ],
+      "asset": "shot_10.png",
+      "clip": "shot_10.mp4"
+    },
+    {
+      "id": 11,
+      "start": 62,
+      "duration": 7,
+      "title": "Ngày 2 · Mẹ đâu rồi",
+      "action": "Qua vai con. Một cột vòng quay che khuất mẹ. Con chới với, mở bàn tay tìm mẹ.",
+      "camera": "Qua vai, bám ngựa gỗ. Cột che khuất mẹ giữa cảnh, mẹ trở ra vẫy tay. Nối bàn tay mở sang hai bàn tay nắm.",
+      "sound": "Âm hội chợ xa dần, nhịp tim trở lại. Câu gọi của mẹ rõ hơn đám đông.",
+      "dialogue": [
+        {
+          "at": 4.91,
+          "until": 6.88,
+          "speaker": "Mẹ",
+          "text": "Mẹ ở đây nè!"
+        }
+      ],
+      "clocks": [
+        "00:002:10:09:41"
+      ],
+      "asset": "shot_11.png",
+      "clip": "shot_11.mp4"
+    },
+    {
+      "id": 12,
+      "start": 69,
+      "duration": 8,
+      "title": "Mười hai giây",
+      "action": "Trung rộng phòng khách. Con quỳ dưới ghế gỗ, hai tay ôm bàn tay mẹ. Quạt đứng đưa gió qua mép mền, cửa song sắt hắt ánh xanh.",
+      "camera": "Một giây nhìn đôi tay rồi mới lộ số 12. Đẩy máy thật chậm. Mẹ hỏi bằng giọng thường ngày. Con nhìn lên khi nói đã xin nghỉ.",
+      "sound": "Quạt khẽ dưới dây kéo dài. Nghe được hơi thở giữa hai câu.",
+      "dialogue": [
+        {
+          "at": 1.28,
+          "until": 4.22,
+          "speaker": "Mẹ",
+          "text": "Mai không sợ trễ làm hả con?"
+        },
+        {
+          "at": 4.5,
+          "until": 7.92,
+          "speaker": "Con",
+          "text": "Dạ không mẹ. Hôm nay con xin nghỉ rồi."
+        }
+      ],
+      "clocks": [
+        "00:000:00:00:12"
+      ],
+      "asset": "shot_12.png",
+      "clip": "shot_12.mp4"
+    },
+    {
+      "id": 13,
+      "start": 77,
+      "duration": 5,
+      "title": "Một giây",
+      "action": "Cận vai. Con vùi mặt vào vai mẹ. Bàn tay mẹ chạm tóc con, ôm lấy gáy.",
+      "camera": "Giữ trục máy, ôm sát thêm. Lời cuối rơi vào số 01. Giữ hết giây ấy, tuyệt đối không nhảy thời gian.",
+      "sound": "Dây dâng đến đỉnh rồi rút. Giữ thoáng lặng trước bình minh.",
+      "dialogue": [
+        {
+          "at": 2.05,
+          "until": 4.96,
+          "speaker": "Con",
+          "text": "Con thương mẹ nhiều lắm."
+        }
+      ],
+      "clocks": [
+        "00:000:00:00:05"
+      ],
+      "asset": "shot_13.png",
+      "clip": "shot_13.mp4"
+    },
+    {
+      "id": 14,
+      "start": 82,
+      "duration": 8,
+      "title": "Ba mươi năm",
+      "action": "Cùng ghế, cùng cửa sổ. Ánh nắng tràn qua song, con ngẩng lên, bàn tay mẹ áp má. Hai người nhìn nhau cười qua nước mắt.",
+      "camera": "Giữ 0 đỏ thoáng chốc. Tách các nét sáng thành bụi vàng, hiện dãy 30 năm rồi lùi máy. Dừng trên ánh mắt, không thêm lời kết.",
+      "sound": "Chim sẻ trở lại như buổi ăn bánh bên kè. Nhạc buông nhẹ.",
+      "dialogue": [],
+      "clocks": [
+        "00:000:00:00:00",
+        "30:112:06:24:26"
+      ],
+      "asset": "shot_14.png",
+      "clip": "shot_14.mp4"
+    }
+  ]
+}

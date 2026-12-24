@@ -1,0 +1,308 @@
+[
+  {
+    "shot": 1,
+    "start": 0.32,
+    "end": 2.19,
+    "voice": "Bill - Wise, Mature, Balanced",
+    "cache": "b017cb2f0510447793590d97d283df8f707b681da705db9ca8d39e567fa535e7.mp3",
+    "tempo": 1,
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "format": "mp3_44100_128",
+    "text": "Bánh mì nóng giòn đây, con!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 2,
+    "start": 6.32,
+    "end": 8.27,
+    "voice": "Eric - Smooth, Trustworthy",
+    "cache": "860f552af93f40ebcb18a4ab88209234a6d4257759bc776a3a52000849f3e054.mp3",
+    "tempo": 1,
+    "voice_id": "cjVigY5qzO86Huf0OWal",
+    "format": "mp3_44100_128",
+    "text": "Gọi một một năm đi! Mau lên!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 3,
+    "start": 12.36,
+    "end": 16.65,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "5df8ff6b20970998f12473299594201f9815adfc8ac4b74d3a9bc275ef4879fa.mp3",
+    "tempo": 1,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Alô, mẹ ơi... mẹ có ở nhà không? Con chạy về liền nha.",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 6,
+    "start": 28.36,
+    "end": 30.759999999999998,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "97f6ba34534bb928b4cdf80707efe3a3bbdf7faa8b17951fafcb0054a6aa45be.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Làm gì mà thở hồng hộc dữ vậy con?",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 6,
+    "start": 32.95,
+    "end": 35.57,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "d4b2a973b6697fb16efb4b35a2e6a6145a1bb122b2537e74664fc7301dc32dad.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Á, nghẹt thở mẹ rồi con ơi!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 7,
+    "start": 36.53,
+    "end": 38.36,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "2ac3b269524b01dc3aa1d80e60f0ea6ba336fea202ebd9fcce39980d0d6bed37.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Ủa không đi làm hả con?",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 7,
+    "start": 39.34,
+    "end": 40.980000000000004,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "0373fe82cc699a237a94e97cc8abeec5141508fc50bc7eeece735085f8910db1.mp3",
+    "tempo": 1,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Việc để sau đi mẹ.",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 8,
+    "start": 42.73,
+    "end": 45.349999999999994,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "1b0d4d417ce3314570d12395a1f5b2dd8a0af1f0eac24d15b001b6034f43918b.mp3",
+    "tempo": 1,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Mẹ ơi, con sắp ba mươi tuổi đầu rồi đó!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 8,
+    "start": 46.22,
+    "end": 49.18,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "b08c77287e4f92fd75354d2b648da449acad3895f5af87c6d7bedeb98c90f6ab.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Ba mươi chứ năm mươi cũng là con của mẹ!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 9,
+    "start": 51.6,
+    "end": 53.25,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "0cd8b1da77357c5ee49aba1d7fd12de6d4b8a817d907d5b694a3bba1d4859228.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Á, bánh mì của mẹ!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 10,
+    "start": 55.51,
+    "end": 57.21,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "36e72d6c0be3560486bc16ba4f28ec8bae0b159cfb0b30073263c0917c2ad393.mp3",
+    "tempo": 1.017751479289941,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Ủa... con khóc hả?",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 10,
+    "start": 57.49,
+    "end": 59.510000000000005,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "31e55a744d7ff169eb80e5ebbad4586fe58dc1d9489aba706d873d78d616a29d.mp3",
+    "tempo": 1,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Tại hành cay quá đó mẹ.",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 10,
+    "start": 59.94,
+    "end": 61.4,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "48ecf317f7ebfc9be7f16806b45c0c80d5c72dcf06e9a359e81d9222ad850034.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Cà rốt đó con ơi!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 11,
+    "start": 66.91,
+    "end": 68.1,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "e0cbee95e838ebc01f56a789b86b95a63ae28543d630ca9749f471b4ef0029b9.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Mẹ ở đây nè!",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 12,
+    "start": 70.28,
+    "end": 72.18,
+    "voice": "Sarah - Mature, Reassuring, Confident",
+    "cache": "169ddb330d013c4a2914c20314696bf0d08522c562661028f8adee61f189e254.mp3",
+    "tempo": 1,
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "format": "mp3_44100_128",
+    "text": "Mai không sợ trễ làm hả con?",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 12,
+    "start": 73.5,
+    "end": 76.31,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "648321beb20e748e961e74d5853d5db4237382cf36440a1ac962b5838db87702.mp3",
+    "tempo": 1,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Dạ không mẹ. Hôm nay con xin nghỉ rồi.",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  },
+  {
+    "shot": 13,
+    "start": 80.00999999999999,
+    "end": 81.96,
+    "voice": "Liam - Energetic, Social Media Creator",
+    "cache": "f23f93ac4b98e41e1bb29c18d016de197a40134004a54ba1827f2696e74c76df.mp3",
+    "tempo": 0.83,
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "format": "mp3_44100_128",
+    "text": "Con thương mẹ nhiều lắm.",
+    "model_id": "eleven_v4",
+    "language_code": "vi",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.79,
+      "use_speaker_boost": true
+    }
+  }
+]

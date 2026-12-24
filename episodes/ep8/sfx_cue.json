@@ -1,0 +1,121 @@
+[
+  {
+    "time": 0.35,
+    "file": "assets_library/sfx/07_storybook_stingers/wind_chime_1.mp3",
+    "volume_db": -21,
+    "fade_out": 1.5,
+    "note": "Vịnh Sao intro chime"
+  },
+  {
+    "time": 20.7593,
+    "file": "assets_library/sfx/02_cartoon_motion/whoosh_fast_2.mp3",
+    "volume_db": -15,
+    "fade_out": 0.3,
+    "note": "Cơn gió lốc thổi tắt đèn"
+  },
+  {
+    "time": 25.421400000000002,
+    "file": "assets_library/sfx/08_impacts_transitions/curtain_swoosh_1.mp3",
+    "volume_db": -17,
+    "fade_out": 0.4,
+    "note": "Đèn tắt phụt"
+  },
+  {
+    "time": 31.4486,
+    "file": "assets_library/sfx/06_nature_weather/water_drip_1.mp3",
+    "volume_db": -24,
+    "fade_out": 1.0,
+    "note": "Không gian biển sương mù"
+  },
+  {
+    "time": 37.6132,
+    "file": "assets_library/sfx/04_animals/wings_flutter_2.mp3",
+    "volume_db": -16,
+    "fade_out": 0.4,
+    "note": "Bác Hải Âu sà xuống"
+  },
+  {
+    "time": 51.8923,
+    "file": "assets_library/sfx/05_home_daily/footsteps_wood_2.mp3",
+    "volume_db": -17,
+    "fade_out": 0.3,
+    "note": "Bước chân chạy cầu thang gỗ"
+  },
+  {
+    "time": 59.0234,
+    "file": "episodes/ep8/work/synth_sfx/match_wet_strike.wav",
+    "volume_db": -13,
+    "fade_out": 0.1,
+    "note": "Quẹt que diêm ướt"
+  },
+  {
+    "time": 62.9234,
+    "file": "assets_library/sfx/02_cartoon_motion/sparkle_magic_2.mp3",
+    "volume_db": -17,
+    "fade_out": 0.4,
+    "note": "Đom đóm biển lấp lánh ngoài cửa sổ"
+  },
+  {
+    "time": 72.37559999999999,
+    "file": "assets_library/sfx/02_cartoon_motion/sparkle_magic_1.mp3",
+    "volume_db": -16,
+    "fade_out": 0.3,
+    "note": "Đom đóm bay ùa vào lồng kính"
+  },
+  {
+    "time": 75.599775,
+    "file": "episodes/ep8/work/synth_sfx/bronze_gear_crank.wav",
+    "volume_db": -14,
+    "fade_out": 0.25,
+    "note": "Xoay bánh răng đồng"
+  },
+  {
+    "time": 80.6071,
+    "file": "episodes/ep8/work/synth_sfx/lighthouse_bloom.wav",
+    "volume_db": -11,
+    "fade_out": 0.5,
+    "note": "Tia sáng hải đăng bùng nổ"
+  },
+  {
+    "time": 80.9071,
+    "file": "assets_library/sfx/02_cartoon_motion/whoosh_soft_2.mp3",
+    "volume_db": -16,
+    "fade_out": 0.4,
+    "note": "Chùm sáng quét tan sương mù"
+  },
+  {
+    "time": 96.87565,
+    "file": "assets_library/sfx/05_home_daily/bath_splash_1.mp3",
+    "volume_db": -16,
+    "fade_out": 0.3,
+    "note": "Cá voi nhảy vọt khỏi làn sóng"
+  },
+  {
+    "time": 98.00595,
+    "file": "episodes/ep8/work/synth_sfx/whale_spout.wav",
+    "volume_db": -14,
+    "fade_out": 0.4,
+    "note": "Cá voi phun cột nước lấp lánh"
+  },
+  {
+    "time": 104.2423,
+    "file": "assets_library/sfx/07_storybook_stingers/harp_gliss_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.6,
+    "note": "Vịnh Sao bình yên trở lại"
+  },
+  {
+    "time": 114.5158,
+    "file": "assets_library/sfx/02_cartoon_motion/ding_idea_1.mp3",
+    "volume_db": -21,
+    "fade_out": 0.8,
+    "note": "Bảng câu hỏi xuất hiện"
+  },
+  {
+    "time": 120.9284,
+    "file": "assets_library/sfx/07_storybook_stingers/music_box_note_1.mp3",
+    "volume_db": -19,
+    "fade_out": 1.2,
+    "note": "Hộp nhạc chúc ngủ ngon"
+  }
+]

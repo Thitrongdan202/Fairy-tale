@@ -1,0 +1,52 @@
+{
+  "episode": "ep8",
+  "language_code": "vi",
+  "local_voice_dir": "input/ep8_voices",
+  "model_preference": ["eleven_v4", "eleven_v4_turbo", "eleven_v3"],
+  "accent_profile": "southern_warm",
+  "disallow_english_premade": true,
+  "disallow_free_tts": true,
+  "roles": {
+    "narrator": {
+      "local_all_file": "narrator_all.mp3",
+      "primary": {
+        "name": "Hao - Warm and Gentle Narrator",
+        "voice_id": "M0rVwr32hdQ5UXpkI3ni"
+      },
+      "fallbacks": [
+        { "name": "Trieu Duong - Deep, Calm and Resonant", "voice_id": "UsgbMVmY3U59ijwK5mdh" },
+        { "name": "Thanh - Deep, Calm and Steady", "voice_id": "oLR5l8TbWm0sNc5LspDA" }
+      ]
+    },
+    "bo": {
+      "local_files": ["bo_01.mp3", "bo_02.mp3", "bo_03.mp3"],
+      "primary": {
+        "name": "Bin - Playful, Friendly & Expressive",
+        "voice_id": "wTJvwlFAK7sKSnLggHpF"
+      },
+      "fallbacks": [
+        { "name": "Yuna - Playful, Bright & Curious", "voice_id": "aHC3XZOMg3HZuXVYK6hy" }
+      ]
+    },
+    "gio": {
+      "local_files": ["gio_01.mp3"],
+      "primary": {
+        "name": "Khang - Deep & Confident",
+        "voice_id": "CNrmeY3b5ryfO4WKIKMJ"
+      },
+      "fallbacks": [
+        { "name": "Bình Nguyên - Mature", "voice_id": "isrVKAi17hXNfKdoe8ha" }
+      ]
+    },
+    "xanh": {
+      "local_files": ["xanh_01.mp3", "xanh_02.mp3"],
+      "primary": {
+        "name": "Tieu Mieu - Cheerful & Adorable",
+        "voice_id": "mw1VTxjqEqxROyn1HTp9"
+      },
+      "fallbacks": [
+        { "name": "Miu - Playful & Expressive", "voice_id": "vYnMuinClqfOOpN98jlU" }
+      ]
+    }
+  }
+}

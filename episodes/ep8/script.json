@@ -1,0 +1,211 @@
+{
+  "episode": "ep8",
+  "title": "Chú Rái Cá Nhỏ Và Ngọn Đèn Hải Đăng",
+  "subtitle": "Chuyện Kể Cho Bé Trước Giờ Ngủ",
+  "intro_lead_ms": 2200,
+  "outro_tail_ms": 3800,
+  "characters": {
+    "narrator": {
+      "name": "Người kể chuyện",
+      "voice_profile": "Giọng trầm ấm, chậm rãi, truyền cảm kiểu kể chuyện ru ngủ",
+      "preferred_gender": "female_or_warm_male",
+      "preferred_age": "middle_aged",
+      "default_settings": { "stability": 0.52, "similarity_boost": 0.78, "style": 0.25, "use_speaker_boost": true }
+    },
+    "bo": {
+      "name": "Bơ (Rái Cá Nhỏ)",
+      "voice_profile": "Giọng trẻ con trong sáng, nhanh nhẹn, giàu cảm xúc",
+      "preferred_gender": "female_young",
+      "preferred_age": "young",
+      "default_settings": { "stability": 0.38, "similarity_boost": 0.75, "style": 0.45, "use_speaker_boost": true }
+    },
+    "gio": {
+      "name": "Bác Hải Âu",
+      "voice_profile": "Giọng trung niên vui vẻ, vang khỏe",
+      "preferred_gender": "male",
+      "preferred_age": "middle_aged",
+      "default_settings": { "stability": 0.42, "similarity_boost": 0.76, "style": 0.42, "use_speaker_boost": true }
+    },
+    "xanh": {
+      "name": "Xanh (Cá Voi Con)",
+      "voice_profile": "Giọng nhỏ nhẹ, hơi vang âm đại dương",
+      "preferred_gender": "young_soft",
+      "preferred_age": "young",
+      "default_settings": { "stability": 0.40, "similarity_boost": 0.75, "style": 0.38, "use_speaker_boost": true }
+    }
+  },
+  "lines": [
+    {
+      "id": "L01",
+      "scene_id": "scene_1",
+      "shot_id": "shot_01_establishing",
+      "speaker": "narrator",
+      "emotion": "warm_calm",
+      "voice_settings": { "stability": 0.54, "similarity_boost": 0.78, "style": 0.22 },
+      "pause_after_ms": 650,
+      "text": "Ở một vịnh biển yên bình mang tên Vịnh Sao, có chú rái cá nhỏ tên là Bơ sống cạnh ngọn hải đăng trắng đỏ cao vút."
+    },
+    {
+      "id": "L02",
+      "scene_id": "scene_1",
+      "shot_id": "shot_01_establishing",
+      "speaker": "narrator",
+      "emotion": "gentle_wonder",
+      "voice_settings": { "stability": 0.52, "similarity_boost": 0.78, "style": 0.28 },
+      "pause_after_ms": 800,
+      "text": "Mỗi khi hoàng hôn buông xuống, Bơ lại thắp sáng chiếc đèn pha lê trên đỉnh tháp để dẫn đường cho những con tàu và các bạn sinh vật biển trở về nhà."
+    },
+    {
+      "id": "L03",
+      "scene_id": "scene_2",
+      "shot_id": "shot_02_gust_blackout",
+      "speaker": "narrator",
+      "emotion": "dramatic_sudden",
+      "voice_settings": { "stability": 0.42, "similarity_boost": 0.78, "style": 0.42 },
+      "pause_after_ms": 500,
+      "text": "Nhưng tối hôm nay, một cơn gió mùa tinh nghịch bất ngờ ập tới, thổi tắt phụt ngọn lửa trong lồng kính!"
+    },
+    {
+      "id": "L04",
+      "scene_id": "scene_2",
+      "shot_id": "shot_03_bo_reaction",
+      "speaker": "bo",
+      "emotion": "panicked",
+      "voice_settings": { "stability": 0.36, "similarity_boost": 0.75, "style": 0.55 },
+      "pause_after_ms": 750,
+      "text": "Ôi không! Đèn hải đăng tắt mất rồi! Sương mù đang dày đặc quá!"
+    },
+    {
+      "id": "L05",
+      "scene_id": "scene_3",
+      "shot_id": "shot_04_whale_fog",
+      "speaker": "xanh",
+      "emotion": "worried_distant",
+      "voice_settings": { "stability": 0.38, "similarity_boost": 0.75, "style": 0.45 },
+      "fx": "ocean_reverb_deep",
+      "pause_after_ms": 800,
+      "text": "Mẹ ơi... mẹ ở đâu rồi? Sương mù che hết đường về của con rồi..."
+    },
+    {
+      "id": "L06",
+      "scene_id": "scene_3",
+      "shot_id": "shot_05_gull_ots",
+      "speaker": "narrator",
+      "emotion": "brisk_warm",
+      "voice_settings": { "stability": 0.48, "similarity_boost": 0.78, "style": 0.30 },
+      "pause_after_ms": 420,
+      "text": "Bác Hải Âu đang bay tuần tra liền sà nhanh xuống ban công hải đăng báo tin."
+    },
+    {
+      "id": "L07",
+      "scene_id": "scene_3",
+      "shot_id": "shot_05_gull_ots",
+      "speaker": "gio",
+      "emotion": "urgent_warm",
+      "voice_settings": { "stability": 0.40, "similarity_boost": 0.76, "style": 0.48 },
+      "pause_after_ms": 480,
+      "text": "Bơ ơi! Ngoài bãi đá ngầm có một bạn cá voi con đang bị lạc mẹ! Mau thắp đèn lên nhé!"
+    },
+    {
+      "id": "L08",
+      "scene_id": "scene_3",
+      "shot_id": "shot_05_gull_ots",
+      "speaker": "bo",
+      "emotion": "determined",
+      "voice_settings": { "stability": 0.40, "similarity_boost": 0.75, "style": 0.48 },
+      "pause_after_ms": 650,
+      "text": "Cháu biết rồi ạ! Cháu sẽ thắp sáng cả vịnh biển ngay bây giờ!"
+    },
+    {
+      "id": "L09",
+      "scene_id": "scene_4",
+      "shot_id": "shot_06_spiral_climb",
+      "speaker": "narrator",
+      "emotion": "energetic_tense",
+      "voice_settings": { "stability": 0.45, "similarity_boost": 0.78, "style": 0.35 },
+      "pause_after_ms": 700,
+      "text": "Bơ ôm chiếc đèn lồng nhỏ chạy thoăn thoắt theo bậc thang xoắn ốc lên đỉnh tháp. Nhưng gió biển ẩm ướt làm hộp diêm ướt nhèm, quẹt mãi chẳng cháy."
+    },
+    {
+      "id": "L10",
+      "scene_id": "scene_4",
+      "shot_id": "shot_07_ecu_match_fireflies",
+      "speaker": "narrator",
+      "emotion": "hopeful_spark",
+      "voice_settings": { "stability": 0.48, "similarity_boost": 0.78, "style": 0.32 },
+      "pause_after_ms": 450,
+      "text": "Bơ thoáng chùng xuống, rồi đôi mắt chú chợt sáng bừng khi nhìn thấy những đốm sáng xanh dịu ngoài cửa sổ."
+    },
+    {
+      "id": "L11",
+      "scene_id": "scene_4",
+      "shot_id": "shot_07_ecu_match_fireflies",
+      "speaker": "bo",
+      "emotion": "joyful_call",
+      "voice_settings": { "stability": 0.36, "similarity_boost": 0.75, "style": 0.52 },
+      "pause_after_ms": 600,
+      "text": "Các bạn đom đóm biển ơi! Giúp Bơ một tay với nào!"
+    },
+    {
+      "id": "L12",
+      "scene_id": "scene_4",
+      "shot_id": "shot_08_gears_hero",
+      "speaker": "narrator",
+      "emotion": "building_climax",
+      "voice_settings": { "stability": 0.44, "similarity_boost": 0.78, "style": 0.38 },
+      "pause_after_ms": 650,
+      "text": "Hàng trăm đốm sáng lấp lánh liền bay ùa vào lồng kính. Bơ dồn hết sức xoay cần gạt bánh răng đồng, nghiêng tấm gương hội tụ..."
+    },
+    {
+      "id": "L13",
+      "scene_id": "scene_5",
+      "shot_id": "shot_08_gears_hero",
+      "speaker": "narrator",
+      "emotion": "triumphant_bloom",
+      "voice_settings": { "stability": 0.40, "similarity_boost": 0.78, "style": 0.48 },
+      "pause_after_ms": 600,
+      "text": "Bùm! Một dải ánh sáng vàng ấm áp bùng lên, quét một vòng rộng lớn xé tan màn sương mù dày đặc!"
+    },
+    {
+      "id": "L14",
+      "scene_id": "scene_5",
+      "shot_id": "shot_09_whale_reunion",
+      "speaker": "xanh",
+      "emotion": "overjoyed",
+      "voice_settings": { "stability": 0.35, "similarity_boost": 0.75, "style": 0.55 },
+      "fx": "ocean_reverb_light",
+      "pause_after_ms": 550,
+      "text": "A! Ánh đèn hải đăng kia rồi! Con thấy mẹ rồi!"
+    },
+    {
+      "id": "L15",
+      "scene_id": "scene_5",
+      "shot_id": "shot_09_whale_reunion",
+      "speaker": "narrator",
+      "emotion": "warm_celebration",
+      "voice_settings": { "stability": 0.48, "similarity_boost": 0.78, "style": 0.32 },
+      "pause_after_ms": 950,
+      "text": "Lần theo vệt sáng lung linh trên mặt nước, Cá Voi Con bơi thật nhanh về bên Cá Voi Mẹ. Cả hai cùng nhảy vọt lên khỏi làn sóng, phun một cột nước lấp lánh như lời cảm ơn gửi tới Bơ."
+    },
+    {
+      "id": "L16",
+      "scene_id": "scene_6",
+      "shot_id": "shot_10_hammock_outro",
+      "speaker": "narrator",
+      "emotion": "lullaby_peaceful",
+      "voice_settings": { "stability": 0.55, "similarity_boost": 0.78, "style": 0.20 },
+      "pause_after_ms": 950,
+      "text": "Vịnh Sao lại trở về vẻ bình yên dịu dàng. Trên chiếc võng nhỏ đung đưa bên cửa sổ, Bơ mỉm cười khép mắt dưới bầu trời đầy sao."
+    },
+    {
+      "id": "L17",
+      "scene_id": "scene_6",
+      "shot_id": "shot_10_hammock_outro",
+      "speaker": "narrator",
+      "emotion": "lullaby_question",
+      "voice_settings": { "stability": 0.54, "similarity_boost": 0.78, "style": 0.24 },
+      "pause_after_ms": 2200,
+      "text": "Câu hỏi cho bé nè: Khi diêm bị ướt, Bơ đã nghĩ ra cách gì để thắp sáng lại ngọn hải đăng? Chúc bé ngủ thật ngon nhé!"
+    }
+  ]
+}

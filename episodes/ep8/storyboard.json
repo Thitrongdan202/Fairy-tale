@@ -1,0 +1,98 @@
+{
+  "episode": "ep8",
+  "title": "Chú Rái Cá Nhỏ Và Ngọn Đèn Hải Đăng",
+  "duration": 128.328,
+  "stage_rule": "180-degree rule: Lighthouse & Star Bay Cliff on LEFT (x ~ 520), Open Ocean & Whales on RIGHT (x ~ 1150-1750).",
+  "shots": [
+    {
+      "id": "shot_01_establishing",
+      "index": 1,
+      "type": "Establishing Aerial -> Crane Down",
+      "start": 0.0,
+      "end": 19.359,
+      "preview_time": 4.4,
+      "description": "Toàn cảnh Vịnh Sao chuyển sắc hoàng hôn sang đêm, camera hạ dần từ bầu trời sao xuống ngọn hải đăng trắng đỏ và Bơ trên ban công; tiêu đề mở đầu bay gọn rồi Bơ thắp đèn pha lê."
+    },
+    {
+      "id": "shot_02_gust_blackout",
+      "index": 2,
+      "type": "Medium Shot -> Whip-Tilt & Shake",
+      "start": 19.359,
+      "end": 26.371,
+      "preview_time": 23.45,
+      "description": "Luồng gió lốc dạng dải lụa motion graphic cuốn qua tháp, camera rung nhẹ giảm dần khi ngọn đèn tắt phụt và sương mù dày đặc tràn vào."
+    },
+    {
+      "id": "shot_03_bo_reaction",
+      "index": 3,
+      "type": "Close-Up Reaction (Shallow DoF)",
+      "start": 26.371,
+      "end": 31.274,
+      "preview_time": 28.76,
+      "description": "Cận mặt Bơ giật mình lo lắng (allowBackstep: true lúc giật lùi), hậu cảnh sương mù mờ sâu, ánh mắt nhìn sang phải ra vịnh biển."
+    },
+    {
+      "id": "shot_04_whale_fog",
+      "index": 4,
+      "type": "Wide Ocean -> Slow Dolly-In",
+      "start": 31.274,
+      "end": 36.813,
+      "preview_time": 34.03,
+      "description": "Ngoài biển khơi sương dày, Cá Voi Con (Xanh) bơi theo quỹ đạo cong mượt, vòng sóng âm lan tỏa khi cất tiếng gọi mẹ."
+    },
+    {
+      "id": "shot_05_gull_ots",
+      "index": 5,
+      "type": "Over-the-Shoulder / Two-Shot",
+      "start": 36.813,
+      "end": 51.267,
+      "preview_time": 44.25,
+      "description": "Góc ban công hải đăng: Bác Hải Âu sà từ phải vào đậu lan can (nhún cánh & settle), đối thoại trực diện đúng trục mắt với Bơ (Bơ nhìn phải, Bác Hải Âu nhìn trái)."
+    },
+    {
+      "id": "shot_06_spiral_climb",
+      "index": 6,
+      "type": "Dynamic Tracking Shot + Tilt Up (Spiral Wipe)",
+      "start": 51.267,
+      "end": 57.316,
+      "preview_time": 54.29,
+      "description": "Chuyển cảnh Spiral Wipe vào mặt cắt cầu thang xoắn ốc; camera bám theo Bơ ôm đèn lồng chạy bước chắc chắn không trượt chân lên đỉnh tháp."
+    },
+    {
+      "id": "shot_07_ecu_match_fireflies",
+      "index": 7,
+      "type": "Extreme Close-Up Insert + Rack Focus",
+      "start": 57.316,
+      "end": 71.776,
+      "preview_time": 65.95,
+      "description": "Cận tay Bơ quẹt que diêm ướt không cháy, Rack Focus mượt từ bàn tay mờ sang đàn đom đóm biển xanh lơ bay ngoài ô kính rồi Bơ reo gọi."
+    },
+    {
+      "id": "shot_08_gears_hero",
+      "index": 8,
+      "type": "ECU Meshing Bronze Gears -> Match-Cut Low-Angle Hero & Beam Wipe",
+      "start": 71.776,
+      "end": 87.593,
+      "preview_time": 82.85,
+      "description": "Cận cảnh tay Bơ xoay cần gạt bánh răng đồng ăn khớp chuẩn tỷ số truyền khi đom đóm bay ùa vào lồng kính; match-cut góc thấp ngọn hải đăng bùng nổ chùm sáng vàng xé tan sương mù."
+    },
+    {
+      "id": "shot_09_whale_reunion",
+      "index": 9,
+      "type": "Wide Cinematic Arc + Tracking",
+      "start": 87.593,
+      "end": 103.567,
+      "preview_time": 98.8,
+      "description": "Vệt sáng vàng chiếu xuống mặt biển lấp lánh, Cá Voi Con bơi theo tia sáng gặp lại Cá Voi Mẹ; cả hai cùng nhảy vọt parabol khỏi làn sóng phun cột nước lấp lánh."
+    },
+    {
+      "id": "shot_10_hammock_outro",
+      "index": 10,
+      "type": "Cozy Medium Close-Up -> Pull Back & Iris-Out",
+      "start": 103.567,
+      "end": 128.328,
+      "preview_time": 116.87,
+      "description": "Bơ nằm võng đung đưa êm dưới bầu trời sao, bảng 'Câu hỏi cho bé nè' xuất hiện gọn đẹp an toàn viền trên cả 16:9 và 9:16, khép màn bằng iris-out dịu nhẹ."
+    }
+  ]
+}

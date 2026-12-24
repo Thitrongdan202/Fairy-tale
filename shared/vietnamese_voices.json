@@ -1,0 +1,543 @@
+{
+  "language": "vi",
+  "recommended_model_id": "eleven_v4",
+  "notes": "Kho giọng tiếng Việt bản xứ dùng chung cho MiStorybook (loại trừ giọng premade tiếng Anh và giọng phụ thu như Hung Pham).",
+  "count": 28,
+  "voices": [
+    {
+      "voice_id": "M0rVwr32hdQ5UXpkI3ni",
+      "name": "Hao - Warm and Gentle Narrator",
+      "query_target": "Hao - Warm and Gentle Narrator",
+      "role_tags": [
+        "narrator",
+        "bedtime",
+        "warm_male"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "d7cf1f59d181c8a8499c0dec8ace54b39f8a13dbd0c89309e7a70ca37e018aa8",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "UsgbMVmY3U59ijwK5mdh",
+      "name": "Trieu Duong - Deep, Calm and Resonant",
+      "query_target": "Trieu Duong",
+      "role_tags": [
+        "narrator",
+        "deep_male"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "high_quality",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "93ae4e172cf1ef9b1a2e8ec7da1bc2d041d5913d5fa93852e42dc3e6c4ae7b1d",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "oLR5l8TbWm0sNc5LspDA",
+      "name": "Thanh - Deep, Calm and Steady",
+      "query_target": "Thanh - Deep, Calm and Steady",
+      "role_tags": [
+        "narrator",
+        "calm_male"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "old",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "IovBBFnLZ6QzJhFLLroy",
+      "name": "Tam Nguyen - Fairy Tail & children Friendly",
+      "query_target": "Tam Nguyen",
+      "role_tags": [
+        "narrator",
+        "storyteller"
+      ],
+      "accent": "standard",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "d1960586f0676b415fdc2a9fb0060020486b03e10d67322e3de95aceea6ca6d4",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "aN7cv9yXNrfIR87bDmyD",
+      "name": "Ninh Đôn – Deep & Warm",
+      "query_target": "Ninh Đôn",
+      "role_tags": [
+        "narrator",
+        "storyteller"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "young",
+      "category": "high_quality",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "8c8f87dddfccb18ce488693f863a7b1cc43968cb8befeae75e34712c0bf2b763",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "wTJvwlFAK7sKSnLggHpF",
+      "name": "Bin - Playful, Friendly & Expressive",
+      "query_target": "Bin - Playful, Friendly & Expressive",
+      "role_tags": [
+        "child",
+        "cute",
+        "bo"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "mw1VTxjqEqxROyn1HTp9",
+      "name": "Tieu Mieu - Cheerful & Adorable",
+      "query_target": "Tieu Mieu - Cheerful & Adorable",
+      "role_tags": [
+        "child",
+        "cute",
+        "xanh"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "2cb5eaa5100154b4a48ceeebe8a780bc51644ad7a242b0ef8761cc6e47c87ebf",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "vYnMuinClqfOOpN98jlU",
+      "name": "Miu - Playful & Expressive",
+      "query_target": "Miu - Playful & Expressive",
+      "role_tags": [
+        "child",
+        "cute"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "be4c77812533157bfe7ccf549b53bf03dbfab34a3d5d86912c58383d76dcfdea",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "aHC3XZOMg3HZuXVYK6hy",
+      "name": "Yuna - Playful, Bright & Curious",
+      "query_target": "Yuna - Playful, Bright & Curious",
+      "role_tags": [
+        "child",
+        "bright"
+      ],
+      "accent": "northern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "21e0c821f647fb7c8be1f31e8936e9f46f34c730bd9b1ef160b34ca173948a70",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "CNrmeY3b5ryfO4WKIKMJ",
+      "name": "Khang - Deep & Confident",
+      "query_target": "Khang - Deep & Confident",
+      "role_tags": [
+        "adult_male",
+        "uncle",
+        "gio"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "isrVKAi17hXNfKdoe8ha",
+      "name": "Bình Nguyên - Mature",
+      "query_target": "Binh Nguyên - Mature",
+      "role_tags": [
+        "adult_male",
+        "mature",
+        "uncle"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "middle_aged",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "9e20b6d1d1448a0f37f32d97aefafa536b7f88e0f1c77524781e3436b64bd563",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "xjyQliDr4k3i3iSr1wSb",
+      "name": "Tuyết - Southern Vietnamese Storyteller",
+      "query_target": "Tuyết - Southern Vietnamese",
+      "role_tags": [
+        "mom",
+        "teacher",
+        "female_warm"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "Na15FlRRkMEDtEW4nVVP",
+      "name": "Thanh Ngọc - Warm & Trusted Expert",
+      "query_target": "Thanh Ngọc",
+      "role_tags": [
+        "mom",
+        "teacher",
+        "female_warm"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "middle_aged",
+      "category": "high_quality",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": "9ef00b82e797a06b29f48ca424ebfeb520beab84dc10a0d175a6a495ff6eb35f",
+      "account_status": "added_http_200",
+      "source": "shared_library"
+    },
+    {
+      "voice_id": "FRYq6nepIbR0lbu7Lus4",
+      "name": "Anh Thu - Sweet & Engaging",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "female_warm",
+        "child_or_lively"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "bGrXyJJO3GAb4CT9ltbv",
+      "name": "Bao Ngoc - Gentle, Calm, Genuine",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "female_warm"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "DYU5Wti11cvcPXwMXHUf",
+      "name": "Duong K - Informative",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male"
+      ],
+      "accent": "central",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "LMs11cM9oKZqnfetGp03",
+      "name": "GiangVo - Natural & Expressive",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "female_warm"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "unknown",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "oWylvc4NmoVwlaaii3DK",
+      "name": "Hai Phan - Deep, Clear & Natural",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "adult_male"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "3c7vdZwyTrmajUa4VdAA",
+      "name": "Khai - Warm & Charismatic Host",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "dav7nvaxqXX8sgyuguxt",
+      "name": "Minh Khoi - Natural Storyteller",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "adult_male",
+        "child_or_lively"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "JnYgWPGqZl8gyvnE7Mdm",
+      "name": "DgNguyen - Deep Northern Narrator",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "adult_male"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "middle_aged",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "wM0dIsmSw95lJk60AY1r",
+      "name": "Leo - Energetic & Versatile",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male",
+        "child_or_lively"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "Xq6JCnPKC1WM8ONUXMCJ",
+      "name": "Nhi - Vietnamese Southern",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "female_warm",
+        "child_or_lively"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "6Xq32rHt6oAu98TBDKfr",
+      "name": "Tram - Friendly Southern Vietnamese",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "female_warm"
+      ],
+      "accent": "southern",
+      "gender": "female",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "VBdIYdgmanHQWF7Sx028",
+      "name": "Vien Le - Deep, Warm Vietnamese S-Accent",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "narrator",
+        "adult_male"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "middle_aged",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "W7l50aoaXlPNzKKOGVaU",
+      "name": "Vũ - Natural-Sounding ",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male",
+        "child_or_lively"
+      ],
+      "accent": "southern",
+      "gender": "male",
+      "age": "young",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "HHDwc0HT9ofFuD9X5svc",
+      "name": "Nguyen Sang - Front Porch Talk",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "middle_aged",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    },
+    {
+      "voice_id": "TGEt1a6nWfQwMSm4qF5a",
+      "name": "Nam - Warm & Gentle",
+      "query_target": "existing_my_voices",
+      "role_tags": [
+        "adult_male"
+      ],
+      "accent": "northern",
+      "gender": "male",
+      "age": "middle_aged",
+      "category": "professional",
+      "language": "vi",
+      "rate": 1.0,
+      "free_users_allowed": true,
+      "public_owner_id": null,
+      "account_status": "already_in_account",
+      "source": "my_voices"
+    }
+  ]
+}

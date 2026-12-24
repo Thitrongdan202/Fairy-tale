@@ -1,0 +1,35 @@
+{
+  "duration": 128.3284,
+  "formats": {
+    "16x9": {
+      "frames_checked": 514,
+      "violations_count": 0,
+      "violations": {
+        "page_errors": [],
+        "moonwalk": [],
+        "eyeline": [],
+        "ground_gap": [],
+        "rule180": [],
+        "card_safezone": [],
+        "subject_cutoff": []
+      },
+      "grid_path": "D:\\MiStorybook\\episodes\\ep8\\preview\\storyboard_grid_16x9.png"
+    },
+    "9x16": {
+      "frames_checked": 514,
+      "violations_count": 0,
+      "violations": {
+        "page_errors": [],
+        "moonwalk": [],
+        "eyeline": [],
+        "ground_gap": [],
+        "rule180": [],
+        "card_safezone": [],
+        "subject_cutoff": []
+      },
+      "grid_path": "D:\\MiStorybook\\episodes\\ep8\\preview\\storyboard_grid_9x16.png"
+    }
+  },
+  "total_violations": 0,
+  "passed": true
+}

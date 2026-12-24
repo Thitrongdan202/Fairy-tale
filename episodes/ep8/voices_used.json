@@ -1,0 +1,22 @@
+{
+  "narrator": {
+    "source": "input/ep8_voices/narrator_all.mp3",
+    "lines": 11,
+    "type": "real_elevenlabs_vi"
+  },
+  "bo": {
+    "source": "input/ep8_voices/bo_01..03.mp3",
+    "lines": 3,
+    "type": "real_elevenlabs_vi"
+  },
+  "gio": {
+    "source": "input/ep8_voices/gio_01.mp3",
+    "lines": 1,
+    "type": "real_elevenlabs_vi"
+  },
+  "xanh": {
+    "source": "input/ep8_voices/xanh_01..02.mp3",
+    "lines": 2,
+    "type": "real_elevenlabs_vi"
+  }
+}
